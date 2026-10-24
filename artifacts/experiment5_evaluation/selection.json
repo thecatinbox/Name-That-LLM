@@ -1,0 +1,10 @@
+{
+  "selected": "fixed_champion",
+  "candidate_accepted": false,
+  "repeat_gain_pp": [
+    0.0753169276659249,
+    0.44593586875465996,
+    -0.29679343773303946
+  ],
+  "reason": "Candidate failed at least one frozen promotion rule; retain the fixed champion."
+}

@@ -1,0 +1,158 @@
+{
+  "base_model_config": {
+    "name": "char_word_tfidf_linearsvc_groupkfold3",
+    "data_config": "configs/audit.json",
+    "output_dir": "artifacts/baseline",
+    "report_dir": "reports/baseline",
+    "fold_assignments": "artifacts/folds/groupkfold_3.csv",
+    "predictive_inputs": [
+      "text"
+    ],
+    "target": "model",
+    "identifier": "id",
+    "class_labels": [
+      "claude-fable-5",
+      "claude-opus-4-6",
+      "claude-opus-4-8",
+      "claude-opus-5",
+      "claude-sonnet-5",
+      "gemini-3.1-pro-preview",
+      "gemini-3.6-flash",
+      "gemini-3.7-flash",
+      "gemini-3.8-flash",
+      "glm-5.3",
+      "glm-5.3-flash",
+      "gpt-5.5",
+      "gpt-5.6-luna",
+      "gpt-5.6-sol",
+      "gpt-5.6-terra",
+      "gpt-6-astra",
+      "kimi-k3",
+      "qwen3.8-max"
+    ],
+    "validation": {
+      "strategy": "GroupKFold",
+      "n_splits": 3,
+      "shuffle": false,
+      "group_column": "prompt_id"
+    },
+    "random_state": 42,
+    "threads": 1,
+    "features": {
+      "char": {
+        "analyzer": "char",
+        "ngram_range": [
+          3,
+          5
+        ],
+        "min_df": 3,
+        "max_features": 80000,
+        "sublinear_tf": true,
+        "lowercase": false
+      },
+      "word": {
+        "analyzer": "word",
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 2,
+        "max_features": 40000,
+        "sublinear_tf": true,
+        "lowercase": true
+      }
+    },
+    "classifier": {
+      "C": 1.0,
+      "penalty": "l2",
+      "loss": "squared_hinge",
+      "dual": "auto",
+      "tol": 0.0001,
+      "multi_class": "ovr",
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "class_weight": null,
+      "max_iter": 1000
+    },
+    "evaluation": {
+      "metric": "balanced_accuracy",
+      "fold_standard_deviation_ddof": 0,
+      "reference_pooled_balanced_accuracy": 0.286,
+      "material_difference_percentage_points": 1.0
+    }
+  },
+  "selected_variant": "tfidf_style_no_length_w1",
+  "retain_style": true,
+  "selected_pipeline_options": {
+    "name": "tfidf_style_no_length_w1",
+    "tfidf": true,
+    "style": true,
+    "include_raw_lengths": false,
+    "style_weight": 1.0
+  },
+  "candidates": [
+    {
+      "variant": "style_full",
+      "eligible": false,
+      "reasons": [
+        "Raw length block included; diagnostic only under the conservative retention rule.",
+        "Gain below the minimum percentage-point improvement.",
+        "Too few folds improve over the reference.",
+        "Multiplicity-adjusted prompt interval does not exclude zero improvement."
+      ]
+    },
+    {
+      "variant": "tfidf_style_full_w0.1",
+      "eligible": false,
+      "reasons": [
+        "Raw length block included; diagnostic only under the conservative retention rule."
+      ]
+    },
+    {
+      "variant": "tfidf_style_full_w0.5",
+      "eligible": false,
+      "reasons": [
+        "Raw length block included; diagnostic only under the conservative retention rule."
+      ]
+    },
+    {
+      "variant": "tfidf_style_full_w1",
+      "eligible": false,
+      "reasons": [
+        "Raw length block included; diagnostic only under the conservative retention rule."
+      ]
+    },
+    {
+      "variant": "style_no_length",
+      "eligible": false,
+      "reasons": [
+        "Gain below the minimum percentage-point improvement.",
+        "Too few folds improve over the reference.",
+        "Multiplicity-adjusted prompt interval does not exclude zero improvement."
+      ]
+    },
+    {
+      "variant": "tfidf_style_no_length_w0.1",
+      "eligible": true,
+      "reasons": []
+    },
+    {
+      "variant": "tfidf_style_no_length_w0.5",
+      "eligible": true,
+      "reasons": []
+    },
+    {
+      "variant": "tfidf_style_no_length_w1",
+      "eligible": true,
+      "reasons": []
+    }
+  ],
+  "retention_rule": {
+    "minimum_gain_percentage_points": 0.5,
+    "minimum_positive_folds": 2,
+    "require_simultaneous_ci_lower_above_zero": true,
+    "require_length_ablated_candidate": true,
+    "require_no_solver_warnings": true
+  },
+  "explanation": "A length-ablated candidate passed every prespecified check; use it as the optional selected pipeline."
+}
