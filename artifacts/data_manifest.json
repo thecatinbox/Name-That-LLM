@@ -1,0 +1,28 @@
+{
+  "archive": "name-that-llm.zip",
+  "archive_size_bytes": 874800,
+  "archive_sha256": "7c375db7dfeea6b36cefc7b48a290dd48c54c7fe03bfd402390728a6a2bb9386",
+  "archive_unchanged": true,
+  "zip_member_crcs_verified": true,
+  "members": [
+    {
+      "name": "sample_submission.parquet",
+      "size_bytes": 899,
+      "compressed_bytes": 482,
+      "sha256": "ccf86796b80fd7f83d8463664603fd1208e17559abcf416f198776b819646188"
+    },
+    {
+      "name": "test.csv",
+      "size_bytes": 2218,
+      "compressed_bytes": 1214,
+      "sha256": "4545aa3a3459f4c0724f97ad5bd06c4caa3506bdfea5fab905e8203184fc0c57"
+    },
+    {
+      "name": "train.csv",
+      "size_bytes": 2139418,
+      "compressed_bytes": 872650,
+      "sha256": "40a22ce8d88c5f46feb4637a099db815bef5f713ffe53e89dbe1b7b21de77707"
+    }
+  ],
+  "config_sha256": "60e7962ddba77a72182ab2bb02a6d9bd87b1bb22abbc0f4fd62d55291e396468"
+}

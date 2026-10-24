@@ -1,0 +1,21 @@
+{
+  "model": "tfidf_style_no_length_w1",
+  "training_rows": 2699,
+  "training_correct": 2699,
+  "training_accuracy": 1.0,
+  "training_balanced_accuracy": 1.0,
+  "training_fit_seconds": 10.931884100020397,
+  "evaluation_warning": "Resubstitution: model was fitted on the same passages being scored; not a generalization estimate.",
+  "saved_three_fold_grouped_oof": {
+    "pooled_balanced_accuracy": 0.3537484464330102,
+    "ordinary_accuracy": 0.35383475361244904,
+    "fold_balanced_accuracies": [
+      0.3777777777777778,
+      0.33444444444444443,
+      0.3490022675736962
+    ],
+    "fold_standard_deviation_ddof0": 0.018005363335361946,
+    "all_rows_predicted_once": true
+  },
+  "kaggle_or_hidden_test_score": null
+}

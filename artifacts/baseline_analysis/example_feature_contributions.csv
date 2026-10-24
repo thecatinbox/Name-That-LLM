@@ -1,0 +1,73 @@
+id,predicted_model,comparison_model,direction,feature,contribution_to_score_gap
+ea87df425a56,gemini-3.1-pro-preview,gemini-3.6-flash,toward_prediction,word__profound,0.04574299605932858
+ea87df425a56,gemini-3.1-pro-preview,gemini-3.6-flash,toward_prediction,word__it is,0.040950240784208745
+ea87df425a56,gemini-3.1-pro-preview,gemini-3.6-flash,toward_prediction,word__is an,0.03307499765530058
+ea87df425a56,gemini-3.1-pro-preview,gemini-3.6-flash,toward_prediction,word__away,0.031282375940099375
+ea87df425a56,gemini-3.1-pro-preview,gemini-3.6-flash,toward_prediction,word__under the,0.023704735578866397
+ea87df425a56,gemini-3.1-pro-preview,gemini-3.6-flash,toward_prediction,word__absolute,0.02330400277723421
+ea87df425a56,gemini-3.1-pro-preview,gemini-3.6-flash,toward_comparison,word__illusion,-0.019198678658458073
+ea87df425a56,gemini-3.1-pro-preview,gemini-3.6-flash,toward_comparison,word__behind,-0.017353266756650824
+ea87df425a56,gemini-3.1-pro-preview,gemini-3.6-flash,toward_comparison,word__form,-0.017167482882144227
+ea87df425a56,gemini-3.1-pro-preview,gemini-3.6-flash,toward_comparison,word__delicate,-0.016978781478056874
+ea87df425a56,gemini-3.1-pro-preview,gemini-3.6-flash,toward_comparison,word__stepping,-0.01696904951973745
+ea87df425a56,gemini-3.1-pro-preview,gemini-3.6-flash,toward_comparison,word__the vast,-0.015659929549036083
+2071bc2bfd5d,glm-5.3,gemini-3.6-flash,toward_prediction,word__then,0.02852170724488263
+2071bc2bfd5d,glm-5.3,gemini-3.6-flash,toward_prediction,word__literally,0.028438962471134806
+2071bc2bfd5d,glm-5.3,gemini-3.6-flash,toward_prediction,word__their,0.026914024022206964
+2071bc2bfd5d,glm-5.3,gemini-3.6-flash,toward_prediction,word__so,0.023969880413850213
+2071bc2bfd5d,glm-5.3,gemini-3.6-flash,toward_prediction,word__river,0.022763994909749678
+2071bc2bfd5d,glm-5.3,gemini-3.6-flash,toward_prediction,word__those,0.022260184510471532
+2071bc2bfd5d,glm-5.3,gemini-3.6-flash,toward_comparison,word__lingering,-0.03133046672707382
+2071bc2bfd5d,glm-5.3,gemini-3.6-flash,toward_comparison,word__raised the,-0.028184304782020633
+2071bc2bfd5d,glm-5.3,gemini-3.6-flash,toward_comparison,word__thickets,-0.02666743227119908
+2071bc2bfd5d,glm-5.3,gemini-3.6-flash,toward_comparison,word__shadow,-0.025049351229094394
+2071bc2bfd5d,glm-5.3,gemini-3.6-flash,toward_comparison,word__vulnerable,-0.016485741491470435
+2071bc2bfd5d,glm-5.3,gemini-3.6-flash,toward_comparison,word__channels,-0.014592362446780045
+66243a2591c4,gemini-3.1-pro-preview,gemini-3.7-flash,toward_prediction,word__my,0.05648838081800842
+66243a2591c4,gemini-3.1-pro-preview,gemini-3.7-flash,toward_prediction,word__heavy,0.055715433641830694
+66243a2591c4,gemini-3.1-pro-preview,gemini-3.7-flash,toward_prediction,word__my chest,0.04116015124175662
+66243a2591c4,gemini-3.1-pro-preview,gemini-3.7-flash,toward_prediction,word__bloomed,0.030425833437754787
+66243a2591c4,gemini-3.1-pro-preview,gemini-3.7-flash,toward_prediction,word__chest,0.026997898035592004
+66243a2591c4,gemini-3.1-pro-preview,gemini-3.7-flash,toward_prediction,word__it,0.024934037369360885
+66243a2591c4,gemini-3.1-pro-preview,gemini-3.7-flash,toward_comparison,word__warm,-0.04441381154316667
+66243a2591c4,gemini-3.1-pro-preview,gemini-3.7-flash,toward_comparison,word__pulling,-0.02920156594532999
+66243a2591c4,gemini-3.1-pro-preview,gemini-3.7-flash,toward_comparison,word__directly,-0.02796617735649609
+66243a2591c4,gemini-3.1-pro-preview,gemini-3.7-flash,toward_comparison,word__wooden,-0.021058945218207285
+66243a2591c4,gemini-3.1-pro-preview,gemini-3.7-flash,toward_comparison,word__known,-0.019309203398056425
+66243a2591c4,gemini-3.1-pro-preview,gemini-3.7-flash,toward_comparison,word__entire,-0.01800395820692936
+7bb098b90a5e,gpt-5.5,gpt-5.6-terra,toward_prediction,word__clean,0.023694273072200542
+7bb098b90a5e,gpt-5.5,gpt-5.6-terra,toward_prediction,word__beyond the,0.023060835430204343
+7bb098b90a5e,gpt-5.5,gpt-5.6-terra,toward_prediction,word__ruin,0.018264528140495027
+7bb098b90a5e,gpt-5.5,gpt-5.6-terra,toward_prediction,word__like,0.01492225420983477
+7bb098b90a5e,gpt-5.5,gpt-5.6-terra,toward_prediction,word__time,0.01490220840989643
+7bb098b90a5e,gpt-5.5,gpt-5.6-terra,toward_prediction,word__the giant,0.014642385055883009
+7bb098b90a5e,gpt-5.5,gpt-5.6-terra,toward_comparison,word__their,-0.027122266366207994
+7bb098b90a5e,gpt-5.5,gpt-5.6-terra,toward_comparison,word__then,-0.024090225055788825
+7bb098b90a5e,gpt-5.5,gpt-5.6-terra,toward_comparison,word__building,-0.02254848690912849
+7bb098b90a5e,gpt-5.5,gpt-5.6-terra,toward_comparison,word__before it,-0.01713132455747828
+7bb098b90a5e,gpt-5.5,gpt-5.6-terra,toward_comparison,word__solar,-0.015104182301664583
+7bb098b90a5e,gpt-5.5,gpt-5.6-terra,toward_comparison,word__system,-0.014928293315990503
+c6b77404d995,gemini-3.8-flash,gemini-3.7-flash,toward_prediction,word__mundane,0.05075468939315321
+c6b77404d995,gemini-3.8-flash,gemini-3.7-flash,toward_prediction,word__collide,0.03640595116011957
+c6b77404d995,gemini-3.8-flash,gemini-3.7-flash,toward_prediction,word__structures,0.03481399956865633
+c6b77404d995,gemini-3.8-flash,gemini-3.7-flash,toward_prediction,word__elementary,0.034797422848184836
+c6b77404d995,gemini-3.8-flash,gemini-3.7-flash,toward_prediction,word__within this,0.03389462106953468
+c6b77404d995,gemini-3.8-flash,gemini-3.7-flash,toward_prediction,word__proving that,0.028608368935782072
+c6b77404d995,gemini-3.8-flash,gemini-3.7-flash,toward_comparison,word__boundless,-0.04823475037704586
+c6b77404d995,gemini-3.8-flash,gemini-3.7-flash,toward_comparison,word__rule,-0.04133271883498053
+c6b77404d995,gemini-3.8-flash,gemini-3.7-flash,toward_comparison,word__computational,-0.03391476516899467
+c6b77404d995,gemini-3.8-flash,gemini-3.7-flash,toward_comparison,word__intricate,-0.033135557095183545
+c6b77404d995,gemini-3.8-flash,gemini-3.7-flash,toward_comparison,word__systems,-0.022711125055334253
+c6b77404d995,gemini-3.8-flash,gemini-3.7-flash,toward_comparison,word__known as,-0.020812653265623707
+3edfd122fe96,gemini-3.6-flash,gemini-3.7-flash,toward_prediction,word__humanity,0.024100526039605163
+3edfd122fe96,gemini-3.6-flash,gemini-3.7-flash,toward_prediction,word__the cosmic,0.023756322221171352
+3edfd122fe96,gemini-3.6-flash,gemini-3.7-flash,toward_prediction,word__onto,0.022633363540938818
+3edfd122fe96,gemini-3.6-flash,gemini-3.7-flash,toward_prediction,word__delicate,0.022285181028894277
+3edfd122fe96,gemini-3.6-flash,gemini-3.7-flash,toward_prediction,word__illuminating,0.021816981623468377
+3edfd122fe96,gemini-3.6-flash,gemini-3.7-flash,toward_prediction,word__to form,0.021694938369820716
+3edfd122fe96,gemini-3.6-flash,gemini-3.7-flash,toward_comparison,word__collective,-0.0236542943694911
+3edfd122fe96,gemini-3.6-flash,gemini-3.7-flash,toward_comparison,word__of incandescent,-0.021024565749032238
+3edfd122fe96,gemini-3.6-flash,gemini-3.7-flash,toward_comparison,word__the abyss,-0.019530412901322344
+3edfd122fe96,gemini-3.6-flash,gemini-3.7-flash,toward_comparison,word__incandescent,-0.018820564857613842
+3edfd122fe96,gemini-3.6-flash,gemini-3.7-flash,toward_comparison,word__through this,-0.01701973629867739
+3edfd122fe96,gemini-3.6-flash,gemini-3.7-flash,toward_comparison,word__by the,-0.015204219693591887

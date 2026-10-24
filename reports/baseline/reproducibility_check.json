@@ -1,0 +1,13 @@
+{
+  "same_shared_folds_reused": true,
+  "predictions_and_scores_bitwise_identical": true,
+  "verified_output_sha256": {
+    "oof_predictions.csv": "2be9cc520c67a054897fbd230b15010255a0c90740ea95433c14856199625166",
+    "oof_predictions.parquet": "ac6dbe7bcd1e7f4c12d8a8574643e3f301e79ffb0e24c2a2c703834e96bd27bb",
+    "oof_decision_scores.parquet": "78543cbe88a7c5a48202496104a55c1fb18a8b7d72ec3064dbce6216777a0e71",
+    "fold_assignments.csv": "90877aec7eae83627d6f9a9bac7369e386e1152b7cd8765c8344aa49c50df83f",
+    "per_class_recall.csv": "267e2f6cbbb0ebff7b22307ad2c2bcaf4ae6600e31e96ad074584b0573aebf54",
+    "confusion_matrix.csv": "6a96c5bb1bf9b1296f41e7f5daf3f3edb3ce6e1f5932bde96164233c039a6fd4",
+    "confusion_matrix_normalized.csv": "c69573add4a5f59234e2138d8bf61531761dcac91f5e790e3215bb2fab3bd725"
+  }
+}

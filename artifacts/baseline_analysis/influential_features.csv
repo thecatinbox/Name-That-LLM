@@ -1,0 +1,1081 @@
+model,branch,direction,rank,feature,feature_repr,coefficient
+claude-fable-5,char,positive,1, che,' che',0.2094360132591446
+claude-fable-5,char,positive,2,s s,'s s',0.20396528488688387
+claude-fable-5,char,positive,3,on—,'on—',0.1913811134285375
+claude-fable-5,char,positive,4,"e, a ","'e, a '",0.1904892918149349
+claude-fable-5,char,positive,5,ver f,'ver f',0.18839988506709132
+claude-fable-5,char,positive,6,'s s,"""'s s""",0.18692196143051235
+claude-fable-5,char,positive,7,thus,'thus',0.18520883880919567
+claude-fable-5,char,positive,8,er f,'er f',0.1817361563376251
+claude-fable-5,char,positive,9,e—t,'e—t',0.18115053935619643
+claude-fable-5,char,positive,10,is s,'is s',0.18017999613201474
+claude-fable-5,char,positive,11,che,'che',0.17909157039661636
+claude-fable-5,char,positive,12,rings,'rings',0.1780405079439133
+claude-fable-5,char,positive,13,ds o,'ds o',0.17792063044196646
+claude-fable-5,char,positive,14,'s ,"""'s """,0.17410139298347282
+claude-fable-5,char,positive,15,thus ,'thus ',0.17386975683877925
+claude-fable-5,char,negative,1,’s ,'’s ',-0.23559598066140555
+claude-fable-5,char,negative,2,ar ,'ar ',-0.18192195654122537
+claude-fable-5,char,negative,3,ving ,'ving ',-0.17126587645787525
+claude-fable-5,char,negative,4,ving,'ving',-0.16579210501946437
+claude-fable-5,char,negative,5,", bu","', bu'",-0.16414177293617754
+claude-fable-5,char,negative,6,", b","', b'",-0.16071837736465167
+claude-fable-5,char,negative,7,vin,'vin',-0.14985949543503035
+claude-fable-5,char,negative,8,ende,'ende',-0.14792816675805429
+claude-fable-5,char,negative,9,s and,'s and',-0.14726146852448638
+claude-fable-5,char,negative,10,ene,'ene',-0.14684721147539054
+claude-fable-5,char,negative,11,e the,'e the',-0.14567934825453877
+claude-fable-5,char,negative,12,le th,'le th',-0.14258666519375787
+claude-fable-5,char,negative,13, — ,' — ',-0.13912823616407308
+claude-fable-5,char,negative,14,", but","', but'",-0.13873359554118475
+claude-fable-5,char,negative,15,t b,'t b',-0.1335686106958275
+claude-opus-4-6,char,positive,1, — ,' — ',0.6670816628874269
+claude-opus-4-6,char,positive,2, — t,' — t',0.3138403365316643
+claude-opus-4-6,char,positive,3,— t,'— t',0.3138403365316643
+claude-opus-4-6,char,positive,4, — th,' — th',0.2710624109113373
+claude-opus-4-6,char,positive,5,— th,'— th',0.2710624109113373
+claude-opus-4-6,char,positive,6,'s ,"""'s """,0.26157701026200486
+claude-opus-4-6,char,positive,7,l ex,'l ex',0.23355415750214192
+claude-opus-4-6,char,positive,8,s —,'s —',0.22246282582307614
+claude-opus-4-6,char,positive,9,s — ,'s — ',0.22246282582307614
+claude-opus-4-6,char,positive,10,e ar,'e ar',0.18121031522360684
+claude-opus-4-6,char,positive,11,mpre,'mpre',0.17807948686540828
+claude-opus-4-6,char,positive,12,e's,"""e's""",0.1737096925966801
+claude-opus-4-6,char,positive,13,e's ,"""e's """,0.1737096925966801
+claude-opus-4-6,char,positive,14,e te,'e te',0.17017528589488307
+claude-opus-4-6,char,positive,15,ompre,'ompre',0.16899074118671312
+claude-opus-4-6,char,negative,1,’s ,'’s ',-0.24300090005709538
+claude-opus-4-6,char,negative,2,s. ,'s. ',-0.17394152602198198
+claude-opus-4-6,char,negative,3,tie,'tie',-0.16575896347201297
+claude-opus-4-6,char,negative,4,", w","', w'",-0.16330348512518772
+claude-opus-4-6,char,negative,5,y r,'y r',-0.16103419335899075
+claude-opus-4-6,char,negative,6,"ts,","'ts,'",-0.15429168727383044
+claude-opus-4-6,char,negative,7,"ts, ","'ts, '",-0.15429168727383044
+claude-opus-4-6,char,negative,8, tu,' tu',-0.15189421630992722
+claude-opus-4-6,char,negative,9,s s,'s s',-0.15117263152512658
+claude-opus-4-6,char,negative,10,is a,'is a',-0.15112288821182351
+claude-opus-4-6,char,negative,11,. A,'. A',-0.14316171922380455
+claude-opus-4-6,char,negative,12, In ,' In ',-0.1427515705917912
+claude-opus-4-6,char,negative,13,. In ,'. In ',-0.14187478166576784
+claude-opus-4-6,char,negative,14, du,' du',-0.1396661813579248
+claude-opus-4-6,char,negative,15,"s, s","'s, s'",-0.13961271732600952
+claude-opus-4-8,char,positive,1,ng.,'ng.',0.22330724092122486
+claude-opus-4-8,char,positive,2,ing.,'ing.',0.21254689549447026
+claude-opus-4-8,char,positive,3,ietl,'ietl',0.21251840676067418
+claude-opus-4-8,char,positive,4,ietly,'ietly',0.21251840676067418
+claude-opus-4-8,char,positive,5,uietl,'uietl',0.21251840676067418
+claude-opus-4-8,char,positive,6,This,'This',0.20511329118897648
+claude-opus-4-8,char,positive,7,This ,'This ',0.20511329118897648
+claude-opus-4-8,char,positive,8,Thi,'Thi',0.20180226658571754
+claude-opus-4-8,char,positive,9,ze a,'ze a',0.1944169792138889
+claude-opus-4-8,char,positive,10, you ,' you ',0.19375405034873913
+claude-opus-4-8,char,positive,11,you ,'you ',0.19333333724560803
+claude-opus-4-8,char,positive,12,etly,'etly',0.19121660663011122
+claude-opus-4-8,char,positive,13, This,' This',0.19088519461372885
+claude-opus-4-8,char,positive,14,. Thi,'. Thi',0.18786351592592856
+claude-opus-4-8,char,positive,15, Thi,' Thi',0.1876346523510126
+claude-opus-4-8,char,negative,1,’s ,'’s ',-0.212133313531719
+claude-opus-4-8,char,negative,2, — ,' — ',-0.16120327904658463
+claude-opus-4-8,char,negative,3,"h, ","'h, '",-0.15998822012542904
+claude-opus-4-8,char,negative,4,s an ,'s an ',-0.15930157584064844
+claude-opus-4-8,char,negative,5,l s,'l s',-0.15324337169553803
+claude-opus-4-8,char,negative,6,"th,","'th,'",-0.1520339348390856
+claude-opus-4-8,char,negative,7,"th, ","'th, '",-0.1520339348390856
+claude-opus-4-8,char,negative,8,ett,'ett',-0.14368414405174615
+claude-opus-4-8,char,negative,9,ve ,'ve ',-0.13651763020804644
+claude-opus-4-8,char,negative,10,cle,'cle',-0.1310508154291394
+claude-opus-4-8,char,negative,11,n s,'n s',-0.13059453230703127
+claude-opus-4-8,char,negative,12,in s,'in s',-0.13051199113384632
+claude-opus-4-8,char,negative,13, cl,' cl',-0.1285512940333611
+claude-opus-4-8,char,negative,14,e b,'e b',-0.12540458379728936
+claude-opus-4-8,char,negative,15,ke ,'ke ',-0.12496680989522548
+claude-opus-5,char,positive,1, — ,' — ',0.5132622213469761
+claude-opus-5,char,positive,2,'s ,"""'s """,0.23288098391293463
+claude-opus-5,char,positive,3, — a,' — a',0.20963396539504633
+claude-opus-5,char,positive,4,— a,'— a',0.20963396539504633
+claude-opus-5,char,positive,5,r th,'r th',0.20379852142234292
+claude-opus-5,char,positive,6, in ,' in ',0.19957378132851056
+claude-opus-5,char,positive,7,"d, un","'d, un'",0.19646667085178685
+claude-opus-5,char,positive,8, in t,' in t',0.19158739810211536
+claude-opus-5,char,positive,9, arr,' arr',0.19054915714890627
+claude-opus-5,char,positive,10,mill,'mill',0.18972815235684384
+claude-opus-5,char,positive,11, That,' That',0.18787776838667633
+claude-opus-5,char,positive,12,That,'That',0.18787776838667633
+claude-opus-5,char,positive,13, mill,' mill',0.17857489592084902
+claude-opus-5,char,positive,14,"d, u","'d, u'",0.1780963233405816
+claude-opus-5,char,positive,15, Tha,' Tha',0.1744841869829408
+claude-opus-5,char,negative,1,’s ,'’s ',-0.24898845288423843
+claude-opus-5,char,negative,2,s p,'s p',-0.1729614700001331
+claude-opus-5,char,negative,3,", bu","', bu'",-0.17084379149448872
+claude-opus-5,char,negative,4,", but","', but'",-0.16679526701307099
+claude-opus-5,char,negative,5,ile,'ile',-0.15674044339765378
+claude-opus-5,char,negative,6, eve,' eve',-0.15249702662703887
+claude-opus-5,char,negative,7, ev,' ev',-0.1524796426057159
+claude-opus-5,char,negative,8,its,'its',-0.14792027409034664
+claude-opus-5,char,negative,9,cho,'cho',-0.1465395797698036
+claude-opus-5,char,negative,10,ke ,'ke ',-0.14379835101880903
+claude-opus-5,char,negative,11,", r","', r'",-0.14170039240939344
+claude-opus-5,char,negative,12, its,' its',-0.13911548415913144
+claude-opus-5,char,negative,13,", m","', m'",-0.13904840269621818
+claude-opus-5,char,negative,14, huma,' huma',-0.13687312662129555
+claude-opus-5,char,negative,15,ike,'ike',-0.1362363640567721
+claude-sonnet-5,char,positive,1,'s ,"""'s """,0.6054075131738259
+claude-sonnet-5,char,positive,2,'s s,"""'s s""",0.2682494119698938
+claude-sonnet-5,char,positive,3,r's,"""r's""",0.2371812866248649
+claude-sonnet-5,char,positive,4,r's ,"""r's """,0.23235212097019844
+claude-sonnet-5,char,positive,5,er',"""er'""",0.23043220190191688
+claude-sonnet-5,char,positive,6,er's,"""er's""",0.23043220190191688
+claude-sonnet-5,char,positive,7,er's ,"""er's """,0.22518738680710992
+claude-sonnet-5,char,positive,8,self,'self',0.2162319493547217
+claude-sonnet-5,char,positive,9,'t ,"""'t """,0.2160693749081819
+claude-sonnet-5,char,positive,10,n't ,"""n't """,0.2160693749081819
+claude-sonnet-5,char,positive,11, This,' This',0.21257360810389375
+claude-sonnet-5,char,positive,12,. Thi,'. Thi',0.2123705528663104
+claude-sonnet-5,char,positive,13,elf,'elf',0.2104487316505328
+claude-sonnet-5,char,positive,14, Thi,' Thi',0.2096002401789545
+claude-sonnet-5,char,positive,15,This,'This',0.20628128004182242
+claude-sonnet-5,char,negative,1,’s ,'’s ',-0.21633407375403962
+claude-sonnet-5,char,negative,2,"s, a","'s, a'",-0.1794753999947131
+claude-sonnet-5,char,negative,3,"s, an","'s, an'",-0.1726188796806311
+claude-sonnet-5,char,negative,4,s th,'s th',-0.14810037274948176
+claude-sonnet-5,char,negative,5,ange,'ange',-0.14356895286309496
+claude-sonnet-5,char,negative,6,s the,'s the',-0.14169689392964016
+claude-sonnet-5,char,negative,7,ly s,'ly s',-0.14038016663277636
+claude-sonnet-5,char,negative,8,can ,'can ',-0.13948058828482407
+claude-sonnet-5,char,negative,9,can,'can',-0.1392023558860312
+claude-sonnet-5,char,negative,10,s b,'s b',-0.13906977933085957
+claude-sonnet-5,char,negative,11, the ,' the ',-0.13895272285661037
+claude-sonnet-5,char,negative,12,e di,'e di',-0.1385218784918741
+claude-sonnet-5,char,negative,13,. The,'. The',-0.13834532678189465
+claude-sonnet-5,char,negative,14, ste,' ste',-0.13668235539015108
+claude-sonnet-5,char,negative,15,lete,'lete',-0.13615010690292623
+gemini-3.1-pro-preview,char,positive,1, It ,' It ',0.24662110306379534
+gemini-3.1-pro-preview,char,positive,2,. I,'. I',0.2426634251150468
+gemini-3.1-pro-preview,char,positive,3,. It ,'. It ',0.23823251187059413
+gemini-3.1-pro-preview,char,positive,4,It ,'It ',0.2355929442004826
+gemini-3.1-pro-preview,char,positive,5,ash,'ash',0.2159015289632577
+gemini-3.1-pro-preview,char,positive,6,ly e,'ly e',0.2153138336809799
+gemini-3.1-pro-preview,char,positive,7," Yet,","' Yet,'",0.21263763840019206
+gemini-3.1-pro-preview,char,positive,8,"Yet,","'Yet,'",0.21263763840019206
+gemini-3.1-pro-preview,char,positive,9,"Yet, ","'Yet, '",0.21263763840019206
+gemini-3.1-pro-preview,char,positive,10, a c,' a c',0.2120713528445171
+gemini-3.1-pro-preview,char,positive,11, of o,' of o',0.20945530307765797
+gemini-3.1-pro-preview,char,positive,12, It,' It',0.2069885138808791
+gemini-3.1-pro-preview,char,positive,13,a c,'a c',0.20566896229871554
+gemini-3.1-pro-preview,char,positive,14,of o,'of o',0.20381264704823684
+gemini-3.1-pro-preview,char,positive,15,. It,'. It',0.20304193186674008
+gemini-3.1-pro-preview,char,negative,1,'s ,"""'s """,-0.22801942902712638
+gemini-3.1-pro-preview,char,negative,2,", and","', and'",-0.22029102556036986
+gemini-3.1-pro-preview,char,negative,3,", an","', an'",-0.2059565314006125
+gemini-3.1-pro-preview,char,negative,4,’s ,'’s ',-0.17609705867500838
+gemini-3.1-pro-preview,char,negative,5,", c","', c'",-0.17569500287179915
+gemini-3.1-pro-preview,char,negative,6,nce ,'nce ',-0.16928692201241552
+gemini-3.1-pro-preview,char,negative,7,nity,'nity',-0.16809569414561157
+gemini-3.1-pro-preview,char,negative,8,"s, an","'s, an'",-0.15806966812376272
+gemini-3.1-pro-preview,char,negative,9,"n, ","'n, '",-0.15268831643020062
+gemini-3.1-pro-preview,char,negative,10, be,' be',-0.1511081450464318
+gemini-3.1-pro-preview,char,negative,11,enc,'enc',-0.14623255761969478
+gemini-3.1-pro-preview,char,negative,12,"s, a","'s, a'",-0.1420687744363782
+gemini-3.1-pro-preview,char,negative,13,ence,'ence',-0.13990711449651633
+gemini-3.1-pro-preview,char,negative,14,", n","', n'",-0.13800975862851964
+gemini-3.1-pro-preview,char,negative,15,ist,'ist',-0.1369149013634373
+gemini-3.6-flash,char,positive,1,mic ,'mic ',0.19877646747530084
+gemini-3.6-flash,char,positive,2,ssly ,'ssly ',0.19504556635215198
+gemini-3.6-flash,char,positive,3,sly ,'sly ',0.19039932933075762
+gemini-3.6-flash,char,positive,4,inter,'inter',0.1882140047859932
+gemini-3.6-flash,char,positive,5,essl,'essl',0.18128658764121863
+gemini-3.6-flash,char,positive,6,essly,'essly',0.18128658764121863
+gemini-3.6-flash,char,positive,7,lessl,'lessl',0.18128658764121863
+gemini-3.6-flash,char,positive,8,ssly,'ssly',0.18128658764121863
+gemini-3.6-flash,char,positive,9,As ,'As ',0.17895023818791578
+gemini-3.6-flash,char,positive,10,amic ,'amic ',0.17688243037318382
+gemini-3.6-flash,char,positive,11,ssl,'ssl',0.1756551608243562
+gemini-3.6-flash,char,positive,12,bal ,'bal ',0.1719293181847653
+gemini-3.6-flash,char,positive,13,gle s,'gle s',0.17147706049649045
+gemini-3.6-flash,char,positive,14,mic,'mic',0.1690130712380326
+gemini-3.6-flash,char,positive,15,en s,'en s',0.16889774107098865
+gemini-3.6-flash,char,negative,1,The ,'The ',-0.1620541156065041
+gemini-3.6-flash,char,negative,2,s fr,'s fr',-0.14484345963407072
+gemini-3.6-flash,char,negative,3,llec,'llec',-0.14307350913664754
+gemini-3.6-flash,char,negative,4,llect,'llect',-0.14307350913664754
+gemini-3.6-flash,char,negative,5,lati,'lati',-0.14019051254364423
+gemini-3.6-flash,char,negative,6,hing,'hing',-0.13979654540369987
+gemini-3.6-flash,char,negative,7,The,'The',-0.13920267598863992
+gemini-3.6-flash,char,negative,8,s c,'s c',-0.1376377512617857
+gemini-3.6-flash,char,negative,9,der t,'der t',-0.13570993744148885
+gemini-3.6-flash,char,negative,10,te t,'te t',-0.13283519876621225
+gemini-3.6-flash,char,negative,11,hing ,'hing ',-0.1326610445217232
+gemini-3.6-flash,char,negative,12,chi,'chi',-0.1323400757935683
+gemini-3.6-flash,char,negative,13,y the,'y the',-0.13152550258076395
+gemini-3.6-flash,char,negative,14,olle,'olle',-0.13123486590576305
+gemini-3.6-flash,char,negative,15,eas,'eas',-0.12962339276323687
+gemini-3.7-flash,char,positive,1, an i,' an i',0.26723527006893577
+gemini-3.7-flash,char,positive,2, an ,' an ',0.2355183519937451
+gemini-3.7-flash,char,positive,3,tive ,'tive ',0.2276726370161762
+gemini-3.7-flash,char,positive,4,mic,'mic',0.22714934136787684
+gemini-3.7-flash,char,positive,5,tiv,'tiv',0.22270735934896863
+gemini-3.7-flash,char,positive,6,tive,'tive',0.21622931469847417
+gemini-3.7-flash,char,positive,7,ial,'ial',0.21014075107660748
+gemini-3.7-flash,char,positive,8,smi,'smi',0.2013861584902991
+gemini-3.7-flash,char,positive,9,an i,'an i',0.2011813496392425
+gemini-3.7-flash,char,positive,10,h an,'h an',0.19607055473962062
+gemini-3.7-flash,char,positive,11,ial ,'ial ',0.19602344614294212
+gemini-3.7-flash,char,positive,12,ntan,'ntan',0.19578804524435
+gemini-3.7-flash,char,positive,13,an in,'an in',0.1937082404184777
+gemini-3.7-flash,char,positive,14,l c,'l c',0.19084935117932228
+gemini-3.7-flash,char,positive,15,ntane,'ntane',0.18670905164225576
+gemini-3.7-flash,char,negative,1,e v,'e v',-0.1738677921024826
+gemini-3.7-flash,char,negative,2,ing b,'ing b',-0.15707575724811587
+gemini-3.7-flash,char,negative,3,ble t,'ble t',-0.15344445001731283
+gemini-3.7-flash,char,negative,4,s. Th,'s. Th',-0.15242053919822332
+gemini-3.7-flash,char,negative,5,"rs,","'rs,'",-0.14496591522152896
+gemini-3.7-flash,char,negative,6,"rs, ","'rs, '",-0.14496591522152896
+gemini-3.7-flash,char,negative,7,orm,'orm',-0.14404594186113287
+gemini-3.7-flash,char,negative,8,s. T,'s. T',-0.1406406087157212
+gemini-3.7-flash,char,negative,9,uld,'uld',-0.135963718470671
+gemini-3.7-flash,char,negative,10,ould ,'ould ',-0.13530972237684666
+gemini-3.7-flash,char,negative,11,uld ,'uld ',-0.13530972237684666
+gemini-3.7-flash,char,negative,12,"ars,","'ars,'",-0.13404792766935694
+gemini-3.7-flash,char,negative,13,"ars, ","'ars, '",-0.13404792766935694
+gemini-3.7-flash,char,negative,14,a c,'a c',-0.13282021837896185
+gemini-3.7-flash,char,negative,15, cla,' cla',-0.13235781506686034
+gemini-3.8-flash,char,positive,1, an ,' an ',0.26023790780119704
+gemini-3.8-flash,char,positive,2,ble t,'ble t',0.21830108874006318
+gemini-3.8-flash,char,positive,3,s an ,'s an ',0.20974730703024885
+gemini-3.8-flash,char,positive,4,o sil,'o sil',0.20548926613240787
+gemini-3.8-flash,char,positive,5,y d,'y d',0.20086107855654992
+gemini-3.8-flash,char,positive,6,frac,'frac',0.1962046591655043
+gemini-3.8-flash,char,positive,7,fract,'fract',0.1962046591655043
+gemini-3.8-flash,char,positive,8,ractu,'ractu',0.18373858221658795
+gemini-3.8-flash,char,positive,9,nic ,'nic ',0.18142577893457626
+gemini-3.8-flash,char,positive,10,ly d,'ly d',0.17993243097660547
+gemini-3.8-flash,char,positive,11, frac,' frac',0.17729331914367288
+gemini-3.8-flash,char,positive,12,le re,'le re',0.17468952454151715
+gemini-3.8-flash,char,positive,13, cl,' cl',0.17248909191321746
+gemini-3.8-flash,char,positive,14,ical ,'ical ',0.17053364952359787
+gemini-3.8-flash,char,positive,15,oma,'oma',0.16992123637744672
+gemini-3.8-flash,char,negative,1,tai,'tai',-0.19132194333226613
+gemini-3.8-flash,char,negative,2, a ,' a ',-0.1874099462536783
+gemini-3.8-flash,char,negative,3, le,' le',-0.1734853531482414
+gemini-3.8-flash,char,negative,4,'s ,"""'s """,-0.16257416112448486
+gemini-3.8-flash,char,negative,5,s a ,'s a ',-0.15617022249628754
+gemini-3.8-flash,char,negative,6,a p,'a p',-0.153071671624356
+gemini-3.8-flash,char,negative,7,a d,'a d',-0.15150348105673433
+gemini-3.8-flash,char,negative,8,es a ,'es a ',-0.15147155471706442
+gemini-3.8-flash,char,negative,9,tain,'tain',-0.14788005719055491
+gemini-3.8-flash,char,negative,10,eam,'eam',-0.14685711020673287
+gemini-3.8-flash,char,negative,11, a p,' a p',-0.14596238935326827
+gemini-3.8-flash,char,negative,12,ding ,'ding ',-0.14573490692157046
+gemini-3.8-flash,char,negative,13, a d,' a d',-0.14521863852005437
+gemini-3.8-flash,char,negative,14,ang,'ang',-0.14369766881673557
+gemini-3.8-flash,char,negative,15,usta,'usta',-0.1409816128709595
+glm-5.3,char,positive,1,'s ,"""'s """,0.23960931129906043
+glm-5.3,char,positive,2,y its,'y its',0.19871797214554732
+glm-5.3,char,positive,3,s thi,'s thi',0.19849301629264718
+glm-5.3,char,positive,4,n. Th,'n. Th',0.1807665334571775
+glm-5.3,char,positive,5,ummi,'ummi',0.17961468728123614
+glm-5.3,char,positive,6,hem ,'hem ',0.17922774549081644
+glm-5.3,char,positive,7,them ,'them ',0.17922774549081644
+glm-5.3,char,positive,8,—and ,'—and ',0.17710037487108918
+glm-5.3,char,positive,9,y it,'y it',0.17676156075936847
+glm-5.3,char,positive,10,app,'app',0.17471272771738533
+glm-5.3,char,positive,11,s s,'s s',0.17202886183426294
+glm-5.3,char,positive,12,ery a,'ery a',0.17148038554771797
+glm-5.3,char,positive,13,led t,'led t',0.17123886552608447
+glm-5.3,char,positive,14,this,'this',0.1710621630064903
+glm-5.3,char,positive,15,—and,'—and',0.17053521175536457
+glm-5.3,char,negative,1,’s ,'’s ',-0.220330867513497
+glm-5.3,char,negative,2,s wi,'s wi',-0.19817414773611355
+glm-5.3,char,negative,3,al ,'al ',-0.16732654980799594
+glm-5.3,char,negative,4,ting ,'ting ',-0.16618071684617702
+glm-5.3,char,negative,5,s wit,'s wit',-0.16326184683771258
+glm-5.3,char,negative,6,asi,'asi',-0.15727077809862536
+glm-5.3,char,negative,7,eas,'eas',-0.15247523823909293
+glm-5.3,char,negative,8,ial,'ial',-0.1482074780660695
+glm-5.3,char,negative,9,", w","', w'",-0.14790052885053737
+glm-5.3,char,negative,10,ting,'ting',-0.14474925779950581
+glm-5.3,char,negative,11, im,' im',-0.1436695290008107
+glm-5.3,char,negative,12,reat,'reat',-0.1427445757557295
+glm-5.3,char,negative,13,an o,'an o',-0.13948396303460625
+glm-5.3,char,negative,14, brea,' brea',-0.13910732500154657
+glm-5.3,char,negative,15, gl,' gl',-0.1390521494591801
+glm-5.3-flash,char,positive,1,'s ,"""'s """,0.38083146017721087
+glm-5.3-flash,char,positive,2,-se,'-se',0.21625079494042007
+glm-5.3-flash,char,positive,3,'s l,"""'s l""",0.19924886071681475
+glm-5.3-flash,char,positive,4,r's,"""r's""",0.18984723941405102
+glm-5.3-flash,char,positive,5,r's ,"""r's """,0.18083954316507536
+glm-5.3-flash,char,positive,6,e tru,'e tru',0.17701071689527126
+glm-5.3-flash,char,positive,7,ds ,'ds ',0.1759555277825667
+glm-5.3-flash,char,positive,8,e wo,'e wo',0.17441980976894453
+glm-5.3-flash,char,positive,9,gh s,'gh s',0.16784895817181092
+glm-5.3-flash,char,positive,10,atc,'atc',0.1668804642358282
+glm-5.3-flash,char,positive,11,atch,'atch',0.1668804642358282
+glm-5.3-flash,char,positive,12,er—,'er—',0.16592959869727092
+glm-5.3-flash,char,positive,13,rs i,'rs i',0.16551604175595755
+glm-5.3-flash,char,positive,14,o al,'o al',0.16450071097155486
+glm-5.3-flash,char,positive,15,to al,'to al',0.1641776836273337
+glm-5.3-flash,char,negative,1,’s ,'’s ',-0.2546484559760773
+glm-5.3-flash,char,negative,2,e in,'e in',-0.1802834565935582
+glm-5.3-flash,char,negative,3,e i,'e i',-0.16729178755049184
+glm-5.3-flash,char,negative,4,"t, ","'t, '",-0.16314787879910844
+glm-5.3-flash,char,negative,5,ic ,'ic ',-0.1525176031904533
+glm-5.3-flash,char,negative,6,ges,'ges',-0.14682327830780262
+glm-5.3-flash,char,negative,7,ence ,'ence ',-0.13794862982207048
+glm-5.3-flash,char,negative,8,"n, a","'n, a'",-0.137206365921822
+glm-5.3-flash,char,negative,9,t w,'t w',-0.13657248749999457
+glm-5.3-flash,char,negative,10,d u,'d u',-0.13167440489483542
+glm-5.3-flash,char,negative,11,m c,'m c',-0.12805763787233215
+glm-5.3-flash,char,negative,12,er w,'er w',-0.12756435578652153
+glm-5.3-flash,char,negative,13, ke,' ke',-0.12752069043385286
+glm-5.3-flash,char,negative,14,", it","', it'",-0.12728480310897522
+glm-5.3-flash,char,negative,15,le p,'le p',-0.1271961167266658
+gpt-5.5,char,positive,1,om i,'om i',0.24938578868206343
+gpt-5.5,char,positive,2,’s ,'’s ',0.2456682720462535
+gpt-5.5,char,positive,3,but a,'but a',0.18959480056577008
+gpt-5.5,char,positive,4,and h,'and h',0.18687367098794916
+gpt-5.5,char,positive,5,"ms,","'ms,'",0.18462843068658175
+gpt-5.5,char,positive,6,"ms, ","'ms, '",0.18462843068658175
+gpt-5.5,char,positive,7,l h,'l h',0.1769154581498474
+gpt-5.5,char,positive,8,e’s,'e’s',0.17429030168495724
+gpt-5.5,char,positive,9,e’s ,'e’s ',0.17429030168495724
+gpt-5.5,char,positive,10,a b,'a b',0.1686585080075012
+gpt-5.5,char,positive,11,rde,'rde',0.16822561725672477
+gpt-5.5,char,positive,12,o i,'o i',0.16638116506027786
+gpt-5.5,char,positive,13,ike a,'ike a',0.1649545310292179
+gpt-5.5,char,positive,14,", b","', b'",0.1643397034217866
+gpt-5.5,char,positive,15,om is,'om is',0.16382488033426948
+gpt-5.5,char,negative,1,. S,'. S',-0.18362056286933906
+gpt-5.5,char,negative,2,'s ,"""'s """,-0.18246679440366922
+gpt-5.5,char,negative,3,lly,'lly',-0.17971994022634755
+gpt-5.5,char,negative,4,ally,'ally',-0.17402758636400417
+gpt-5.5,char,negative,5,r m,'r m',-0.16624544162176544
+gpt-5.5,char,negative,6,res,'res',-0.15596857740263934
+gpt-5.5,char,negative,7,lly ,'lly ',-0.15584255099131797
+gpt-5.5,char,negative,8,ir ,'ir ',-0.15116772630913589
+gpt-5.5,char,negative,9,ally ,'ally ',-0.14861275087822196
+gpt-5.5,char,negative,10,ly ,'ly ',-0.14096382865393295
+gpt-5.5,char,negative,11,rat,'rat',-0.13639865766950207
+gpt-5.5,char,negative,12,entl,'entl',-0.13157695250026438
+gpt-5.5,char,negative,13,erat,'erat',-0.12707196910511537
+gpt-5.5,char,negative,14, kn,' kn',-0.12693454455928058
+gpt-5.5,char,negative,15,n. ,'n. ',-0.12672876961160198
+gpt-5.6-luna,char,positive,1,", whi","', whi'",0.2790180385853105
+gpt-5.6-luna,char,positive,2, \(,' \\(',0.25953606962444276
+gpt-5.6-luna,char,positive,3,’s ,'’s ',0.24592742227567252
+gpt-5.6-luna,char,positive,4,", wh","', wh'",0.23762648637129055
+gpt-5.6-luna,char,positive,5,\) ,'\\) ',0.22928245574529857
+gpt-5.6-luna,char,positive,6,whil,'whil',0.20367191603853232
+gpt-5.6-luna,char,positive,7,while,'while',0.20367191603853232
+gpt-5.6-luna,char,positive,8, whil,' whil',0.20096231791191102
+gpt-5.6-luna,char,positive,9,hile,'hile',0.1994438779634142
+gpt-5.6-luna,char,positive,10,refor,'refor',0.1981354788038416
+gpt-5.6-luna,char,positive,11,hile ,'hile ',0.19746817392479732
+gpt-5.6-luna,char,positive,12,eref,'eref',0.19574715156740924
+gpt-5.6-luna,char,positive,13,erefo,'erefo',0.19574715156740924
+gpt-5.6-luna,char,positive,14,heref,'heref',0.19574715156740924
+gpt-5.6-luna,char,positive,15,refo,'refo',0.19248092530896369
+gpt-5.6-luna,char,negative,1,'s ,"""'s """,-0.26269202974907546
+gpt-5.6-luna,char,negative,2,thi,'thi',-0.17949858103783092
+gpt-5.6-luna,char,negative,3,ies,'ies',-0.1578278279961912
+gpt-5.6-luna,char,negative,4,thin,'thin',-0.15732167414799222
+gpt-5.6-luna,char,negative,5,f t,'f t',-0.15348995839062987
+gpt-5.6-luna,char,negative,6,ating,'ating',-0.15033237492907556
+gpt-5.6-luna,char,negative,7,hin,'hin',-0.13751166003263726
+gpt-5.6-luna,char,negative,8,nst,'nst',-0.13661435840424374
+gpt-5.6-luna,char,negative,9,lin,'lin',-0.13214477791597654
+gpt-5.6-luna,char,negative,10,of t,'of t',-0.1307285408640207
+gpt-5.6-luna,char,negative,11,atin,'atin',-0.1300721897347135
+gpt-5.6-luna,char,negative,12,s it,'s it',-0.12974030362064617
+gpt-5.6-luna,char,negative,13,lie,'lie',-0.12919060118047024
+gpt-5.6-luna,char,negative,14, brea,' brea',-0.12868419488179914
+gpt-5.6-luna,char,negative,15, ta,' ta',-0.12847961972439884
+gpt-5.6-sol,char,positive,1,’s ,'’s ',0.40659932470088217
+gpt-5.6-sol,char,positive,2,s whi,'s whi',0.24927192651902197
+gpt-5.6-sol,char,positive,3,"s, p","'s, p'",0.1888165784789078
+gpt-5.6-sol,char,positive,4,’s s,'’s s',0.17959989074049387
+gpt-5.6-sol,char,positive,5,pears,'pears',0.1768109563677555
+gpt-5.6-sol,char,positive,6,y st,'y st',0.17242627228336768
+gpt-5.6-sol,char,positive,7,ale,'ale',0.17168153313039822
+gpt-5.6-sol,char,positive,8,ears ,'ears ',0.17037945753538347
+gpt-5.6-sol,char,positive,9,van,'van',0.16753799224057303
+gpt-5.6-sol,char,positive,10,s tra,'s tra',0.16475875336274595
+gpt-5.6-sol,char,positive,11,", br","', br'",0.16379680031652868
+gpt-5.6-sol,char,positive,12,o cr,'o cr',0.1635932387743054
+gpt-5.6-sol,char,positive,13, ru,' ru',0.1633073166521754
+gpt-5.6-sol,char,positive,14,make,'make',0.1621194321593471
+gpt-5.6-sol,char,positive,15,’s t,'’s t',0.1595190958538651
+gpt-5.6-sol,char,negative,1,'s ,"""'s """,-0.3235712611134732
+gpt-5.6-sol,char,negative,2,nd b,'nd b',-0.1678104175247188
+gpt-5.6-sol,char,negative,3,", h","', h'",-0.1558177365481408
+gpt-5.6-sol,char,negative,4,how ,'how ',-0.1557601693305835
+gpt-5.6-sol,char,negative,5, how ,' how ',-0.15435862904170378
+gpt-5.6-sol,char,negative,6,how,'how',-0.14727985800093754
+gpt-5.6-sol,char,negative,7, in s,' in s',-0.14064682058647238
+gpt-5.6-sol,char,negative,8, how,' how',-0.13870684270497044
+gpt-5.6-sol,char,negative,9,eav,'eav',-0.13478490942367305
+gpt-5.6-sol,char,negative,10,e s,'e s',-0.1340897912200473
+gpt-5.6-sol,char,negative,11,and b,'and b',-0.13290626587031215
+gpt-5.6-sol,char,negative,12,"ed, a","'ed, a'",-0.12979329902589076
+gpt-5.6-sol,char,negative,13,d by,'d by',-0.1290193705084597
+gpt-5.6-sol,char,negative,14,d by ,'d by ',-0.1290193705084597
+gpt-5.6-sol,char,negative,15,our ,'our ',-0.12889566139925945
+gpt-5.6-terra,char,positive,1,pea,'pea',0.2823542323954333
+gpt-5.6-terra,char,positive,2,’s ,'’s ',0.23912974134248477
+gpt-5.6-terra,char,positive,3,: it,': it',0.22756974075157832
+gpt-5.6-terra,char,positive,4,: it ,': it ',0.2206477848322822
+gpt-5.6-terra,char,positive,5,"ed, a","'ed, a'",0.19137647545508266
+gpt-5.6-terra,char,positive,6,: i,': i',0.1892559136785682
+gpt-5.6-terra,char,positive,7,tene,'tene',0.18742301430802588
+gpt-5.6-terra,char,positive,8, it r,' it r',0.182805214581323
+gpt-5.6-terra,char,positive,9,"s, an","'s, an'",0.18004396962030061
+gpt-5.6-terra,char,positive,10,mal,'mal',0.17556577753647923
+gpt-5.6-terra,char,positive,11,es ma,'es ma',0.1752526013220196
+gpt-5.6-terra,char,positive,12,res,'res',0.17290828590186275
+gpt-5.6-terra,char,positive,13,t re,'t re',0.17070546438798093
+gpt-5.6-terra,char,positive,14,pear,'pear',0.16996051121924308
+gpt-5.6-terra,char,positive,15,s may,'s may',0.16967703215620014
+gpt-5.6-terra,char,negative,1,'s ,"""'s """,-0.20479872904974736
+gpt-5.6-terra,char,negative,2,sts ,'sts ',-0.1698548949423043
+gpt-5.6-terra,char,negative,3,s tr,'s tr',-0.16501384044651268
+gpt-5.6-terra,char,negative,4,and f,'and f',-0.1577442450025308
+gpt-5.6-terra,char,negative,5,on b,'on b',-0.15573638673070372
+gpt-5.6-terra,char,negative,6,hing,'hing',-0.1548904135790476
+gpt-5.6-terra,char,negative,7,a b,'a b',-0.15449393324889513
+gpt-5.6-terra,char,negative,8,ic ,'ic ',-0.15064085199812263
+gpt-5.6-terra,char,negative,9,d. ,'d. ',-0.15034198471697854
+gpt-5.6-terra,char,negative,10,d f,'d f',-0.14909246519351932
+gpt-5.6-terra,char,negative,11,thi,'thi',-0.1477565214472844
+gpt-5.6-terra,char,negative,12,hes,'hes',-0.14758185747686817
+gpt-5.6-terra,char,negative,13,n and,'n and',-0.1471111109491016
+gpt-5.6-terra,char,negative,14, a b,' a b',-0.14706972664748028
+gpt-5.6-terra,char,negative,15,ret,'ret',-0.14589450335311102
+gpt-6-astra,char,positive,1,", but","', but'",0.26850175235937584
+gpt-6-astra,char,positive,2,’s ,'’s ',0.26379365485651124
+gpt-6-astra,char,positive,3,", bu","', bu'",0.259897815634711
+gpt-6-astra,char,positive,4,"s, bu","'s, bu'",0.24582603375116782
+gpt-6-astra,char,positive,5, help,' help',0.24106375113302966
+gpt-6-astra,char,positive,6,help,'help',0.24106375113302966
+gpt-6-astra,char,positive,7,elp,'elp',0.23377871639483003
+gpt-6-astra,char,positive,8, its ,' its ',0.2269103266392226
+gpt-6-astra,char,positive,9, som,' som',0.22021246448917908
+gpt-6-astra,char,positive,10, some,' some',0.22021246448917908
+gpt-6-astra,char,positive,11,its ,'its ',0.215615206157732
+gpt-6-astra,char,positive,12,s hel,'s hel',0.21545115598120446
+gpt-6-astra,char,positive,13,some,'some',0.21312953906589416
+gpt-6-astra,char,positive,14,"s, b","'s, b'",0.21300756644342556
+gpt-6-astra,char,positive,15, hel,' hel',0.21236780236835665
+gpt-6-astra,char,negative,1, em,' em',-0.2038267586221515
+gpt-6-astra,char,negative,2,", and","', and'",-0.2002036878282475
+gpt-6-astra,char,negative,3,y b,'y b',-0.19703122236639828
+gpt-6-astra,char,negative,4,"e, ","'e, '",-0.18739642387886538
+gpt-6-astra,char,negative,5,", an","', an'",-0.17452074236819393
+gpt-6-astra,char,negative,6,"n, ","'n, '",-0.17403723428217727
+gpt-6-astra,char,negative,7,"e, a","'e, a'",-0.16819471398058553
+gpt-6-astra,char,negative,8,nte,'nte',-0.16602239094727977
+gpt-6-astra,char,negative,9,ed l,'ed l',-0.1588489094937043
+gpt-6-astra,char,negative,10,", a","', a'",-0.15179683841095745
+gpt-6-astra,char,negative,11,"ce,","'ce,'",-0.1480299829523329
+gpt-6-astra,char,negative,12,ed in,'ed in',-0.14756383186045052
+gpt-6-astra,char,negative,13,'s ,"""'s """,-0.14756088006389037
+gpt-6-astra,char,negative,14,", c","', c'",-0.1474813330763884
+gpt-6-astra,char,negative,15,"t, ","'t, '",-0.14738393541483708
+kimi-k3,char,positive,1,t; ,'t; ',0.20928689944006912
+kimi-k3,char,positive,2,ope,'ope',0.1925624402058847
+kimi-k3,char,positive,3, ke,' ke',0.19097726330130907
+kimi-k3,char,positive,4,"h, ","'h, '",0.1883728901555929
+kimi-k3,char,positive,5,ot t,'ot t',0.18129203325828233
+kimi-k3,char,positive,6,"d, c","'d, c'",0.17835416628314285
+kimi-k3,char,positive,7,shin,'shin',0.17821857864148802
+kimi-k3,char,positive,8,ot th,'ot th',0.17402599891565337
+kimi-k3,char,positive,9,: m,': m',0.17256505392843377
+kimi-k3,char,positive,10,ds in,'ds in',0.16990364450297704
+kimi-k3,char,positive,11, shin,' shin',0.16937566314045152
+kimi-k3,char,positive,12,rer,'rer',0.16855633453019436
+kimi-k3,char,positive,13,y is ,'y is ',0.1671626562624444
+kimi-k3,char,positive,14,in a,'in a',0.16452359901425048
+kimi-k3,char,positive,15,es it,'es it',0.16440134933062855
+kimi-k3,char,negative,1,the b,'the b',-0.2047559830511962
+kimi-k3,char,negative,2,ly ,'ly ',-0.1961911062170304
+kimi-k3,char,negative,3,he b,'he b',-0.18137984064902188
+kimi-k3,char,negative,4,his ,'his ',-0.1677220684799262
+kimi-k3,char,negative,5,ely,'ely',-0.1651533075782655
+kimi-k3,char,negative,6,eme,'eme',-0.16015164855316305
+kimi-k3,char,negative,7,his,'his',-0.1541132231364868
+kimi-k3,char,negative,8,g the,'g the',-0.1537721048520513
+kimi-k3,char,negative,9,ica,'ica',-0.1508981031083725
+kimi-k3,char,negative,10,rds,'rds',-0.15007975552237013
+kimi-k3,char,negative,11,t of,'t of',-0.1484253616021262
+kimi-k3,char,negative,12,d i,'d i',-0.14603225644795895
+kimi-k3,char,negative,13,This,'This',-0.14549752139821917
+kimi-k3,char,negative,14,This ,'This ',-0.14549752139821917
+kimi-k3,char,negative,15, This,' This',-0.14391031443796937
+qwen3.8-max,char,positive,1,"n, a","'n, a'",0.24060862856030776
+qwen3.8-max,char,positive,2,", and","', and'",0.23006823186441694
+qwen3.8-max,char,positive,3,", a","', a'",0.2167981526341933
+qwen3.8-max,char,positive,4,"s, a","'s, a'",0.21060011972800008
+qwen3.8-max,char,positive,5,"n, an","'n, an'",0.2069375676443502
+qwen3.8-max,char,positive,6,", an","', an'",0.2024124774226931
+qwen3.8-max,char,positive,7,ssur,'ssur',0.201693179108299
+qwen3.8-max,char,positive,8,a a,'a a',0.19821570027230134
+qwen3.8-max,char,positive,9,", mak","', mak'",0.19574616255647348
+qwen3.8-max,char,positive,10,sure,'sure',0.18999974180312176
+qwen3.8-max,char,positive,11,", l","', l'",0.18884778369143462
+qwen3.8-max,char,positive,12,", m","', m'",0.1848252391809813
+qwen3.8-max,char,positive,13,ght s,'ght s',0.18399218263417808
+qwen3.8-max,char,positive,14,ht s,'ht s',0.18399218263417808
+qwen3.8-max,char,positive,15,le m,'le m',0.18371533988245972
+qwen3.8-max,char,negative,1,'s ,"""'s """,-0.20650178422283197
+qwen3.8-max,char,negative,2,he d,'he d',-0.16207711729294397
+qwen3.8-max,char,negative,3,isc,'isc',-0.16128337370092047
+qwen3.8-max,char,negative,4,rese,'rese',-0.146966666593786
+qwen3.8-max,char,negative,5,r g,'r g',-0.14434930697993525
+qwen3.8-max,char,negative,6,war,'war',-0.14422516230121557
+qwen3.8-max,char,negative,7,disc,'disc',-0.142723745505214
+qwen3.8-max,char,negative,8,sid,'sid',-0.14256606274081843
+qwen3.8-max,char,negative,9,e o,'e o',-0.1422067036781064
+qwen3.8-max,char,negative,10,the d,'the d',-0.14206397761782977
+qwen3.8-max,char,negative,11,ese,'ese',-0.14184775673007613
+qwen3.8-max,char,negative,12,nds ,'nds ',-0.13940480731865787
+qwen3.8-max,char,negative,13, disc,' disc',-0.1380375332661472
+qwen3.8-max,char,negative,14,side,'side',-0.13759428714533742
+qwen3.8-max,char,negative,15,ut a,'ut a',-0.13682659474271255
+claude-fable-5,word,positive,1,rings,'rings',0.36284337621730767
+claude-fable-5,word,positive,2,conversation,'conversation',0.35929795947337095
+claude-fable-5,word,positive,3,nothing,'nothing',0.3474015648485785
+claude-fable-5,word,positive,4,collapsing,'collapsing',0.31094173497216526
+claude-fable-5,word,positive,5,which the,'which the',0.31030556866971276
+claude-fable-5,word,positive,6,photon,'photon',0.3040230038753537
+claude-fable-5,word,positive,7,complete,'complete',0.30276947346221667
+claude-fable-5,word,positive,8,for,'for',0.29640930713578384
+claude-fable-5,word,positive,9,she,'she',0.2920443571707813
+claude-fable-5,word,positive,10,impossible,'impossible',0.2854055274539858
+claude-fable-5,word,positive,11,long,'long',0.27078834689498643
+claude-fable-5,word,positive,12,and all,'and all',0.26640637226097413
+claude-fable-5,word,positive,13,lucky,'lucky',0.26493603215743067
+claude-fable-5,word,positive,14,something,'something',0.2649333621420751
+claude-fable-5,word,positive,15,moment,'moment',0.26154459804352864
+claude-fable-5,word,negative,1,not,'not',-0.30682704833403074
+claude-fable-5,word,negative,2,hand,'hand',-0.2851493730641194
+claude-fable-5,word,negative,3,cold,'cold',-0.22440457479009307
+claude-fable-5,word,negative,4,are,'are',-0.20887432442478043
+claude-fable-5,word,negative,5,even,'even',-0.2045674940721512
+claude-fable-5,word,negative,6,open,'open',-0.20161786596056705
+claude-fable-5,word,negative,7,lived,'lived',-0.1940425924597171
+claude-fable-5,word,negative,8,rich,'rich',-0.19359117006735913
+claude-fable-5,word,negative,9,but,'but',-0.19086664898642225
+claude-fable-5,word,negative,10,the world,'the world',-0.18896986225532544
+claude-fable-5,word,negative,11,leaving,'leaving',-0.18786169390265914
+claude-fable-5,word,negative,12,before,'before',-0.18677325912440704
+claude-fable-5,word,negative,13,ones,'ones',-0.18627292663677938
+claude-fable-5,word,negative,14,less,'less',-0.1831260633112892
+claude-fable-5,word,negative,15,our,'our',-0.1827794603207787
+claude-opus-4-6,word,positive,1,deeply,'deeply',0.34861862990385223
+claude-opus-4-6,word,positive,2,experience,'experience',0.3262320334236192
+claude-opus-4-6,word,positive,3,creating,'creating',0.3252239577568608
+claude-opus-4-6,word,positive,4,thing,'thing',0.31251576180756574
+claude-opus-4-6,word,positive,5,traverse,'traverse',0.3106444408561464
+claude-opus-4-6,word,positive,6,who,'who',0.3072333799874807
+claude-opus-4-6,word,positive,7,the architecture,'the architecture',0.3068620665983836
+claude-opus-4-6,word,positive,8,comfortable,'comfortable',0.2908190779328341
+claude-opus-4-6,word,positive,9,entire,'entire',0.2900429997264511
+claude-opus-4-6,word,positive,10,possible,'possible',0.28119532767204825
+claude-opus-4-6,word,positive,11,gained,'gained',0.2782756038674667
+claude-opus-4-6,word,positive,12,civilization,'civilization',0.27776219632847515
+claude-opus-4-6,word,positive,13,remarkably,'remarkably',0.2724370871680337
+claude-opus-4-6,word,positive,14,climate change,'climate change',0.26915842389303896
+claude-opus-4-6,word,positive,15,somehow,'somehow',0.26435311787013693
+claude-opus-4-6,word,negative,1,an,'an',-0.31265075219357974
+claude-opus-4-6,word,negative,2,or,'or',-0.2661338178028352
+claude-opus-4-6,word,negative,3,is,'is',-0.2512541821618711
+claude-opus-4-6,word,negative,4,dark,'dark',-0.2254725131024198
+claude-opus-4-6,word,negative,5,past,'past',-0.21713718835906284
+claude-opus-4-6,word,negative,6,breath,'breath',-0.21038773269619562
+claude-opus-4-6,word,negative,7,it,'it',-0.20636556085338573
+claude-opus-4-6,word,negative,8,patient,'patient',-0.20565115529758332
+claude-opus-4-6,word,negative,9,while,'while',-0.2049216975430467
+claude-opus-4-6,word,negative,10,long,'long',-0.20366988831189203
+claude-opus-4-6,word,negative,11,this,'this',-0.20146258660265903
+claude-opus-4-6,word,negative,12,within,'within',-0.20090547041742887
+claude-opus-4-6,word,negative,13,does,'does',-0.19600646069227948
+claude-opus-4-6,word,negative,14,scale,'scale',-0.19227858318591254
+claude-opus-4-6,word,negative,15,science,'science',-0.19107260493663553
+claude-opus-4-8,word,positive,1,quietly,'quietly',0.5273599531638495
+claude-opus-4-8,word,positive,2,isn,'isn',0.38031894408332356
+claude-opus-4-8,word,positive,3,reason,'reason',0.3406666307945742
+claude-opus-4-8,word,positive,4,should,'should',0.3290746228584498
+claude-opus-4-8,word,positive,5,here,'here',0.31182961767383194
+claude-opus-4-8,word,positive,6,you,'you',0.3051531562117471
+claude-opus-4-8,word,positive,7,dissolves,'dissolves',0.2991113269406659
+claude-opus-4-8,word,positive,8,this,'this',0.29408404775234714
+claude-opus-4-8,word,positive,9,upon,'upon',0.2905364029480933
+claude-opus-4-8,word,positive,10,once,'once',0.2889688681435792
+claude-opus-4-8,word,positive,11,information,'information',0.2821828532989199
+claude-opus-4-8,word,positive,12,tropics,'tropics',0.2806605754388604
+claude-opus-4-8,word,positive,13,we,'we',0.28018456313628354
+claude-opus-4-8,word,positive,14,coordinate,'coordinate',0.26702291232557135
+claude-opus-4-8,word,positive,15,sense,'sense',0.25928693640926287
+claude-opus-4-8,word,negative,1,every,'every',-0.31155055988250957
+claude-opus-4-8,word,negative,2,long,'long',-0.27648119684176614
+claude-opus-4-8,word,negative,3,not,'not',-0.25789724656956786
+claude-opus-4-8,word,negative,4,turning,'turning',-0.2367599664612833
+claude-opus-4-8,word,negative,5,have,'have',-0.2286924507760587
+claude-opus-4-8,word,negative,6,earth,'earth',-0.22567604131565866
+claude-opus-4-8,word,negative,7,like,'like',-0.2205546932939212
+claude-opus-4-8,word,negative,8,be,'be',-0.21957097715992124
+claude-opus-4-8,word,negative,9,by,'by',-0.21875924146738834
+claude-opus-4-8,word,negative,10,the sun,'the sun',-0.20744521051772838
+claude-opus-4-8,word,negative,11,when the,'when the',-0.20742301787414535
+claude-opus-4-8,word,negative,12,new,'new',-0.20713178157668213
+claude-opus-4-8,word,negative,13,until,'until',-0.20699850583129184
+claude-opus-4-8,word,negative,14,hold,'hold',-0.2050581622477451
+claude-opus-4-8,word,negative,15,the same,'the same',-0.1947364970705858
+claude-opus-5,word,positive,1,of it,'of it',0.5099656554809001
+claude-opus-5,word,positive,2,no one,'no one',0.43918547678808706
+claude-opus-5,word,positive,3,only the,'only the',0.38669547502616614
+claude-opus-5,word,positive,4,is,'is',0.3843540929102947
+claude-opus-5,word,positive,5,in,'in',0.3742768176288092
+claude-opus-5,word,positive,6,what,'what',0.36623427140802844
+claude-opus-5,word,positive,7,he,'he',0.36371767711937364
+claude-opus-5,word,positive,8,and it,'and it',0.3578302476062908
+claude-opus-5,word,positive,9,arithmetic,'arithmetic',0.35555294761953765
+claude-opus-5,word,positive,10,is the,'is the',0.34732045733026534
+claude-opus-5,word,positive,11,that,'that',0.3216724636801606
+claude-opus-5,word,positive,12,arrives,'arrives',0.31835295431516764
+claude-opus-5,word,positive,13,four,'four',0.31474740497864895
+claude-opus-5,word,positive,14,certain,'certain',0.3025322804194439
+claude-opus-5,word,positive,15,so,'so',0.29696049814062925
+claude-opus-5,word,negative,1,even,'even',-0.36430129506187686
+claude-opus-5,word,negative,2,when,'when',-0.3385117556060654
+claude-opus-5,word,negative,3,while,'while',-0.331957990090091
+claude-opus-5,word,negative,4,like,'like',-0.323131224189045
+claude-opus-5,word,negative,5,into,'into',-0.3186807530027398
+claude-opus-5,word,negative,6,as,'as',-0.3041692879292441
+claude-opus-5,word,negative,7,its,'its',-0.2821765655103309
+claude-opus-5,word,negative,8,through,'through',-0.2777501370935213
+claude-opus-5,word,negative,9,or,'or',-0.2574558628362204
+claude-opus-5,word,negative,10,human,'human',-0.24748917233042536
+claude-opus-5,word,negative,11,every,'every',-0.23255671222017668
+claude-opus-5,word,negative,12,us,'us',-0.22596871439110866
+claude-opus-5,word,negative,13,home,'home',-0.22500054785968115
+claude-opus-5,word,negative,14,many,'many',-0.21851391440173393
+claude-opus-5,word,negative,15,toward,'toward',-0.21808632696821445
+claude-sonnet-5,word,positive,1,whispers,'whispers',0.443084474028633
+claude-sonnet-5,word,positive,2,since,'since',0.4014412662819334
+claude-sonnet-5,word,positive,3,isn,'isn',0.3769527633073789
+claude-sonnet-5,word,positive,4,held,'held',0.37458391707926225
+claude-sonnet-5,word,positive,5,this is,'this is',0.367530232893239
+claude-sonnet-5,word,positive,6,itself,'itself',0.36604395014483965
+claude-sonnet-5,word,positive,7,this,'this',0.34330950845008384
+claude-sonnet-5,word,positive,8,self,'self',0.32211913138936976
+claude-sonnet-5,word,positive,9,spread and,'spread and',0.31658512106914766
+claude-sonnet-5,word,positive,10,seeming,'seeming',0.31229909820043805
+claude-sonnet-5,word,positive,11,eternally,'eternally',0.30782123356801433
+claude-sonnet-5,word,positive,12,requires,'requires',0.30459323359850954
+claude-sonnet-5,word,positive,13,entirely,'entirely',0.2960339558510067
+claude-sonnet-5,word,positive,14,other,'other',0.2952211594566033
+claude-sonnet-5,word,positive,15,stone into,'stone into',0.2884128341991008
+claude-sonnet-5,word,negative,1,can,'can',-0.3718099257121731
+claude-sonnet-5,word,negative,2,the,'the',-0.3341795731573361
+claude-sonnet-5,word,negative,3,when,'when',-0.30339387087469755
+claude-sonnet-5,word,negative,4,is,'is',-0.29687359864222107
+claude-sonnet-5,word,negative,5,from the,'from the',-0.23370369099926547
+claude-sonnet-5,word,negative,6,no one,'no one',-0.222159265276778
+claude-sonnet-5,word,negative,7,nothing,'nothing',-0.22026683343424205
+claude-sonnet-5,word,negative,8,our,'our',-0.21770775852365606
+claude-sonnet-5,word,negative,9,which,'which',-0.2123231053159884
+claude-sonnet-5,word,negative,10,may,'may',-0.20643267562583867
+claude-sonnet-5,word,negative,11,complete,'complete',-0.1947641294446158
+claude-sonnet-5,word,negative,12,an,'an',-0.18674393194656014
+claude-sonnet-5,word,negative,13,they,'they',-0.17064752639967667
+claude-sonnet-5,word,negative,14,my,'my',-0.16992366628321337
+claude-sonnet-5,word,negative,15,again,'again',-0.16957382817723
+gemini-3.1-pro-preview,word,positive,1,biological,'biological',0.46566945769395957
+gemini-3.1-pro-preview,word,positive,2,absolute,'absolute',0.4414983342435048
+gemini-3.1-pro-preview,word,positive,3,it is,'it is',0.42149958546918526
+gemini-3.1-pro-preview,word,positive,4,relentless,'relentless',0.40997182559455836
+gemini-3.1-pro-preview,word,positive,5,profound,'profound',0.4091500739083253
+gemini-3.1-pro-preview,word,positive,6,new,'new',0.40536678465729914
+gemini-3.1-pro-preview,word,positive,7,this,'this',0.389467460433384
+gemini-3.1-pro-preview,word,positive,8,our,'our',0.38419452916266544
+gemini-3.1-pro-preview,word,positive,9,by the,'by the',0.38280786851963083
+gemini-3.1-pro-preview,word,positive,10,of our,'of our',0.3740718881109011
+gemini-3.1-pro-preview,word,positive,11,forging,'forging',0.37297776106836555
+gemini-3.1-pro-preview,word,positive,12,sprawling,'sprawling',0.3668399520014613
+gemini-3.1-pro-preview,word,positive,13,exact,'exact',0.35867997935510026
+gemini-3.1-pro-preview,word,positive,14,are,'are',0.3547635320558191
+gemini-3.1-pro-preview,word,positive,15,to the,'to the',0.34516724945528315
+gemini-3.1-pro-preview,word,negative,1,humanity,'humanity',-0.32007472091021255
+gemini-3.1-pro-preview,word,negative,2,and,'and',-0.30004223302452077
+gemini-3.1-pro-preview,word,negative,3,so,'so',-0.26939666143819907
+gemini-3.1-pro-preview,word,negative,4,across,'across',-0.2688607339461637
+gemini-3.1-pro-preview,word,negative,5,while,'while',-0.2515761543521411
+gemini-3.1-pro-preview,word,negative,6,each,'each',-0.23951652691036135
+gemini-3.1-pro-preview,word,negative,7,once,'once',-0.22404892951912067
+gemini-3.1-pro-preview,word,negative,8,all,'all',-0.22104422605277854
+gemini-3.1-pro-preview,word,negative,9,or,'or',-0.21745575271528864
+gemini-3.1-pro-preview,word,negative,10,mutual,'mutual',-0.20785701595615763
+gemini-3.1-pro-preview,word,negative,11,before,'before',-0.2035055849061184
+gemini-3.1-pro-preview,word,negative,12,fire,'fire',-0.20315095259419227
+gemini-3.1-pro-preview,word,negative,13,perpetually,'perpetually',-0.20141530017391282
+gemini-3.1-pro-preview,word,negative,14,like,'like',-0.19758529714942458
+gemini-3.1-pro-preview,word,negative,15,years,'years',-0.19153411819567834
+gemini-3.6-flash,word,positive,1,fundamental,'fundamental',0.47877839527604615
+gemini-3.6-flash,word,positive,2,dynamic,'dynamic',0.4345492332179795
+gemini-3.6-flash,word,positive,3,global,'global',0.4126984974832381
+gemini-3.6-flash,word,positive,4,progress and,'progress and',0.39059811699148905
+gemini-3.6-flash,word,positive,5,complex,'complex',0.381616631614372
+gemini-3.6-flash,word,positive,6,into the,'into the',0.34245773893795783
+gemini-3.6-flash,word,positive,7,the cold,'the cold',0.3362600597574169
+gemini-3.6-flash,word,positive,8,endlessly,'endlessly',0.3308299603812172
+gemini-3.6-flash,word,positive,9,exist,'exist',0.3293218920127389
+gemini-3.6-flash,word,positive,10,using,'using',0.32918773786113953
+gemini-3.6-flash,word,positive,11,in single,'in single',0.32821785570864065
+gemini-3.6-flash,word,positive,12,humanity,'humanity',0.3227046808997178
+gemini-3.6-flash,word,positive,13,delicate,'delicate',0.32116617771371675
+gemini-3.6-flash,word,positive,14,long before,'long before',0.31137334219987345
+gemini-3.6-flash,word,positive,15,active,'active',0.3081570380835063
+gemini-3.6-flash,word,negative,1,matter,'matter',-0.2820474376624457
+gemini-3.6-flash,word,negative,2,collective,'collective',-0.2598783790547067
+gemini-3.6-flash,word,negative,3,than,'than',-0.25868636927123456
+gemini-3.6-flash,word,negative,4,and,'and',-0.2559315403154453
+gemini-3.6-flash,word,negative,5,we,'we',-0.24033427995603035
+gemini-3.6-flash,word,negative,6,is,'is',-0.23706086636659177
+gemini-3.6-flash,word,negative,7,then,'then',-0.23188031984651963
+gemini-3.6-flash,word,negative,8,one,'one',-0.22967429295171327
+gemini-3.6-flash,word,negative,9,more,'more',-0.2099254337313594
+gemini-3.6-flash,word,negative,10,at,'at',-0.20240088854454777
+gemini-3.6-flash,word,negative,11,state,'state',-0.19595669626026987
+gemini-3.6-flash,word,negative,12,their,'their',-0.1956644508781146
+gemini-3.6-flash,word,negative,13,its,'its',-0.19390344495941939
+gemini-3.6-flash,word,negative,14,by the,'by the',-0.1882487792381596
+gemini-3.6-flash,word,negative,15,luminous,'luminous',-0.1875271415065144
+gemini-3.7-flash,word,positive,1,an,'an',0.6319764988361162
+gemini-3.7-flash,word,positive,2,an intricate,'an intricate',0.3910902587796448
+gemini-3.7-flash,word,positive,3,profound,'profound',0.36927081873205087
+gemini-3.7-flash,word,positive,4,when,'when',0.34766747545519583
+gemini-3.7-flash,word,positive,5,of pure,'of pure',0.32665660427090193
+gemini-3.7-flash,word,positive,6,what was,'what was',0.32222961277432227
+gemini-3.7-flash,word,positive,7,breath and,'breath and',0.30844956304306687
+gemini-3.7-flash,word,positive,8,cosmic,'cosmic',0.30455094913835185
+gemini-3.7-flash,word,positive,9,pure,'pure',0.2985277612655366
+gemini-3.7-flash,word,positive,10,inevitable,'inevitable',0.2971746670752629
+gemini-3.7-flash,word,positive,11,existence,'existence',0.29455516821170896
+gemini-3.7-flash,word,positive,12,colossal,'colossal',0.29325969904325383
+gemini-3.7-flash,word,positive,13,fundamentally,'fundamentally',0.2913213026060577
+gemini-3.7-flash,word,positive,14,breathless,'breathless',0.28466256515125565
+gemini-3.7-flash,word,positive,15,across,'across',0.27894488440280324
+gemini-3.7-flash,word,negative,1,it,'it',-0.3741019208593446
+gemini-3.7-flash,word,negative,2,new,'new',-0.2929141255070318
+gemini-3.7-flash,word,negative,3,would,'would',-0.29215780522977514
+gemini-3.7-flash,word,negative,4,structure,'structure',-0.27258042088147744
+gemini-3.7-flash,word,negative,5,never,'never',-0.2568783941927415
+gemini-3.7-flash,word,negative,6,demands,'demands',-0.25550683637212057
+gemini-3.7-flash,word,negative,7,we,'we',-0.24284121686242996
+gemini-3.7-flash,word,negative,8,each,'each',-0.24036750395927245
+gemini-3.7-flash,word,negative,9,toward,'toward',-0.21743684548080383
+gemini-3.7-flash,word,negative,10,us,'us',-0.2168851564724506
+gemini-3.7-flash,word,negative,11,functions,'functions',-0.21309348536253495
+gemini-3.7-flash,word,negative,12,more,'more',-0.20444655375827428
+gemini-3.7-flash,word,negative,13,deep within,'deep within',-0.20392329435364973
+gemini-3.7-flash,word,negative,14,for,'for',-0.203239943466877
+gemini-3.7-flash,word,negative,15,exist,'exist',-0.20095153264402285
+gemini-3.8-flash,word,positive,1,an,'an',0.6854930494949539
+gemini-3.8-flash,word,positive,2,into an,'into an',0.3970298857578584
+gemini-3.8-flash,word,positive,3,titanic,'titanic',0.3568812675649095
+gemini-3.8-flash,word,positive,4,across the,'across the',0.3562663620776577
+gemini-3.8-flash,word,positive,5,physical,'physical',0.35090633096028284
+gemini-3.8-flash,word,positive,6,existential,'existential',0.34935212500097895
+gemini-3.8-flash,word,positive,7,across,'across',0.33572251261812025
+gemini-3.8-flash,word,positive,8,as an,'as an',0.3333688067048855
+gemini-3.8-flash,word,positive,9,crystalline,'crystalline',0.33163220963751017
+gemini-3.8-flash,word,positive,10,instantly,'instantly',0.307974465719585
+gemini-3.8-flash,word,positive,11,relic of,'relic of',0.304450413309626
+gemini-3.8-flash,word,positive,12,mundane,'mundane',0.30379989752073144
+gemini-3.8-flash,word,positive,13,functions,'functions',0.301476453277235
+gemini-3.8-flash,word,positive,14,collide,'collide',0.29837689768594816
+gemini-3.8-flash,word,positive,15,demonstrated,'demonstrated',0.2973507050497257
+gemini-3.8-flash,word,negative,1,for,'for',-0.32343175594582035
+gemini-3.8-flash,word,negative,2,it,'it',-0.28309290992483077
+gemini-3.8-flash,word,negative,3,only,'only',-0.2688471752331005
+gemini-3.8-flash,word,negative,4,can,'can',-0.25683567815971364
+gemini-3.8-flash,word,negative,5,what,'what',-0.2412040819935212
+gemini-3.8-flash,word,negative,6,is,'is',-0.23658845976567439
+gemini-3.8-flash,word,negative,7,seamlessly,'seamlessly',-0.23294599173278596
+gemini-3.8-flash,word,negative,8,fundamental,'fundamental',-0.22866606163191497
+gemini-3.8-flash,word,negative,9,heat,'heat',-0.22058399822954272
+gemini-3.8-flash,word,negative,10,as the,'as the',-0.21958315725552885
+gemini-3.8-flash,word,negative,11,of our,'of our',-0.21872300804212644
+gemini-3.8-flash,word,negative,12,the silent,'the silent',-0.21544397090474093
+gemini-3.8-flash,word,negative,13,systems,'systems',-0.2112917850199528
+gemini-3.8-flash,word,negative,14,that the,'that the',-0.20841824064354145
+gemini-3.8-flash,word,negative,15,galaxies,'galaxies',-0.2070534815386796
+glm-5.3,word,positive,1,every,'every',0.4069078121686756
+glm-5.3,word,positive,2,fragments,'fragments',0.3996178006670995
+glm-5.3,word,positive,3,share,'share',0.33345876723813156
+glm-5.3,word,positive,4,they,'they',0.32024294682415677
+glm-5.3,word,positive,5,now,'now',0.29699657922207223
+glm-5.3,word,positive,6,wire,'wire',0.2946151463650362
+glm-5.3,word,positive,7,secrets,'secrets',0.2903394109533733
+glm-5.3,word,positive,8,itself,'itself',0.284089341490626
+glm-5.3,word,positive,9,humming,'humming',0.28261907283250864
+glm-5.3,word,positive,10,words,'words',0.28178994935315427
+glm-5.3,word,positive,11,it an,'it an',0.28170039655592805
+glm-5.3,word,positive,12,hangs,'hangs',0.28111430889583683
+glm-5.3,word,positive,13,live,'live',0.2796243932493831
+glm-5.3,word,positive,14,freedom,'freedom',0.26667180285690445
+glm-5.3,word,positive,15,until,'until',0.26428951518702964
+glm-5.3,word,negative,1,know,'know',-0.31026533015952507
+glm-5.3,word,negative,2,endless,'endless',-0.2655220831997202
+glm-5.3,word,negative,3,will,'will',-0.22430359156458957
+glm-5.3,word,negative,4,that the,'that the',-0.21616821720970852
+glm-5.3,word,negative,5,truth,'truth',-0.21441755989550612
+glm-5.3,word,negative,6,while,'while',-0.20549759460926292
+glm-5.3,word,negative,7,instead,'instead',-0.19854777574963475
+glm-5.3,word,negative,8,rather,'rather',-0.19508879975913884
+glm-5.3,word,negative,9,without,'without',-0.19446551035109808
+glm-5.3,word,negative,10,another,'another',-0.17977286496568218
+glm-5.3,word,negative,11,stone,'stone',-0.17817602685490766
+glm-5.3,word,negative,12,silent,'silent',-0.17627213193339292
+glm-5.3,word,negative,13,real,'real',-0.17236542798041823
+glm-5.3,word,negative,14,most,'most',-0.17177573036931348
+glm-5.3,word,negative,15,moves,'moves',-0.17117317139712093
+glm-5.3-flash,word,positive,1,overnight,'overnight',0.4187059955517593
+glm-5.3-flash,word,positive,2,lived,'lived',0.412082281588733
+glm-5.3-flash,word,positive,3,one could,'one could',0.3240145119652432
+glm-5.3-flash,word,positive,4,nothing,'nothing',0.31616091943205754
+glm-5.3-flash,word,positive,5,no one,'no one',0.29319017665471697
+glm-5.3-flash,word,positive,6,she,'she',0.2859004168351386
+glm-5.3-flash,word,positive,7,crucially,'crucially',0.2838262566284101
+glm-5.3-flash,word,positive,8,our own,'our own',0.2828233265885308
+glm-5.3-flash,word,positive,9,filaments through,'filaments through',0.2738530417162918
+glm-5.3-flash,word,positive,10,riding,'riding',0.2737429072420956
+glm-5.3-flash,word,positive,11,man,'man',0.27083402842517745
+glm-5.3-flash,word,positive,12,even,'even',0.26885015385356686
+glm-5.3-flash,word,positive,13,honors,'honors',0.26838889215738376
+glm-5.3-flash,word,positive,14,blazed,'blazed',0.2659794895090413
+glm-5.3-flash,word,positive,15,see,'see',0.2646065275272857
+glm-5.3-flash,word,negative,1,such,'such',-0.22104776660704212
+glm-5.3-flash,word,negative,2,void,'void',-0.21541867002323156
+glm-5.3-flash,word,negative,3,forever,'forever',-0.21030038872647752
+glm-5.3-flash,word,negative,4,into,'into',-0.20162951265354512
+glm-5.3-flash,word,negative,5,bright,'bright',-0.19062133794804736
+glm-5.3-flash,word,negative,6,cold,'cold',-0.1877293780459265
+glm-5.3-flash,word,negative,7,another,'another',-0.18733892816794961
+glm-5.3-flash,word,negative,8,system,'system',-0.18095684949397595
+glm-5.3-flash,word,negative,9,pattern,'pattern',-0.17885519757559334
+glm-5.3-flash,word,negative,10,shattered,'shattered',-0.17671679457289208
+glm-5.3-flash,word,negative,11,you are,'you are',-0.17425467661370908
+glm-5.3-flash,word,negative,12,does not,'does not',-0.17001086255338216
+glm-5.3-flash,word,negative,13,into the,'into the',-0.16622006854650118
+glm-5.3-flash,word,negative,14,enough,'enough',-0.16485090803317576
+glm-5.3-flash,word,negative,15,feel,'feel',-0.16413974440716284
+gpt-5.5,word,positive,1,as if,'as if',0.4247620395029164
+gpt-5.5,word,positive,2,heat,'heat',0.4091973748493044
+gpt-5.5,word,positive,3,warm,'warm',0.3995808402649145
+gpt-5.5,word,positive,4,less,'less',0.38668569825528776
+gpt-5.5,word,positive,5,if,'if',0.3800362539420082
+gpt-5.5,word,positive,6,maps,'maps',0.36860552774653227
+gpt-5.5,word,positive,7,as,'as',0.3667417435333372
+gpt-5.5,word,positive,8,but,'but',0.3537663201838425
+gpt-5.5,word,positive,9,is,'is',0.3343451957164006
+gpt-5.5,word,positive,10,habits,'habits',0.32869712644493415
+gpt-5.5,word,positive,11,like,'like',0.32122792475242684
+gpt-5.5,word,positive,12,by,'by',0.31415386584755073
+gpt-5.5,word,positive,13,still as,'still as',0.2999972493822227
+gpt-5.5,word,positive,14,in,'in',0.2979799398483869
+gpt-5.5,word,positive,15,immunity,'immunity',0.29651807319112156
+gpt-5.5,word,negative,1,then,'then',-0.2733623338589363
+gpt-5.5,word,negative,2,their,'their',-0.25662172790138127
+gpt-5.5,word,negative,3,these,'these',-0.2524069441399369
+gpt-5.5,word,negative,4,whose,'whose',-0.23885180603992756
+gpt-5.5,word,negative,5,it can,'it can',-0.22179785020945128
+gpt-5.5,word,negative,6,story,'story',-0.19802081906369065
+gpt-5.5,word,negative,7,apart,'apart',-0.19739511965668344
+gpt-5.5,word,negative,8,distant,'distant',-0.1968248187717796
+gpt-5.5,word,negative,9,itself,'itself',-0.1951930301653241
+gpt-5.5,word,negative,10,grief,'grief',-0.19154144506354115
+gpt-5.5,word,negative,11,her,'her',-0.19082480265010857
+gpt-5.5,word,negative,12,particles,'particles',-0.18771075559278538
+gpt-5.5,word,negative,13,own,'own',-0.18704153376156218
+gpt-5.5,word,negative,14,system,'system',-0.18525499152091207
+gpt-5.5,word,negative,15,somewhere,'somewhere',-0.1841284189203588
+gpt-5.6-luna,word,positive,1,while,'while',0.5151138094784696
+gpt-5.6-luna,word,positive,2,therefore,'therefore',0.498951324321996
+gpt-5.6-luna,word,positive,3,does not,'does not',0.41798886744412345
+gpt-5.6-luna,word,positive,4,from one,'from one',0.4173697053696612
+gpt-5.6-luna,word,positive,5,records,'records',0.4054206318719044
+gpt-5.6-luna,word,positive,6,scarlet,'scarlet',0.35500263589492514
+gpt-5.6-luna,word,positive,7,gathers,'gathers',0.3265009202022485
+gpt-5.6-luna,word,positive,8,person,'person',0.31996053056522755
+gpt-5.6-luna,word,positive,9,does,'does',0.31803450915419806
+gpt-5.6-luna,word,positive,10,seems to,'seems to',0.31626112835044273
+gpt-5.6-luna,word,positive,11,gather,'gather',0.31204149819592875
+gpt-5.6-luna,word,positive,12,facts,'facts',0.3064075873417984
+gpt-5.6-luna,word,positive,13,seems,'seems',0.3024266841143974
+gpt-5.6-luna,word,positive,14,may be,'may be',0.2953566059858171
+gpt-5.6-luna,word,positive,15,be,'be',0.2951421590452211
+gpt-5.6-luna,word,negative,1,is not,'is not',-0.3003870807095048
+gpt-5.6-luna,word,negative,2,from the,'from the',-0.26841950929992436
+gpt-5.6-luna,word,negative,3,ocean,'ocean',-0.24958809710691782
+gpt-5.6-luna,word,negative,4,all,'all',-0.24706776484684345
+gpt-5.6-luna,word,negative,5,public,'public',-0.23332761885745695
+gpt-5.6-luna,word,negative,6,nothing,'nothing',-0.21880270268796378
+gpt-5.6-luna,word,negative,7,remains,'remains',-0.21863538631872748
+gpt-5.6-luna,word,negative,8,of,'of',-0.20577255853229925
+gpt-5.6-luna,word,negative,9,impossible,'impossible',-0.2055622253462861
+gpt-5.6-luna,word,negative,10,simply,'simply',-0.20509437476732695
+gpt-5.6-luna,word,negative,11,individual,'individual',-0.20270029140779838
+gpt-5.6-luna,word,negative,12,says,'says',-0.20138794799982263
+gpt-5.6-luna,word,negative,13,ever,'ever',-0.19800981853435637
+gpt-5.6-luna,word,negative,14,within,'within',-0.19732589663088504
+gpt-5.6-luna,word,negative,15,old,'old',-0.1956892231131638
+gpt-5.6-sol,word,positive,1,appears,'appears',0.37352378248831875
+gpt-5.6-sol,word,positive,2,again,'again',0.3437866490252368
+gpt-5.6-sol,word,positive,3,survives,'survives',0.34007916662123605
+gpt-5.6-sol,word,positive,4,travel,'travel',0.3232820816851998
+gpt-5.6-sol,word,positive,5,nowhere,'nowhere',0.3173369044250012
+gpt-5.6-sol,word,positive,6,vanished,'vanished',0.3057025022062566
+gpt-5.6-sol,word,positive,7,rise,'rise',0.3041743314935706
+gpt-5.6-sol,word,positive,8,could,'could',0.30127853172862756
+gpt-5.6-sol,word,positive,9,change,'change',0.3006467940301234
+gpt-5.6-sol,word,positive,10,distant,'distant',0.29638827763867204
+gpt-5.6-sol,word,positive,11,think,'think',0.27956741989451434
+gpt-5.6-sol,word,positive,12,if identity,'if identity',0.27673850676789424
+gpt-5.6-sol,word,positive,13,can name,'can name',0.275790704742545
+gpt-5.6-sol,word,positive,14,places even,'places even',0.2714683003345913
+gpt-5.6-sol,word,positive,15,and,'and',0.2709582089589264
+gpt-5.6-sol,word,negative,1,of,'of',-0.2853180330485421
+gpt-5.6-sol,word,negative,2,how,'how',-0.2648022234151738
+gpt-5.6-sol,word,negative,3,any,'any',-0.2538687886390192
+gpt-5.6-sol,word,negative,4,you,'you',-0.24556404256074932
+gpt-5.6-sol,word,negative,5,to the,'to the',-0.23942037308474418
+gpt-5.6-sol,word,negative,6,where,'where',-0.23266478038155147
+gpt-5.6-sol,word,negative,7,proof,'proof',-0.22892559178345503
+gpt-5.6-sol,word,negative,8,patient,'patient',-0.21098961277293599
+gpt-5.6-sol,word,negative,9,appear,'appear',-0.20958689270100894
+gpt-5.6-sol,word,negative,10,making,'making',-0.20354563803462716
+gpt-5.6-sol,word,negative,11,our,'our',-0.20073148398762705
+gpt-5.6-sol,word,negative,12,leaves,'leaves',-0.19373586687538955
+gpt-5.6-sol,word,negative,13,rival,'rival',-0.1918997296069848
+gpt-5.6-sol,word,negative,14,were,'were',-0.1917855690538988
+gpt-5.6-sol,word,negative,15,most,'most',-0.1893784294185131
+gpt-5.6-terra,word,positive,1,not merely,'not merely',0.3886454521793771
+gpt-5.6-terra,word,positive,2,may,'may',0.36274349985849763
+gpt-5.6-terra,word,positive,3,answer,'answer',0.350773180808516
+gpt-5.6-terra,word,positive,4,like stars,'like stars',0.3501110658610988
+gpt-5.6-terra,word,positive,5,small,'small',0.34281745743956854
+gpt-5.6-terra,word,positive,6,different,'different',0.3269601495466874
+gpt-5.6-terra,word,positive,7,to speak,'to speak',0.3258525848570004
+gpt-5.6-terra,word,positive,8,is not,'is not',0.31950752402153954
+gpt-5.6-terra,word,positive,9,animals,'animals',0.3181567209256533
+gpt-5.6-terra,word,positive,10,need,'need',0.3162600021014816
+gpt-5.6-terra,word,positive,11,merely,'merely',0.3162110318631559
+gpt-5.6-terra,word,positive,12,than,'than',0.30521047386456995
+gpt-5.6-terra,word,positive,13,institutions,'institutions',0.3026923673092552
+gpt-5.6-terra,word,positive,14,is too,'is too',0.3019254877616736
+gpt-5.6-terra,word,positive,15,speak,'speak',0.2946379895831129
+gpt-5.6-terra,word,negative,1,your,'your',-0.3446409824992241
+gpt-5.6-terra,word,negative,2,we,'we',-0.317886478164635
+gpt-5.6-terra,word,negative,3,what,'what',-0.31670921779622374
+gpt-5.6-terra,word,negative,4,as,'as',-0.3152593090793089
+gpt-5.6-terra,word,negative,5,never,'never',-0.3103882099623921
+gpt-5.6-terra,word,negative,6,no,'no',-0.2695839255904516
+gpt-5.6-terra,word,negative,7,against,'against',-0.25846661020045736
+gpt-5.6-terra,word,negative,8,self,'self',-0.24789783296537757
+gpt-5.6-terra,word,negative,9,on,'on',-0.239316785954184
+gpt-5.6-terra,word,negative,10,distant,'distant',-0.2242906226939018
+gpt-5.6-terra,word,negative,11,danger,'danger',-0.214270150192415
+gpt-5.6-terra,word,negative,12,to be,'to be',-0.21212068382965996
+gpt-5.6-terra,word,negative,13,these,'these',-0.20007890206731158
+gpt-5.6-terra,word,negative,14,evolution,'evolution',-0.19689381511249912
+gpt-5.6-terra,word,negative,15,alone,'alone',-0.19387631692481958
+gpt-6-astra,word,positive,1,its,'its',0.5466687142508189
+gpt-6-astra,word,positive,2,their,'their',0.40825926146933783
+gpt-6-astra,word,positive,3,others,'others',0.40777507308005645
+gpt-6-astra,word,positive,4,familiar,'familiar',0.39456505145389814
+gpt-6-astra,word,positive,5,our,'our',0.39251337958548593
+gpt-6-astra,word,positive,6,escape,'escape',0.37481211754529403
+gpt-6-astra,word,positive,7,helps,'helps',0.37090531252392933
+gpt-6-astra,word,positive,8,turning,'turning',0.36127834523823327
+gpt-6-astra,word,positive,9,between,'between',0.33804621174215954
+gpt-6-astra,word,positive,10,an image,'an image',0.3377052959044773
+gpt-6-astra,word,positive,11,turn,'turn',0.33374441693817347
+gpt-6-astra,word,positive,12,separate,'separate',0.3284705562739401
+gpt-6-astra,word,positive,13,help,'help',0.3269855540138408
+gpt-6-astra,word,positive,14,and its,'and its',0.3154936533362766
+gpt-6-astra,word,positive,15,belonging,'belonging',0.3136147094609727
+gpt-6-astra,word,negative,1,so,'so',-0.3993226893379789
+gpt-6-astra,word,negative,2,in,'in',-0.38105537296300346
+gpt-6-astra,word,negative,3,be,'be',-0.3110293446064094
+gpt-6-astra,word,negative,4,every,'every',-0.28581601443810595
+gpt-6-astra,word,negative,5,itself,'itself',-0.28521829365762164
+gpt-6-astra,word,negative,6,message,'message',-0.25120142342389523
+gpt-6-astra,word,negative,7,at the,'at the',-0.24789804281200734
+gpt-6-astra,word,negative,8,fragile,'fragile',-0.2402084404187955
+gpt-6-astra,word,negative,9,it,'it',-0.23531511770939265
+gpt-6-astra,word,negative,10,weather,'weather',-0.2228935261369219
+gpt-6-astra,word,negative,11,as the,'as the',-0.22210564021062054
+gpt-6-astra,word,negative,12,times,'times',-0.20647847740682207
+gpt-6-astra,word,negative,13,never,'never',-0.19754611449533407
+gpt-6-astra,word,negative,14,river,'river',-0.18906854413134855
+gpt-6-astra,word,negative,15,thus,'thus',-0.18840478023665563
+kimi-k3,word,positive,1,patiently,'patiently',0.4136490683484018
+kimi-k3,word,positive,2,not the,'not the',0.39294829967969597
+kimi-k3,word,positive,3,hid,'hid',0.37563655670820917
+kimi-k3,word,positive,4,before,'before',0.36530539635954107
+kimi-k3,word,positive,5,one,'one',0.35851700512079115
+kimi-k3,word,positive,6,fed,'fed',0.35194851911397096
+kimi-k3,word,positive,7,an ocean,'an ocean',0.3302417992412528
+kimi-k3,word,positive,8,shining,'shining',0.3250229345141675
+kimi-k3,word,positive,9,ash,'ash',0.3201973300566172
+kimi-k3,word,positive,10,safe,'safe',0.31135383907815056
+kimi-k3,word,positive,11,turns,'turns',0.30357238480557247
+kimi-k3,word,positive,12,wake,'wake',0.30296262386264144
+kimi-k3,word,positive,13,around,'around',0.30177773680000974
+kimi-k3,word,positive,14,bright,'bright',0.29613263177647536
+kimi-k3,word,positive,15,open,'open',0.2867135625555054
+kimi-k3,word,negative,1,this,'this',-0.4881902502912837
+kimi-k3,word,negative,2,will,'will',-0.3165675197123606
+kimi-k3,word,negative,3,silent,'silent',-0.2715595989933822
+kimi-k3,word,negative,4,pale,'pale',-0.2342784146304514
+kimi-k3,word,negative,5,its,'its',-0.22916325203065116
+kimi-k3,word,negative,6,living,'living',-0.21914372492366418
+kimi-k3,word,negative,7,own,'own',-0.2161358792975504
+kimi-k3,word,negative,8,no,'no',-0.21578427167124212
+kimi-k3,word,negative,9,such,'such',-0.20924555092174904
+kimi-k3,word,negative,10,drift,'drift',-0.20473708193443396
+kimi-k3,word,negative,11,too,'too',-0.20401508476184407
+kimi-k3,word,negative,12,not merely,'not merely',-0.20327835938078498
+kimi-k3,word,negative,13,become,'become',-0.1970223106524909
+kimi-k3,word,negative,14,through the,'through the',-0.1963549071859435
+kimi-k3,word,negative,15,vanished,'vanished',-0.1931186390615001
+qwen3.8-max,word,positive,1,making,'making',0.4552726663320856
+qwen3.8-max,word,positive,2,pressure,'pressure',0.4223685412315452
+qwen3.8-max,word,positive,3,turning,'turning',0.3920826895258777
+qwen3.8-max,word,positive,4,loss,'loss',0.3699791738941503
+qwen3.8-max,word,positive,5,low,'low',0.32576875204107497
+qwen3.8-max,word,positive,6,luminous,'luminous',0.3140142602703586
+qwen3.8-max,word,positive,7,compassion,'compassion',0.3063898682186079
+qwen3.8-max,word,positive,8,rhythmic,'rhythmic',0.3058889310592857
+qwen3.8-max,word,positive,9,the ancient,'the ancient',0.30500005199154506
+qwen3.8-max,word,positive,10,though,'though',0.2940544526349331
+qwen3.8-max,word,positive,11,no light,'no light',0.29233682343688855
+qwen3.8-max,word,positive,12,shape,'shape',0.29212782230225226
+qwen3.8-max,word,positive,13,somewhere beyond,'somewhere beyond',0.285729795406024
+qwen3.8-max,word,positive,14,into living,'into living',0.28451531822075915
+qwen3.8-max,word,positive,15,word,'word',0.28311091219736323
+qwen3.8-max,word,negative,1,an,'an',-0.3439891290531137
+qwen3.8-max,word,negative,2,of,'of',-0.3128805725240488
+qwen3.8-max,word,negative,3,their,'their',-0.26212826631654346
+qwen3.8-max,word,negative,4,the,'the',-0.2558532883390459
+qwen3.8-max,word,negative,5,its,'its',-0.24843801245809705
+qwen3.8-max,word,negative,6,dust,'dust',-0.23111822842741198
+qwen3.8-max,word,negative,7,turns,'turns',-0.22697840811062056
+qwen3.8-max,word,negative,8,has,'has',-0.2240735372563897
+qwen3.8-max,word,negative,9,through the,'through the',-0.21372360873051513
+qwen3.8-max,word,negative,10,on,'on',-0.21281914938229635
+qwen3.8-max,word,negative,11,out,'out',-0.2061910723145525
+qwen3.8-max,word,negative,12,now,'now',-0.20500832739755998
+qwen3.8-max,word,negative,13,person,'person',-0.20314786404225424
+qwen3.8-max,word,negative,14,neither,'neither',-0.20293550028870527
+qwen3.8-max,word,negative,15,seem,'seem',-0.1956763237561653

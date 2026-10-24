@@ -1,0 +1,46 @@
+{
+  "status": "completed",
+  "notebook": "D:\\Vivian\\Study\\Imperial\\Hackathon\\kaggle\\name_that_llm.ipynb",
+  "project_paths_removed_from_sys_path": true,
+  "network_connections_blocked": true,
+  "local_data_override": "D:\\Vivian\\Study\\Imperial\\Hackathon\\data\\raw",
+  "local_output_override": "D:\\Vivian\\Study\\Imperial\\Hackathon\\artifacts\\kaggle_smoke",
+  "visible_smoke": {
+    "training_rows": 2699,
+    "test_rows": 3,
+    "submission_rows": 3,
+    "columns": [
+      "id",
+      "model"
+    ],
+    "ids_unique": true,
+    "ids_are_strings": true,
+    "ids_match_input_exactly_in_order": true,
+    "null_values": 0,
+    "all_predictions_allowed": true,
+    "parquet_read_back_passed": true,
+    "fit_seconds": 12.01907190005295,
+    "prediction_and_write_seconds": 0.0822959000361152,
+    "total_seconds": 12.14100119995419,
+    "batch_size": 256,
+    "package_versions": {
+      "numpy": "2.5.4",
+      "pandas": "3.1.0",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "pyarrow": "23.0.1",
+      "threadpoolctl": "3.7.0"
+    }
+  },
+  "synthetic_load_test": {
+    "rows": 4000,
+    "output_rows": 4000,
+    "predict_write_seconds": 6.643164399953093,
+    "id_strings_and_order_preserved": true,
+    "same_text_different_ids_same_predictions": true,
+    "visible_texts_repeated": true,
+    "hidden_test_data_used": false,
+    "scope": "Batching, ID handling and Parquet validation only; no accuracy or hidden-performance estimate."
+  },
+  "total_wall_seconds": 21.95676030003233
+}

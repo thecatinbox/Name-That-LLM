@@ -1,0 +1,7 @@
+{
+  "name": "tfidf_style_full_w1",
+  "tfidf": true,
+  "style": true,
+  "include_raw_lengths": true,
+  "style_weight": 1.0
+}

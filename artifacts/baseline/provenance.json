@@ -1,0 +1,72 @@
+{
+  "data_manifest": {
+    "archive": "name-that-llm.zip",
+    "archive_size_bytes": 874800,
+    "archive_sha256": "7c375db7dfeea6b36cefc7b48a290dd48c54c7fe03bfd402390728a6a2bb9386",
+    "archive_unchanged": true,
+    "zip_member_crcs_verified": true,
+    "members": [
+      {
+        "name": "sample_submission.parquet",
+        "size_bytes": 899,
+        "compressed_bytes": 482,
+        "sha256": "ccf86796b80fd7f83d8463664603fd1208e17559abcf416f198776b819646188"
+      },
+      {
+        "name": "test.csv",
+        "size_bytes": 2218,
+        "compressed_bytes": 1214,
+        "sha256": "4545aa3a3459f4c0724f97ad5bd06c4caa3506bdfea5fab905e8203184fc0c57"
+      },
+      {
+        "name": "train.csv",
+        "size_bytes": 2139418,
+        "compressed_bytes": 872650,
+        "sha256": "40a22ce8d88c5f46feb4637a099db815bef5f713ffe53e89dbe1b7b21de77707"
+      }
+    ]
+  },
+  "training_file_sha256": "40a22ce8d88c5f46feb4637a099db815bef5f713ffe53e89dbe1b7b21de77707",
+  "configuration_sha256": "e4f77eca392fe671f3c8769b4fa8e565d52c2852547745be794cadfec04ecc28",
+  "source_sha256": {
+    "src/baseline.py": "de0173589cdefa75e781cc086d258929f01dfbd607b2c117e2c6266cbc61f899",
+    "src/folds.py": "746c907da5c2be74ba792d65edb2f23f8d0413e8963ab713d71744aa8dba89ce",
+    "src/data.py": "5f4ab7ccd927904d63569dadb5e2aaecb390dbe8ccfc64c69c8a9b54db14f4ca",
+    "src/validation.py": "a310887f2a0003383c0737339e0e99503d2f4438770e87fdce14b22b56148826"
+  },
+  "folds": {
+    "dataset_fingerprint": "d32e34d2ade67c9b76074dfd535c52a868f96967b6c50cf9320d204fea3d0001",
+    "assignment_sha256": "42d14ed17c88e57a76d67420d4f799844b4d0d298355a704f53578a73df61b04",
+    "validation": {
+      "strategy": "GroupKFold",
+      "n_splits": 3,
+      "shuffle": false,
+      "group_column": "prompt_id"
+    },
+    "class_labels": [
+      "claude-fable-5",
+      "claude-opus-4-6",
+      "claude-opus-4-8",
+      "claude-opus-5",
+      "claude-sonnet-5",
+      "gemini-3.1-pro-preview",
+      "gemini-3.6-flash",
+      "gemini-3.7-flash",
+      "gemini-3.8-flash",
+      "glm-5.3",
+      "glm-5.3-flash",
+      "gpt-5.5",
+      "gpt-5.6-luna",
+      "gpt-5.6-sol",
+      "gpt-5.6-terra",
+      "gpt-6-astra",
+      "kimi-k3",
+      "qwen3.8-max"
+    ],
+    "generated_with": {
+      "numpy": "2.5.4",
+      "scikit-learn": "1.9.1"
+    },
+    "reuse": "Validate content and join saved folds by id; never regenerate an existing assignment."
+  }
+}

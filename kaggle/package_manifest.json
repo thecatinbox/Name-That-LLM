@@ -1,0 +1,19 @@
+{
+  "selected_variant": "tfidf_style_no_length_w1",
+  "style_options": {
+    "include_tfidf": true,
+    "include_raw_lengths": false,
+    "style_weight": 1.0
+  },
+  "notebook_sha256": "2412e75f5efd5f1f2b754c28f8e5b6e27a711ae4f7c0330e666e81b5e3377118",
+  "selection_sha256": "83ab1ccaf2af6aef0bf71b80dc048e8b6b897d401979689001a0fcab756df941",
+  "source_sha256": {
+    "src/style_features.py": "c7b851f3e310680e610b46412c02d80b62e0c7b12bff3e67ee46e513569ce5c0",
+    "src/baseline.py": "de0173589cdefa75e781cc086d258929f01dfbd607b2c117e2c6266cbc61f899",
+    "src/package_kaggle.py": "1101ca982a88a687efca7ded9c924c7bdc48cd1435346b09c1fee60f3194b151"
+  },
+  "runtime_project_imports": false,
+  "runtime_installation_or_downloads": false,
+  "default_data_dir": "/kaggle/input/competitions/name-that-llm/",
+  "default_submission_path": "/kaggle/working/submission.parquet"
+}

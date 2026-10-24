@@ -1,0 +1,90 @@
+{
+  "style_full": {
+    "paired_prompt_ci95_pp": [
+      -3.5580416826222194,
+      0.2950594890192205
+    ],
+    "simultaneous_ci95_pp": [
+      -4.264373110355254,
+      0.962962962962963
+    ],
+    "comparison_count": 8
+  },
+  "tfidf_style_full_w0.1": {
+    "paired_prompt_ci95_pp": [
+      0.8886403181705196,
+      1.8888888888888888
+    ],
+    "simultaneous_ci95_pp": [
+      0.7030185281758268,
+      2.1107398086005467
+    ],
+    "comparison_count": 8
+  },
+  "tfidf_style_full_w0.5": {
+    "paired_prompt_ci95_pp": [
+      5.851851851851853,
+      8.296296296296296
+    ],
+    "simultaneous_ci95_pp": [
+      5.3812216553288,
+      8.778274919214518
+    ],
+    "comparison_count": 8
+  },
+  "tfidf_style_full_w1": {
+    "paired_prompt_ci95_pp": [
+      7.11111111111111,
+      10.078079449312327
+    ],
+    "simultaneous_ci95_pp": [
+      6.518518518518518,
+      10.668665351593203
+    ],
+    "comparison_count": 8
+  },
+  "style_no_length": {
+    "paired_prompt_ci95_pp": [
+      -6.0763600335028904,
+      -1.9619619619619622
+    ],
+    "simultaneous_ci95_pp": [
+      -7.000569255479969,
+      -1.0355292792792805
+    ],
+    "comparison_count": 8
+  },
+  "tfidf_style_no_length_w0.1": {
+    "paired_prompt_ci95_pp": [
+      0.6666666666666667,
+      1.6303914481527135
+    ],
+    "simultaneous_ci95_pp": [
+      0.5185185185185185,
+      1.8897604399701708
+    ],
+    "comparison_count": 8
+  },
+  "tfidf_style_no_length_w0.5": {
+    "paired_prompt_ci95_pp": [
+      4.557551007383223,
+      6.963957245836442
+    ],
+    "simultaneous_ci95_pp": [
+      4.120254629629631,
+      7.447696679481493
+    ],
+    "comparison_count": 8
+  },
+  "tfidf_style_no_length_w1": {
+    "paired_prompt_ci95_pp": [
+      5.371358438975889,
+      8.297787972536295
+    ],
+    "simultaneous_ci95_pp": [
+      4.77908075861096,
+      8.85754982121383
+    ],
+    "comparison_count": 8
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "baseline_file_sha256": {
+    "class_labels.json": "4e69e1cb77789d717d80ff8d3d257e6f6f6abea2044609a93db669da38a41eb9",
+    "config.json": "bfa2dc37fd8ac7bd4dd9f7c68ede4d13a899236e38ee577955e5d151136779c6",
+    "confusion_matrix.csv": "6a96c5bb1bf9b1296f41e7f5daf3f3edb3ce6e1f5932bde96164233c039a6fd4",
+    "confusion_matrix_normalized.csv": "c69573add4a5f59234e2138d8bf61531761dcac91f5e790e3215bb2fab3bd725",
+    "fold_assignments.csv": "90877aec7eae83627d6f9a9bac7369e386e1152b7cd8765c8344aa49c50df83f",
+    "metrics.json": "474f01ae5a9e05bea5f632db7d5f1792c42c0b9fbfea8385a11dcfb3d2121c74",
+    "oof_decision_scores.parquet": "78543cbe88a7c5a48202496104a55c1fb18a8b7d72ec3064dbce6216777a0e71",
+    "oof_predictions.csv": "2be9cc520c67a054897fbd230b15010255a0c90740ea95433c14856199625166",
+    "oof_predictions.parquet": "ac6dbe7bcd1e7f4c12d8a8574643e3f301e79ffb0e24c2a2c703834e96bd27bb",
+    "output_manifest.json": "fa583499c88f857afef9a307d0bf8d317c7e4b31a328dce6c035d9ceb17f672e",
+    "package_versions.json": "b5b36fb8721da9133f8989287dc046f584734d1fa52d66cd534b7dbca1bc8361",
+    "per_class_recall.csv": "267e2f6cbbb0ebff7b22307ad2c2bcaf4ae6600e31e96ad074584b0573aebf54",
+    "provenance.json": "f7730d33119e6d07f517327e6e9baee9e0e910a4d5315577fd772caf9b418af6",
+    "resolved_pipeline_parameters.json": "f82450a72f966a31e0299866c32ba52c4e71bfbc23015fc833792ca926476237",
+    "run_status.json": "c8343e43eea5b7426d5d42dbba7a0a692175cb913cf2012ddd4700448a7f240f"
+  },
+  "baseline_artifacts_unchanged": true,
+  "fold_assignment_sha256": "42d14ed17c88e57a76d67420d4f799844b4d0d298355a704f53578a73df61b04",
+  "config_sha256": "5f81aad524df010b64a5aee39ceef308c694f90316155444f2e554b032865dc5",
+  "package_versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "pyarrow": "23.0.1",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2"
+  },
+  "source_sha256": {
+    "src/style_features.py": "c7b851f3e310680e610b46412c02d80b62e0c7b12bff3e67ee46e513569ce5c0",
+    "src/style_experiments.py": "66dceacafa72821434a041b2ac3628ad63ad41a33cbf8d57dc100e679861d69a",
+    "src/baseline.py": "de0173589cdefa75e781cc086d258929f01dfbd607b2c117e2c6266cbc61f899",
+    "src/folds.py": "746c907da5c2be74ba792d65edb2f23f8d0413e8963ab713d71744aa8dba89ce"
+  },
+  "report_source_sha256": "6401eb8b3749c8a544a26dc72c81e74909101072f8a13687e643cb580e65fa5f"
+}

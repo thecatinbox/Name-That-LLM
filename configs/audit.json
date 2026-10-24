@@ -1,0 +1,31 @@
+{
+  "archive": "name-that-llm.zip",
+  "raw_dir": "data/raw",
+  "report_dir": "reports",
+  "artifact_dir": "artifacts",
+  "schemas": {
+    "train.csv": ["id", "prompt_id", "text", "model"],
+    "test.csv": ["id", "text"]
+  },
+  "roles": {
+    "predictive_inputs": ["text"],
+    "target": "model",
+    "output_identifier": "id",
+    "validation_group": "prompt_id"
+  },
+  "validation": {
+    "strategy": "StratifiedGroupKFold",
+    "n_splits": 5,
+    "shuffle": true,
+    "random_state": 42,
+    "metric": "balanced_accuracy"
+  },
+  "previous_observations_to_verify": {
+    "training_rows": 2699,
+    "labels": 18,
+    "prompt_ids": 150,
+    "default_rows_per_label": 150,
+    "rows_per_label_exceptions": {"claude-fable-5": 149},
+    "visible_test_rows": 3
+  }
+}

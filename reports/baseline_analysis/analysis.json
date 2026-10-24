@@ -1,0 +1,106 @@
+{
+  "pooled_accuracy": 0.2852908484623935,
+  "pooled_balanced_accuracy": 0.2852150136713896,
+  "length_buckets": [
+    {
+      "word_bucket": "<50",
+      "rows": 301,
+      "correct": 62,
+      "accuracy": 0.2059800664451827,
+      "balanced_accuracy_present_classes": 0.20024410181732838,
+      "classes_present": 18,
+      "minimum_present_class_count": 11,
+      "absent_classes": "none"
+    },
+    {
+      "word_bucket": "50-99",
+      "rows": 1021,
+      "correct": 250,
+      "accuracy": 0.24485798237022527,
+      "balanced_accuracy_present_classes": 0.24304726941412508,
+      "classes_present": 18,
+      "minimum_present_class_count": 45,
+      "absent_classes": "none"
+    },
+    {
+      "word_bucket": "100-149",
+      "rows": 619,
+      "correct": 190,
+      "accuracy": 0.3069466882067851,
+      "balanced_accuracy_present_classes": 0.3110703422485242,
+      "classes_present": 18,
+      "minimum_present_class_count": 23,
+      "absent_classes": "none"
+    },
+    {
+      "word_bucket": "150-199",
+      "rows": 444,
+      "correct": 144,
+      "accuracy": 0.32432432432432434,
+      "balanced_accuracy_present_classes": 0.3173494921699629,
+      "classes_present": 18,
+      "minimum_present_class_count": 16,
+      "absent_classes": "none"
+    },
+    {
+      "word_bucket": ">=200",
+      "rows": 314,
+      "correct": 124,
+      "accuracy": 0.39490445859872614,
+      "balanced_accuracy_present_classes": 0.38507798693299206,
+      "classes_present": 18,
+      "minimum_present_class_count": 10,
+      "absent_classes": "none"
+    }
+  ],
+  "related_models": {
+    "total_errors": 1929,
+    "same_family_errors": 915,
+    "cross_family_errors": 1014,
+    "same_family_fraction_of_errors": 0.47433903576982894,
+    "same_subgroup_errors": 434,
+    "same_subgroup_fraction_of_errors": 0.22498703991705546,
+    "uniform_wrong_label_same_family_reference": 0.17381758302076664,
+    "family_level_accuracy": 0.6243052982586142
+  },
+  "prompt_variability": {
+    "prompts": 150,
+    "mean_accuracy": 0.2852723311546841,
+    "std_accuracy_ddof0": 0.08805803761345736,
+    "min_accuracy": 0.05555555555555555,
+    "max_accuracy": 0.5555555555555556,
+    "median_accuracy": 0.2777777777777778,
+    "q25_accuracy": 0.2222222222222222,
+    "q75_accuracy": 0.3333333333333333
+  },
+  "inspected_classifier": {
+    "fold": 0,
+    "training_rows": 1799,
+    "validation_rows": 900,
+    "same_saved_configuration": true,
+    "saved_oof_scores_bitwise_identical": true,
+    "maximum_absolute_score_difference": 0.0,
+    "recovered_classifier_sha256": "33ffe95d5488ecad45bcd59401862fe87a852c49839c627e8635ee2affa219ff",
+    "note": "No baseline model was stored; recreated only this original fold, using original training rows and configuration."
+  },
+  "baseline_artifacts_unchanged": true,
+  "baseline_file_sha256": {
+    "class_labels.json": "4e69e1cb77789d717d80ff8d3d257e6f6f6abea2044609a93db669da38a41eb9",
+    "config.json": "bfa2dc37fd8ac7bd4dd9f7c68ede4d13a899236e38ee577955e5d151136779c6",
+    "confusion_matrix.csv": "6a96c5bb1bf9b1296f41e7f5daf3f3edb3ce6e1f5932bde96164233c039a6fd4",
+    "confusion_matrix_normalized.csv": "c69573add4a5f59234e2138d8bf61531761dcac91f5e790e3215bb2fab3bd725",
+    "fold_assignments.csv": "90877aec7eae83627d6f9a9bac7369e386e1152b7cd8765c8344aa49c50df83f",
+    "metrics.json": "474f01ae5a9e05bea5f632db7d5f1792c42c0b9fbfea8385a11dcfb3d2121c74",
+    "oof_decision_scores.parquet": "78543cbe88a7c5a48202496104a55c1fb18a8b7d72ec3064dbce6216777a0e71",
+    "oof_predictions.csv": "2be9cc520c67a054897fbd230b15010255a0c90740ea95433c14856199625166",
+    "oof_predictions.parquet": "ac6dbe7bcd1e7f4c12d8a8574643e3f301e79ffb0e24c2a2c703834e96bd27bb",
+    "output_manifest.json": "fa583499c88f857afef9a307d0bf8d317c7e4b31a328dce6c035d9ceb17f672e",
+    "package_versions.json": "b5b36fb8721da9133f8989287dc046f584734d1fa52d66cd534b7dbca1bc8361",
+    "per_class_recall.csv": "267e2f6cbbb0ebff7b22307ad2c2bcaf4ae6600e31e96ad074584b0573aebf54",
+    "provenance.json": "f7730d33119e6d07f517327e6e9baee9e0e910a4d5315577fd772caf9b418af6",
+    "resolved_pipeline_parameters.json": "f82450a72f966a31e0299866c32ba52c4e71bfbc23015fc833792ca926476237",
+    "run_status.json": "c8343e43eea5b7426d5d42dbba7a0a692175cb913cf2012ddd4700448a7f240f"
+  },
+  "analysis_source_sha256": "6e11a02c708424f9c0dba02edcfd5dad1b7383d0259d1c85728ebc337974a62a",
+  "scope": "Training passages and immutable out-of-fold predictions only; no test IDs, order or placeholder labels used."
+}

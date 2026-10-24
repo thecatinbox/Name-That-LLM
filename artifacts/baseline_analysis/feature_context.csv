@@ -1,0 +1,12 @@
+model,branch,feature,feature_repr,coefficient,class_training_documents,all_training_documents,all_training_prompts,interpretation
+claude-opus-4-6,char, — ,' — ',0.6670816628874269,23,50,40,Punctuation spacing: plausible style/output-format cue
+claude-sonnet-5,char,'s ,"""'s """,0.6054075131738259,69,524,98,ASCII apostrophe/possessive: plausible style cue
+gpt-5.6-sol,char,’s ,'’s ',0.40659932470088217,53,361,92,Unicode apostrophe/possessive: style or formatting
+gpt-5.6-luna,char, \(,' \\(',0.25953606962444276,3,4,3,LaTeX delimiter: formatting with possible topic dependence
+gemini-3.7-flash,word,an,'an',0.6319764988361162,72,721,100,"Function word: shared with 3.8, weak sibling discriminator"
+gemini-3.8-flash,word,an,'an',0.6854930494949539,72,721,100,"Function word: shared with 3.7, weak sibling discriminator"
+gpt-5.6-luna,word,therefore,'therefore',0.498951324321996,19,89,40,"Discourse connective: plausible style, also task dependent"
+claude-opus-4-8,word,quietly,'quietly',0.5273599531638495,18,98,42,Lexical preference: style/content mixture
+gemini-3.1-pro-preview,word,biological,'biological',0.46566945769395957,14,60,21,Subject matter: topic-dependent candidate
+gpt-5.5,word,heat,'heat',0.4091973748493044,10,80,18,Sensory/scientific content: topic-dependent candidate
+gpt-5.6-terra,word,like stars,'like stars',0.3501110658610988,3,3,3,Metaphor/content: topic-dependent candidate

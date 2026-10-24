@@ -1,0 +1,522 @@
+{
+  "status": "completed",
+  "provenance": {
+    "archive": "name-that-llm.zip",
+    "archive_size_bytes": 874800,
+    "archive_sha256": "7c375db7dfeea6b36cefc7b48a290dd48c54c7fe03bfd402390728a6a2bb9386",
+    "archive_unchanged": true,
+    "zip_member_crcs_verified": true,
+    "members": [
+      {
+        "name": "sample_submission.parquet",
+        "size_bytes": 899,
+        "compressed_bytes": 482,
+        "sha256": "ccf86796b80fd7f83d8463664603fd1208e17559abcf416f198776b819646188"
+      },
+      {
+        "name": "test.csv",
+        "size_bytes": 2218,
+        "compressed_bytes": 1214,
+        "sha256": "4545aa3a3459f4c0724f97ad5bd06c4caa3506bdfea5fab905e8203184fc0c57"
+      },
+      {
+        "name": "train.csv",
+        "size_bytes": 2139418,
+        "compressed_bytes": 872650,
+        "sha256": "40a22ce8d88c5f46feb4637a099db815bef5f713ffe53e89dbe1b7b21de77707"
+      }
+    ],
+    "config_sha256": "60e7962ddba77a72182ab2bb02a6d9bd87b1bb22abbc0f4fd62d55291e396468"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "packages": {
+      "numpy": "2.5.4",
+      "pandas": "3.1.0",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "pyarrow": "23.0.1",
+      "joblib": "1.6.0",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "tables": {
+    "train.csv": {
+      "rows": 2699,
+      "columns": [
+        "id",
+        "prompt_id",
+        "text",
+        "model"
+      ],
+      "dtypes": {
+        "id": "string",
+        "prompt_id": "string",
+        "text": "string",
+        "model": "string"
+      },
+      "missing_values": {
+        "id": 0,
+        "prompt_id": 0,
+        "text": 0,
+        "model": 0
+      },
+      "whitespace_only_values": {
+        "id": 0,
+        "prompt_id": 0,
+        "text": 0,
+        "model": 0
+      },
+      "duplicate_rows_extra": 0,
+      "duplicate_rows_involved": 0,
+      "duplicate_id_extra": 0,
+      "duplicate_id_involved": 0,
+      "duplicate_text_extra": 0,
+      "duplicate_text_involved": 0,
+      "normalized_duplicate_text_extra": 0,
+      "normalized_duplicate_text_involved": 0,
+      "unicode_replacement_character_rows": 0
+    },
+    "test.csv": {
+      "rows": 3,
+      "columns": [
+        "id",
+        "text"
+      ],
+      "dtypes": {
+        "id": "string",
+        "text": "string"
+      },
+      "missing_values": {
+        "id": 0,
+        "text": 0
+      },
+      "whitespace_only_values": {
+        "id": 0,
+        "text": 0
+      },
+      "duplicate_rows_extra": 0,
+      "duplicate_rows_involved": 0,
+      "duplicate_id_extra": 0,
+      "duplicate_id_involved": 0,
+      "duplicate_text_extra": 0,
+      "duplicate_text_involved": 0,
+      "normalized_duplicate_text_extra": 0,
+      "normalized_duplicate_text_involved": 0,
+      "unicode_replacement_character_rows": 0
+    },
+    "sample_submission.parquet": {
+      "rows": 3,
+      "columns": [
+        "id",
+        "model"
+      ],
+      "dtypes": {
+        "id": "str",
+        "model": "str"
+      },
+      "missing_values": {
+        "id": 0,
+        "model": 0
+      },
+      "whitespace_only_values": {
+        "id": 0,
+        "model": 0
+      },
+      "duplicate_rows_extra": 0,
+      "duplicate_rows_involved": 0,
+      "duplicate_id_extra": 0,
+      "duplicate_id_involved": 0
+    }
+  },
+  "previous_observations": [
+    {
+      "fact": "training rows",
+      "expected": 2699,
+      "actual": 2699,
+      "matches": true
+    },
+    {
+      "fact": "distinct labels",
+      "expected": 18,
+      "actual": 18,
+      "matches": true
+    },
+    {
+      "fact": "distinct prompt IDs",
+      "expected": 150,
+      "actual": 150,
+      "matches": true
+    },
+    {
+      "fact": "visible test rows",
+      "expected": 3,
+      "actual": 3,
+      "matches": true
+    },
+    {
+      "fact": "label count pattern",
+      "expected": "150 per label; claude-fable-5: 149",
+      "actual": "149 rows: 1 labels; 150 rows: 17 labels",
+      "matches": true
+    }
+  ],
+  "label_counts": {
+    "claude-fable-5": 149,
+    "claude-opus-4-6": 150,
+    "claude-opus-4-8": 150,
+    "claude-opus-5": 150,
+    "claude-sonnet-5": 150,
+    "gemini-3.1-pro-preview": 150,
+    "gemini-3.6-flash": 150,
+    "gemini-3.7-flash": 150,
+    "gemini-3.8-flash": 150,
+    "glm-5.3": 150,
+    "glm-5.3-flash": 150,
+    "gpt-5.5": 150,
+    "gpt-5.6-luna": 150,
+    "gpt-5.6-sol": 150,
+    "gpt-5.6-terra": 150,
+    "gpt-6-astra": 150,
+    "kimi-k3": 150,
+    "qwen3.8-max": 150
+  },
+  "coverage": {
+    "prompts": 150,
+    "models": 18,
+    "possible_pairs": 2700,
+    "observed_pairs": 2699,
+    "missing_pairs": [
+      {
+        "prompt_id": "p002",
+        "model": "claude-fable-5"
+      }
+    ],
+    "duplicate_prompt_model_pairs_extra": 0,
+    "prompts_by_distinct_model_count": {
+      "17": 1,
+      "18": 149
+    }
+  },
+  "duplicates": {
+    "exact_text_groups_with_multiple_labels": 0,
+    "normalized_text_groups_with_multiple_labels": 0
+  },
+  "overlap": {
+    "train_test_ids": 0,
+    "train_test_exact_texts": 0,
+    "train_test_normalized_texts": 0
+  },
+  "sample_submission": {
+    "reader": "pandas.read_parquet(engine='pyarrow')",
+    "arrow_schema": "id: large_string\nmodel: large_string",
+    "preview": [
+      {
+        "id": "00353fb1c541",
+        "model": "gpt-5.5"
+      },
+      {
+        "id": "005f5a9a6139",
+        "model": "gpt-5.5"
+      },
+      {
+        "id": "0062a53d5487",
+        "model": "gpt-5.5"
+      }
+    ],
+    "checks": {
+      "columns_are_id_model": true,
+      "row_count_matches_test": true,
+      "ids_match_test_in_order": true,
+      "ids_unique": true,
+      "no_nulls": true,
+      "model_placeholders_are_known_labels": true
+    }
+  },
+  "input_roles": {
+    "predictive_inputs": [
+      "text"
+    ],
+    "target": "model",
+    "output_identifier": "id",
+    "validation_group": "prompt_id"
+  },
+  "passage_lengths": [
+    {
+      "dataset": "train",
+      "unit": "characters",
+      "count": 2699.0,
+      "mean": 755.2893664320119,
+      "std": 377.3710752923643,
+      "min": 230.0,
+      "1%": 267.0,
+      "5%": 297.0,
+      "25%": 429.0,
+      "50%": 670.0,
+      "75%": 1027.0,
+      "95%": 1469.1999999999998,
+      "99%": 1669.0,
+      "max": 1900.0
+    },
+    {
+      "dataset": "train",
+      "unit": "words",
+      "count": 2699.0,
+      "mean": 114.65950351982215,
+      "std": 58.281372160365294,
+      "min": 36.0,
+      "1%": 40.0,
+      "5%": 44.0,
+      "25%": 64.0,
+      "50%": 101.0,
+      "75%": 157.0,
+      "95%": 224.0,
+      "99%": 248.0,
+      "max": 274.0
+    },
+    {
+      "dataset": "train",
+      "unit": "lines",
+      "count": 2699.0,
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "1%": 1.0,
+      "5%": 1.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "95%": 1.0,
+      "99%": 1.0,
+      "max": 1.0
+    },
+    {
+      "dataset": "test",
+      "unit": "characters",
+      "count": 3.0,
+      "mean": 719.3333333333334,
+      "std": 379.6371074240943,
+      "min": 321.0,
+      "1%": 329.78,
+      "5%": 364.9,
+      "25%": 540.5,
+      "50%": 760.0,
+      "75%": 918.5,
+      "95%": 1045.3,
+      "99%": 1070.66,
+      "max": 1077.0
+    },
+    {
+      "dataset": "test",
+      "unit": "words",
+      "count": 3.0,
+      "mean": 102.66666666666667,
+      "std": 51.013070220614374,
+      "min": 48.0,
+      "1%": 49.26,
+      "5%": 54.3,
+      "25%": 79.5,
+      "50%": 111.0,
+      "75%": 130.0,
+      "95%": 145.2,
+      "99%": 148.24,
+      "max": 149.0
+    },
+    {
+      "dataset": "test",
+      "unit": "lines",
+      "count": 3.0,
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "1%": 1.0,
+      "5%": 1.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "95%": 1.0,
+      "99%": 1.0,
+      "max": 1.0
+    }
+  ],
+  "validation": {
+    "config": {
+      "strategy": "StratifiedGroupKFold",
+      "n_splits": 5,
+      "shuffle": true,
+      "random_state": 42,
+      "metric": "balanced_accuracy"
+    },
+    "folds": [
+      {
+        "fold": 0,
+        "train_rows": 2160,
+        "validation_rows": 539,
+        "train_prompts": 120,
+        "validation_prompts": 30,
+        "overlapping_prompts": 0,
+        "train_labels": 18,
+        "validation_labels": 18,
+        "validation_label_counts": {
+          "claude-fable-5": 29,
+          "claude-opus-4-6": 30,
+          "claude-opus-4-8": 30,
+          "claude-opus-5": 30,
+          "claude-sonnet-5": 30,
+          "gemini-3.1-pro-preview": 30,
+          "gemini-3.6-flash": 30,
+          "gemini-3.7-flash": 30,
+          "gemini-3.8-flash": 30,
+          "glm-5.3": 30,
+          "glm-5.3-flash": 30,
+          "gpt-5.5": 30,
+          "gpt-5.6-luna": 30,
+          "gpt-5.6-sol": 30,
+          "gpt-5.6-terra": 30,
+          "gpt-6-astra": 30,
+          "kimi-k3": 30,
+          "qwen3.8-max": 30
+        }
+      },
+      {
+        "fold": 1,
+        "train_rows": 2159,
+        "validation_rows": 540,
+        "train_prompts": 120,
+        "validation_prompts": 30,
+        "overlapping_prompts": 0,
+        "train_labels": 18,
+        "validation_labels": 18,
+        "validation_label_counts": {
+          "claude-fable-5": 30,
+          "claude-opus-4-6": 30,
+          "claude-opus-4-8": 30,
+          "claude-opus-5": 30,
+          "claude-sonnet-5": 30,
+          "gemini-3.1-pro-preview": 30,
+          "gemini-3.6-flash": 30,
+          "gemini-3.7-flash": 30,
+          "gemini-3.8-flash": 30,
+          "glm-5.3": 30,
+          "glm-5.3-flash": 30,
+          "gpt-5.5": 30,
+          "gpt-5.6-luna": 30,
+          "gpt-5.6-sol": 30,
+          "gpt-5.6-terra": 30,
+          "gpt-6-astra": 30,
+          "kimi-k3": 30,
+          "qwen3.8-max": 30
+        }
+      },
+      {
+        "fold": 2,
+        "train_rows": 2159,
+        "validation_rows": 540,
+        "train_prompts": 120,
+        "validation_prompts": 30,
+        "overlapping_prompts": 0,
+        "train_labels": 18,
+        "validation_labels": 18,
+        "validation_label_counts": {
+          "claude-fable-5": 30,
+          "claude-opus-4-6": 30,
+          "claude-opus-4-8": 30,
+          "claude-opus-5": 30,
+          "claude-sonnet-5": 30,
+          "gemini-3.1-pro-preview": 30,
+          "gemini-3.6-flash": 30,
+          "gemini-3.7-flash": 30,
+          "gemini-3.8-flash": 30,
+          "glm-5.3": 30,
+          "glm-5.3-flash": 30,
+          "gpt-5.5": 30,
+          "gpt-5.6-luna": 30,
+          "gpt-5.6-sol": 30,
+          "gpt-5.6-terra": 30,
+          "gpt-6-astra": 30,
+          "kimi-k3": 30,
+          "qwen3.8-max": 30
+        }
+      },
+      {
+        "fold": 3,
+        "train_rows": 2159,
+        "validation_rows": 540,
+        "train_prompts": 120,
+        "validation_prompts": 30,
+        "overlapping_prompts": 0,
+        "train_labels": 18,
+        "validation_labels": 18,
+        "validation_label_counts": {
+          "claude-fable-5": 30,
+          "claude-opus-4-6": 30,
+          "claude-opus-4-8": 30,
+          "claude-opus-5": 30,
+          "claude-sonnet-5": 30,
+          "gemini-3.1-pro-preview": 30,
+          "gemini-3.6-flash": 30,
+          "gemini-3.7-flash": 30,
+          "gemini-3.8-flash": 30,
+          "glm-5.3": 30,
+          "glm-5.3-flash": 30,
+          "gpt-5.5": 30,
+          "gpt-5.6-luna": 30,
+          "gpt-5.6-sol": 30,
+          "gpt-5.6-terra": 30,
+          "gpt-6-astra": 30,
+          "kimi-k3": 30,
+          "qwen3.8-max": 30
+        }
+      },
+      {
+        "fold": 4,
+        "train_rows": 2159,
+        "validation_rows": 540,
+        "train_prompts": 120,
+        "validation_prompts": 30,
+        "overlapping_prompts": 0,
+        "train_labels": 18,
+        "validation_labels": 18,
+        "validation_label_counts": {
+          "claude-fable-5": 30,
+          "claude-opus-4-6": 30,
+          "claude-opus-4-8": 30,
+          "claude-opus-5": 30,
+          "claude-sonnet-5": 30,
+          "gemini-3.1-pro-preview": 30,
+          "gemini-3.6-flash": 30,
+          "gemini-3.7-flash": 30,
+          "gemini-3.8-flash": 30,
+          "glm-5.3": 30,
+          "glm-5.3-flash": 30,
+          "gpt-5.5": 30,
+          "gpt-5.6-luna": 30,
+          "gpt-5.6-sol": 30,
+          "gpt-5.6-terra": 30,
+          "gpt-6-astra": 30,
+          "kimi-k3": 30,
+          "qwen3.8-max": 30
+        }
+      }
+    ],
+    "model_trained": false
+  },
+  "findings": [
+    {
+      "severity": "warning",
+      "message": "Incomplete prompt/model grid: p002 / claude-fable-5. Keep the original data; do not synthesize the missing passage."
+    },
+    {
+      "severity": "warning",
+      "message": "Only 3 test passages are visible locally. They cannot establish generalization or reveal the hidden evaluation distribution."
+    },
+    {
+      "severity": "info",
+      "message": "Shared prompts require grouped validation. Random row splits can give misleading estimates of performance on new prompts."
+    },
+    {
+      "severity": "info",
+      "message": "This audit verifies local files only. Competition rules, hidden-test size, and submission runtime constraints have not been independently verified."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "baseline_artifacts": "artifacts/baseline",
+  "output_dir": "artifacts/style_experiments",
+  "report_dir": "reports/style_experiments",
+  "style_weights": [0.1, 0.5, 1.0],
+  "style_scaling": "MaxAbsScaler fitted separately on each training fold",
+  "classifier_changes": {},
+  "ablation": {
+    "full_features": 33,
+    "length_ablated_features": 23,
+    "removed": "Seven absolute/sentence-length features plus sentence/word, paragraph/word and newline/character rates",
+    "design_failure": "An initial incomplete run was stopped when paragraph/word was identified as exact inverse word count for the one-paragraph dataset. Its interim scores were not used for selection."
+  },
+  "bootstrap": {
+    "resamples": 10000,
+    "random_state": 42,
+    "confidence": 0.95,
+    "unit": "whole prompts, sampled with replacement within original folds",
+    "multiple_comparisons": "Bonferroni across all eight non-reference candidates"
+  },
+  "retention_rule": {
+    "minimum_gain_percentage_points": 0.5,
+    "minimum_positive_folds": 2,
+    "require_simultaneous_ci_lower_above_zero": true,
+    "require_length_ablated_candidate": true,
+    "require_no_solver_warnings": true
+  }
+}
