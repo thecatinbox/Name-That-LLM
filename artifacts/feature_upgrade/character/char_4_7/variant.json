@@ -1,0 +1,10 @@
+{
+  "name": "char_4_7",
+  "stage": "character",
+  "analyzer": "char",
+  "ngram_range": [
+    4,
+    7
+  ],
+  "lowercase": false
+}

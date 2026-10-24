@@ -1,0 +1,77 @@
+{
+  "name": "bounded_character_and_enhanced_style_experiment",
+  "base_config": "configs/baseline.json",
+  "primary_folds": "artifacts/folds/groupkfold_3.csv",
+  "secondary_folds": "artifacts/validation_folds.csv",
+  "current_best_artifacts": "artifacts/style_experiments/tfidf_style_no_length_w1",
+  "output_dir": "artifacts/feature_upgrade",
+  "report_dir": "reports/feature_upgrade",
+  "character_candidates": [
+    {
+      "name": "char_3_5_reference",
+      "analyzer": "char",
+      "ngram_range": [
+        3,
+        5
+      ],
+      "lowercase": false
+    },
+    {
+      "name": "char_2_5",
+      "analyzer": "char",
+      "ngram_range": [
+        2,
+        5
+      ],
+      "lowercase": false
+    },
+    {
+      "name": "char_3_6",
+      "analyzer": "char",
+      "ngram_range": [
+        3,
+        6
+      ],
+      "lowercase": false
+    },
+    {
+      "name": "char_4_7",
+      "analyzer": "char",
+      "ngram_range": [
+        4,
+        7
+      ],
+      "lowercase": false
+    },
+    {
+      "name": "char_wb_3_5",
+      "analyzer": "char_wb",
+      "ngram_range": [
+        3,
+        5
+      ],
+      "lowercase": false
+    }
+  ],
+  "character_max_features": 80000,
+  "lowercase_comparison_count": 1,
+  "style_weights": [
+    0.1,
+    0.3,
+    1.0
+  ],
+  "opening_closing": {
+    "enabled_when_fusion_gain_pp_at_least": 0.5,
+    "characters_each": 256,
+    "max_features_each": 10000
+  },
+  "selection": {
+    "minimum_primary_gain_pp_over_current_best": 0.5,
+    "minimum_improved_primary_folds": 2,
+    "minimum_secondary_gain_pp": 0.0,
+    "require_length_ablation": true,
+    "require_no_solver_warnings": true
+  },
+  "random_state": 42,
+  "threads": 1
+}

@@ -1,0 +1,13 @@
+{
+  "fold_assignment_sha256": "42d14ed17c88e57a76d67420d4f799844b4d0d298355a704f53578a73df61b04",
+  "secondary_fold_sha256": "3b53dcbef810ec0f73842b40901075a444e6657506c46c302aac254b9e377868",
+  "train_sha256": "40a22ce8d88c5f46feb4637a099db815bef5f713ffe53e89dbe1b7b21de77707",
+  "config_sha256": "eb5fec7b8b12c9644a6aa2725be940717ee80a305b63838bbd1235043db6faed",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "pyarrow": "23.0.1"
+  }
+}

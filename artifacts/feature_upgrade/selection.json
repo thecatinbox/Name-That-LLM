@@ -1,0 +1,27 @@
+{
+  "selected_model": "unchanged_current_best",
+  "primary_selected_candidate": "best_text_enhanced_style_no_length_w1",
+  "accepted": false,
+  "best_text_configuration": {
+    "name": "char_2_5",
+    "analyzer": "char",
+    "ngram_range": [
+      2,
+      5
+    ],
+    "lowercase": false
+  },
+  "candidate_variant": {
+    "name": "best_text_enhanced_style_no_length_w1",
+    "tfidf": true,
+    "style": true,
+    "include_raw_lengths": false,
+    "style_weight": 1.0
+  },
+  "primary_gain_pp": -1.4829729057916907,
+  "primary_improved_folds": 0,
+  "secondary_gain_pp": 0.036788466318665725,
+  "opening_closing_tested": true,
+  "notebook_updated": false,
+  "reason": "Candidate did not pass every prespecified primary/secondary consistency check; preserve the current model."
+}

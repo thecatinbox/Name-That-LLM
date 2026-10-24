@@ -1,0 +1,7 @@
+{
+  "name": "best_text_enhanced_style_no_length_w1",
+  "tfidf": true,
+  "style": true,
+  "include_raw_lengths": false,
+  "style_weight": 1.0
+}

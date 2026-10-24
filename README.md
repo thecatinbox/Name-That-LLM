@@ -250,6 +250,26 @@ report for the complete grid, per-class losses and uncertainty limitations.
 Pass a one-dimensional sequence of text strings. IDs and prompt groups remain
 metadata; the transformer rejects multi-column input tables.
 
+## Bounded character and enhanced-style experiment
+
+```powershell
+.\.venv\Scripts\python.exe -m src.feature_upgrade
+```
+
+This separate experiment compares four predeclared character alternatives with the
+unchanged 3–5 reference, applies one lowercase check to the primary winner, and
+then evaluates an enhanced fixed style block at weights 0.1, 0.3 and 1.0. It reuses
+the existing style transformer and only appends missing sentence-maximum,
+question/exclamation, distinct quote, contraction, fixed function-word-category,
+and Unicode-bullet features. A raw-length ablation is mandatory for selection.
+
+All preprocessing is fold-local and sparse. The primary selection uses the saved
+three GroupKFold splits; the saved five-fold StratifiedGroupKFold audit assignment
+is consulted exactly once for comparison with the unchanged selected model. Read
+[`reports/feature_upgrade/report.md`](reports/feature_upgrade/report.md) for results.
+The new candidate did not pass the selection checks, so the existing model and
+offline Kaggle notebook remain unchanged.
+
 ## Offline Kaggle notebook
 
 Upload [kaggle/name_that_llm.ipynb](kaggle/name_that_llm.ipynb); follow the short
