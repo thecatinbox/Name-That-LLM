@@ -1,0 +1,39 @@
+{
+  "name": "experiment5_direct_word_block_ablation",
+  "protocol_version": 1,
+  "evaluation_config": "configs/experiment5_evaluation.json",
+  "evaluation_artifacts": "artifacts/experiment5_evaluation",
+  "output_dir": "artifacts/experiment5_word_ablation",
+  "report_path": "reports/experiment5_word_ablation/report.md",
+  "reference": "C_char_word_style",
+  "procedures": [
+    {
+      "name": "A_char_only",
+      "blocks": ["char"],
+      "classifier_C": 1.0,
+      "style_weight": null,
+      "source": "fit_on_persisted_outer_folds"
+    },
+    {
+      "name": "B_char_style",
+      "blocks": ["char", "style_no_length_23"],
+      "classifier_C": 1.0,
+      "style_weight": 1.0,
+      "source": "reuse_char_style_no_word"
+    },
+    {
+      "name": "C_char_word_style",
+      "blocks": ["char", "word", "style_no_length_23"],
+      "classifier_C": 1.0,
+      "style_weight": 1.0,
+      "source": "reuse_fixed_champion"
+    }
+  ],
+  "bootstrap": {
+    "resamples": 10000,
+    "confidence": 0.95,
+    "random_state": 202606
+  },
+  "threads": 1,
+  "selection_policy": "Diagnostic direct comparison only; do not change the selected or submission model."
+}

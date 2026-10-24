@@ -1,0 +1,22 @@
+{
+  "A_char_only": {
+    "mean_gain_pp": -4.777135910548204,
+    "paired_prompt_ci_pp": [
+      -6.01335919252586,
+      -3.5185019471372936
+    ],
+    "resampling_unit": "prompt_id",
+    "repeats_averaged_within_draw": 3,
+    "interpretation": "Conditional on fitted models and these prompts; historical dataset reuse is not removed."
+  },
+  "B_char_style": {
+    "mean_gain_pp": 0.07945634043544099,
+    "paired_prompt_ci_pp": [
+      -0.728314276244925,
+      0.8765432098765432
+    ],
+    "resampling_unit": "prompt_id",
+    "repeats_averaged_within_draw": 3,
+    "interpretation": "Conditional on fitted models and these prompts; historical dataset reuse is not removed."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "config_sha256": "471a530f24679cd5431e6f8c34a90acec63e0a9d7937e570ff084ca8d5566df0",
+  "config_canonical_sha256": "84df7682b9cfda558d9a888c8eac73afdb62752acec6219d3fab124656c54994",
+  "evaluation_config_sha256": "7423ed628f64e50134e64036170eee90ea71447295a92fbee7ca1446bae25f48",
+  "outer_assignments_sha256": "956f456d05559328ae0dbccab25f5c817eb6c6a8a74f522b857ff228da267a47",
+  "reused": {
+    "B_char_style": "char_style_no_word",
+    "C_char_word_style": "fixed_champion"
+  },
+  "checks": {
+    "zero_prompt_overlap": true,
+    "complete_coverage": true,
+    "class_alignment": true,
+    "finite_scores": true,
+    "only_text_predictive": true
+  }
+}

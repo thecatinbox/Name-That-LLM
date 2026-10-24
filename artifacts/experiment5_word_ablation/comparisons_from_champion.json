@@ -1,0 +1,108 @@
+{
+  "A_char_only": {
+    "paired_repeat_differences": [
+      {
+        "repeat": 0,
+        "balanced_accuracy_pp": -4.147651006711412,
+        "ordinary_accuracy_pp": -4.149685068543906
+      },
+      {
+        "repeat": 1,
+        "balanced_accuracy_pp": -4.851603281133482,
+        "ordinary_accuracy_pp": -4.8536494998147495
+      },
+      {
+        "repeat": 2,
+        "balanced_accuracy_pp": -5.333581904051704,
+        "ordinary_accuracy_pp": -5.335309373842162
+      }
+    ],
+    "mean_per_class_recall_change_pp": {
+      "claude-fable-5": 0.4474272930648768,
+      "claude-opus-4-6": -16.666666666666664,
+      "claude-opus-4-8": -2.888888888888891,
+      "claude-opus-5": 8.666666666666655,
+      "claude-sonnet-5": -15.333333333333337,
+      "gemini-3.1-pro-preview": -11.33333333333334,
+      "gemini-3.6-flash": 0.4444444444444473,
+      "gemini-3.7-flash": 3.5555555555555562,
+      "gemini-3.8-flash": -3.5555555555555562,
+      "glm-5.3": -2.0000000000000018,
+      "glm-5.3-flash": -2.444444444444445,
+      "gpt-5.5": -11.555555555555555,
+      "gpt-5.6-luna": -0.8888888888888891,
+      "gpt-5.6-sol": 2.2222222222222228,
+      "gpt-5.6-terra": 0.44444444444444453,
+      "gpt-6-astra": -12.444444444444446,
+      "kimi-k3": -7.11111111111111,
+      "qwen3.8-max": -15.555555555555555
+    },
+    "passage_event_counts_across_repeats": {
+      "breaks_champion": 949,
+      "corrects_champion": 562
+    },
+    "prompt_bootstrap": {
+      "mean_gain_pp": -4.777135910548204,
+      "paired_prompt_ci_pp": [
+        -6.01335919252586,
+        -3.5185019471372936
+      ],
+      "resampling_unit": "prompt_id",
+      "repeats_averaged_within_draw": 3,
+      "interpretation": "Conditional on fitted models and these prompts; historical dataset reuse is not removed."
+    }
+  },
+  "B_char_style": {
+    "paired_repeat_differences": [
+      {
+        "repeat": 0,
+        "balanced_accuracy_pp": 0.0753169276659249,
+        "ordinary_accuracy_pp": 0.07410151908113782
+      },
+      {
+        "repeat": 1,
+        "balanced_accuracy_pp": 0.44593586875465996,
+        "ordinary_accuracy_pp": 0.4446091144868436
+      },
+      {
+        "repeat": 2,
+        "balanced_accuracy_pp": -0.29679343773303946,
+        "ordinary_accuracy_pp": -0.2964060763245624
+      }
+    ],
+    "mean_per_class_recall_change_pp": {
+      "claude-fable-5": 2.0134228187919474,
+      "claude-opus-4-6": 0.8888888888888946,
+      "claude-opus-4-8": 1.5555555555555571,
+      "claude-opus-5": 1.3333333333333308,
+      "claude-sonnet-5": 0.44444444444444176,
+      "gemini-3.1-pro-preview": -2.0000000000000018,
+      "gemini-3.6-flash": -2.2222222222222197,
+      "gemini-3.7-flash": 6.0,
+      "gemini-3.8-flash": -0.22222222222222365,
+      "glm-5.3": 1.3333333333333335,
+      "glm-5.3-flash": 0.44444444444444453,
+      "gpt-5.5": -0.8888888888888891,
+      "gpt-5.6-luna": -0.22222222222222365,
+      "gpt-5.6-sol": 1.7777777777777781,
+      "gpt-5.6-terra": -3.3333333333333353,
+      "gpt-6-astra": -2.0000000000000018,
+      "kimi-k3": -2.888888888888891,
+      "qwen3.8-max": -0.6666666666666654
+    },
+    "passage_event_counts_across_repeats": {
+      "breaks_champion": 391,
+      "corrects_champion": 397
+    },
+    "prompt_bootstrap": {
+      "mean_gain_pp": 0.07945634043544099,
+      "paired_prompt_ci_pp": [
+        -0.728314276244925,
+        0.8765432098765432
+      ],
+      "resampling_unit": "prompt_id",
+      "repeats_averaged_within_draw": 3,
+      "interpretation": "Conditional on fitted models and these prompts; historical dataset reuse is not removed."
+    }
+  }
+}
