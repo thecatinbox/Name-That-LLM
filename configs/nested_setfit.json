@@ -1,0 +1,32 @@
+{
+  "baseline_artifacts": "artifacts/baseline",
+  "style_artifacts": "artifacts/style_experiments",
+  "output_dir": "artifacts/nested_setfit",
+  "report_dir": "reports/nested_setfit",
+  "outer_folds": 3,
+  "inner_folds": 2,
+  "random_state": 42,
+  "setfit": {
+    "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+    "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "device": "cpu",
+    "max_length": 96,
+    "batch_size": 4,
+    "inference_batch_size": 32,
+    "torch_threads": 8,
+    "max_steps": 25,
+    "num_iterations": 5,
+    "learning_rates": [1e-5, 2e-5]
+  },
+  "classical_grid": {
+    "style_weights": [0.5, 1.0, 1.5],
+    "classifier_C_values": [0.5, 1.0, 2.0]
+  },
+  "bootstrap": {
+    "resamples": 10000,
+    "random_state": 42,
+    "confidence": 0.95,
+    "unit": "whole prompts, sampled with replacement within outer folds",
+    "multiple_comparisons": "single paired SetFit-versus-nested-classical comparison"
+  }
+}

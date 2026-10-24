@@ -266,6 +266,38 @@ even a candidate passing the conservative comparison rule does **not** replace
 remain unchanged unless a later explicit decision promotes a candidate. No
 Kaggle submission is made.
 
+### Optional nested SetFit experiment
+
+This experiment compares the existing classical pipeline with a compact
+sentence-embedding model using nested prompt-grouped validation. It selects
+classical style weight/C and SetFit learning rate using only inner folds, then
+reports predictions from three outer held-out folds, with two inner folds per
+outer training split. The pinned checkpoint revision, fixed label order, CPU
+training budget, and candidate grids are predeclared in
+`configs/nested_setfit.json`.
+
+Install the optional CPU-only stack in the existing environment:
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install --index-url https://download.pytorch.org/whl/cpu "torch==2.7.1+cpu"
+.\.venv\Scripts\python.exe -m pip install -r requirements-setfit.txt
+```
+
+Then run:
+
+```powershell
+.\.venv\Scripts\python.exe -m src.nested_setfit
+```
+
+The first run downloads the pinned `sentence-transformers/all-MiniLM-L6-v2`
+checkpoint to the local Hugging Face cache. Text and model weights are not
+uploaded. Outer-fold predictions, fold/class recalls, inner selections, paired
+prompt-bootstrap interval, and provenance are written to
+`artifacts/nested_setfit/` and `reports/nested_setfit/`. The earlier 35.37% OOF
+result is shown for context only because it was used in prior model selection;
+the nested classical comparator is the like-for-like outer-fold reference.
+This optional experiment does not alter the selected model or Kaggle notebook.
+
 Pass a one-dimensional sequence of text strings. IDs and prompt groups remain
 metadata; the transformer rejects multi-column input tables.
 

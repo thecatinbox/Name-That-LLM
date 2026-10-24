@@ -17,6 +17,7 @@ from src.style_features import build_style_pipeline, make_style_block
 from src.style_experiments import combine_blocks, paired_prompt_bootstrap, retention_reasons
 from src.selected_model import load_selected_pipeline
 from src.style_tuning import variants
+from src.nested_setfit import _grouped_splits, _parameter_grid, _select_by_inner_score
 
 
 class StyleExperimentTests(unittest.TestCase):
@@ -28,6 +29,28 @@ class StyleExperimentTests(unittest.TestCase):
         self.assertEqual((reference["style_weight"], reference["C"]), (1.0, 1.0))
         with self.assertRaisesRegex(ValueError, "exactly one"):
             variants([0.5], [0.5])
+
+    def test_nested_split_keeps_prompts_whole_and_all_labels(self):
+        labels = ["a", "b", "c"]
+        train = pd.DataFrame([
+            {"id": f"{prompt}-{label}", "prompt_id": f"p{prompt}", "model": label, "text": "passage"}
+            for prompt in range(12) for label in labels
+        ], dtype="string")
+        splits = _grouped_splits(train, np.arange(len(train)), 3, 42, labels)
+        self.assertEqual(len(splits), 3)
+        for fit, valid in splits:
+            self.assertFalse(set(train["prompt_id"].iloc[fit]) & set(train["prompt_id"].iloc[valid]))
+            self.assertEqual(set(train["model"].iloc[fit]), set(labels))
+            self.assertEqual(set(train["model"].iloc[valid]), set(labels))
+
+    def test_nested_grid_and_inner_selection_are_deterministic(self):
+        config = json.loads((PROJECT_ROOT / "configs" / "nested_setfit.json").read_text())
+        self.assertEqual(len(_parameter_grid(config)), 9)
+        self.assertEqual(_select_by_inner_score([
+            {"mean_inner_balanced_accuracy": 0.3},
+            {"mean_inner_balanced_accuracy": 0.4},
+            {"mean_inner_balanced_accuracy": 0.4},
+        ], "mean_inner_balanced_accuracy"), 1)
 
     def test_selection_loader_defaults_to_tfidf_if_style_was_rejected(self):
         base = json.loads((PROJECT_ROOT / "configs" / "baseline.json").read_text())

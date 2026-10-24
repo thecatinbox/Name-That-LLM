@@ -1,0 +1,4 @@
+outer_fold,train_rows,validation_rows,train_prompts,validation_prompts,overlapping_prompts,classical_parameters,setfit_parameters,classical_balanced_accuracy,setfit_balanced_accuracy,classical_fit_seconds,setfit_fit_seconds,setfit_training_step_budget
+0,1799,900,100,50,0,"{'style_weight': 1.5, 'C': 1.0}",{'body_learning_rate': 2e-05},0.35555555555555557,0.13222222222222224,12.067271299951244,79.81747389998054,25
+1,1799,900,100,50,0,"{'style_weight': 1.5, 'C': 0.5}",{'body_learning_rate': 2e-05},0.31333333333333335,0.13333333333333336,10.74807889998192,76.2139809000073,25
+2,1800,899,100,50,0,"{'style_weight': 1.5, 'C': 0.5}",{'body_learning_rate': 2e-05},0.35573696145124717,0.14671201814058957,10.643988800002262,76.13032629998634,25
