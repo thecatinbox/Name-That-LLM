@@ -1,0 +1,12 @@
+{
+  "char_style_no_word": {
+    "mean_gain_pp": 0.07947379464586438,
+    "paired_prompt_ci_pp": [
+      -0.7160493827160495,
+      0.8770444941585882
+    ],
+    "resampling_unit": "prompt_id",
+    "repeats_averaged_within_draw": 3,
+    "interpretation": "Conditional on fitted models and these prompts; historical dataset reuse is not removed."
+  }
+}

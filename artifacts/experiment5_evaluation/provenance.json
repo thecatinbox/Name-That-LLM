@@ -1,0 +1,35 @@
+{
+  "branch": "experiment5",
+  "config_sha256": "7423ed628f64e50134e64036170eee90ea71447295a92fbee7ca1446bae25f48",
+  "config_canonical_sha256": "4300a254093d3d1d3cd69e977140cd4e2c40cff71306de1580d7ecad9a6be5ff",
+  "train_sha256": "40a22ce8d88c5f46feb4637a099db815bef5f713ffe53e89dbe1b7b21de77707",
+  "champion_selection_sha256": "83ab1ccaf2af6aef0bf71b80dc048e8b6b897d401979689001a0fcab756df941",
+  "outer_assignments_sha256": "956f456d05559328ae0dbccab25f5c817eb6c6a8a74f522b857ff228da267a47",
+  "inner_assignments_sha256": "d80a200d9323eadeb71c48c0f93238b99eae12e45258cb97aca7b32fe20cd84d",
+  "source_sha256": {
+    "src/nested_evaluation.py": "b49083c676eeb0c2e1e2ae1b1c9a8c0690f373561f5551f32f09af97227c4c1e",
+    "src/baseline.py": "de0173589cdefa75e781cc086d258929f01dfbd607b2c117e2c6266cbc61f899",
+    "src/style_features.py": "c7b851f3e310680e610b46412c02d80b62e0c7b12bff3e67ee46e513569ce5c0",
+    "src/selected_model.py": "6980cc9f0046cfa51f08bb33eda65bec04b5b2e21fe5f9048aaffe66acd6bcc6"
+  },
+  "python": "3.12.14",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "pyarrow": "26.0.0",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2",
+    "threadpoolctl": "3.7.0"
+  },
+  "checks": {
+    "outer_rows": 8097,
+    "inner_rows": 16194,
+    "zero_prompt_overlap": true,
+    "complete_row_coverage": true,
+    "exact_class_alignment": true,
+    "finite_scores": true
+  }
+}

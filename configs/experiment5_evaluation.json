@@ -1,0 +1,63 @@
+{
+  "name": "experiment5_repeated_nested_prompt_grouped_evaluation",
+  "protocol_version": 1,
+  "data_path": "data/raw/train.csv",
+  "base_config": "configs/baseline.json",
+  "champion_selection": "artifacts/style_experiments/selected_model.json",
+  "output_dir": "artifacts/experiment5_evaluation",
+  "report_dir": "reports/experiment5_evaluation",
+  "predictive_inputs": ["text"],
+  "identifier": "id",
+  "group": "prompt_id",
+  "target": "model",
+  "outer": {
+    "splitter": "GroupKFold",
+    "n_splits": 3,
+    "shuffle": true,
+    "repeat_seeds": [42, 1729, 31415]
+  },
+  "inner": {
+    "splitter": "GroupKFold",
+    "n_splits": 2,
+    "shuffle": true,
+    "seed_offset": 10000,
+    "selection_metric": "balanced_accuracy"
+  },
+  "procedures": [
+    {
+      "name": "fixed_champion",
+      "role": "reference",
+      "blocks": ["char", "word", "style_no_length"],
+      "style_weight": 1.0,
+      "classifier_C": 1.0,
+      "tunable": false
+    },
+    {
+      "name": "char_style_no_word",
+      "role": "candidate",
+      "blocks": ["char", "style_no_length"],
+      "style_weight": 1.0,
+      "classifier_C": 1.0,
+      "tunable": false
+    }
+  ],
+  "future_choice_contract": {
+    "candidate_and_hyperparameter_grid_must_be_written_before_run": true,
+    "all_candidate_selection_uses_inner_folds_only": true,
+    "all_calibration_and_ensemble_weights_use_inner_folds_only": true,
+    "outer_validation_labels_are_scoring_only": true
+  },
+  "promotion_rule": {
+    "minimum_mean_repeat_gain_pp": 1.0,
+    "minimum_positive_repeats": 2,
+    "require_prompt_bootstrap_lower_above_zero": true,
+    "require_no_solver_warnings": true
+  },
+  "bootstrap": {
+    "resamples": 10000,
+    "confidence": 0.95,
+    "random_state": 202605
+  },
+  "random_state": 42,
+  "threads": 1
+}
