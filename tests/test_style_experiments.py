@@ -16,9 +16,19 @@ from src.folds import load_or_create_folds
 from src.style_features import build_style_pipeline, make_style_block
 from src.style_experiments import combine_blocks, paired_prompt_bootstrap, retention_reasons
 from src.selected_model import load_selected_pipeline
+from src.style_tuning import variants
 
 
 class StyleExperimentTests(unittest.TestCase):
+    def test_tuning_grid_has_one_current_best_reference(self):
+        choices = variants([0.5, 1.0, 1.5], [0.25, 0.5, 1.0, 2.0, 4.0])
+        self.assertEqual(len(choices), 15)
+        self.assertEqual(sum(choice["reference"] for choice in choices), 1)
+        reference = next(choice for choice in choices if choice["reference"])
+        self.assertEqual((reference["style_weight"], reference["C"]), (1.0, 1.0))
+        with self.assertRaisesRegex(ValueError, "exactly one"):
+            variants([0.5], [0.5])
+
     def test_selection_loader_defaults_to_tfidf_if_style_was_rejected(self):
         base = json.loads((PROJECT_ROOT / "configs" / "baseline.json").read_text())
         with tempfile.TemporaryDirectory() as temporary:

@@ -1,0 +1,22 @@
+{
+  "baseline_artifacts": "artifacts/baseline",
+  "style_artifacts": "artifacts/style_experiments",
+  "output_dir": "artifacts/style_tuning",
+  "report_dir": "reports/style_tuning",
+  "style_weights": [0.5, 1.0, 1.5],
+  "classifier_C_values": [0.25, 0.5, 1.0, 2.0, 4.0],
+  "bootstrap": {
+    "resamples": 10000,
+    "random_state": 42,
+    "confidence": 0.95,
+    "unit": "whole prompts, sampled with replacement within original folds",
+    "multiple_comparisons": "Bonferroni across all 14 non-reference candidates"
+  },
+  "retention_rule": {
+    "minimum_gain_percentage_points": 0.5,
+    "minimum_positive_folds": 2,
+    "require_simultaneous_ci_lower_above_zero": true,
+    "require_length_ablated_candidate": true,
+    "require_no_solver_warnings": true
+  }
+}

@@ -49,7 +49,8 @@ def combine_blocks(text, style, variant: dict):
 
 
 def paired_prompt_bootstrap(train: pd.DataFrame, folds: pd.DataFrame, predictions: dict[str, np.ndarray],
-                            labels: list[str], config: dict) -> dict:
+                            labels: list[str], config: dict, *, reference_name: str = "tfidf",
+                            number_of_comparisons: int | None = None) -> dict:
     """Resample whole prompts within each original fold; keep all class labels.
 
     Intervals condition on already fitted models and this set of held-out prompts;
@@ -71,12 +72,17 @@ def paired_prompt_bootstrap(train: pd.DataFrame, folds: pd.DataFrame, prediction
     support = bootstrap_weights @ presence
     if not (support > 0).all():
         raise ValueError("A bootstrap draw has an absent true class.")
-    reference_correct = predictions["tfidf"] == train["model"].to_numpy()
-    number_of_comparisons = 8  # Predeclared candidates, even if a fit fails.
+    if reference_name not in predictions:
+        raise ValueError(f"Missing bootstrap reference predictions: {reference_name}")
+    reference_correct = predictions[reference_name] == train["model"].to_numpy()
+    if number_of_comparisons is None:
+        number_of_comparisons = len(predictions) - 1
+    if number_of_comparisons < 1:
+        raise ValueError("At least one non-reference comparison is required.")
     alpha = 1 - config["confidence"]
     output = {}
     for name, values in predictions.items():
-        if name == "tfidf":
+        if name == reference_name:
             continue
         differences = (values == train["model"].to_numpy()).astype(float) - reference_correct.astype(float)
         correct_difference = np.zeros_like(presence)
@@ -349,7 +355,9 @@ def _run(config_path: Path, config: dict, output: Path, report_dir: Path, baseli
                         raise  # A changed reference invalidates every comparison.
         results = {choice["name"]: save_variant(output / choice["name"], choice, train, folds, labels, states[choice["name"]]) for choice in choices}
         complete_predictions = {name: state["predictions"] for name, state in states.items() if results[name]["status"] == "completed"}
-        comparisons = paired_prompt_bootstrap(train, folds, complete_predictions, labels, config["bootstrap"])
+        comparisons = paired_prompt_bootstrap(
+            train, folds, complete_predictions, labels, config["bootstrap"], number_of_comparisons=8
+        )
     baseline = results["tfidf"]
     summary_rows, candidates = [], []
     for choice in choices:

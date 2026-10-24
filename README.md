@@ -247,6 +247,25 @@ gain is +6.8533 percentage points; the multiplicity-adjusted prompt interval is
 with TF-IDF scored 37.1156% but was excluded from conservative retention. See the
 report for the complete grid, per-class losses and uncertainty limitations.
 
+### Optional LinearSVC/style-weight tuning
+
+```powershell
+.\.venv\Scripts\python.exe -m src.style_tuning
+```
+
+This separately tests a predeclared 3-weight × 5-`C` grid around the existing
+length-ablated style model. It verifies that the weight-1, `C=1` reproduction
+matches the saved best OOF predictions, reuses the exact shared prompt-grouped
+folds, and fits vectorizers and style scaling on training rows only. The paired
+whole-prompt bootstrap adjusts for all 14 non-reference candidates.
+
+Results are saved under `artifacts/style_tuning/` and `reports/style_tuning/`.
+This is exploratory tuning on the existing folds, not an independent evaluation;
+even a candidate passing the conservative comparison rule does **not** replace
+`selected_model.json` automatically. The current best model and its artifacts
+remain unchanged unless a later explicit decision promotes a candidate. No
+Kaggle submission is made.
+
 Pass a one-dimensional sequence of text strings. IDs and prompt groups remain
 metadata; the transformer rejects multi-column input tables.
 
