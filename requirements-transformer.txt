@@ -1,0 +1,6 @@
+# Optional experiment only; the classical solution does not require these packages.
+torch==2.7.1
+transformers==4.52.4
+tokenizers==0.21.4
+safetensors==0.8.0
+huggingface-hub==0.36.2

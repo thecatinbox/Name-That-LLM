@@ -1,0 +1,15 @@
+{
+  "rows": 2699,
+  "max_length": 512,
+  "truncated_rows": 0,
+  "truncated_fraction": 0.0,
+  "token_length_min": 47,
+  "token_length_max": 387,
+  "token_length_quantiles": {
+    "0.5": 132.0,
+    "0.75": 201.0,
+    "0.9": 264.0,
+    "0.95": 287.0,
+    "0.99": 319.0
+  }
+}

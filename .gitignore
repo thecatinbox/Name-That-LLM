@@ -21,6 +21,7 @@ artifacts/*.joblib
 artifacts/*.pkl
 artifacts/*.npz
 artifacts/**/*.joblib
+/assets/models/
 
 # Editors / operating system
 .vscode/

@@ -1,0 +1,17 @@
+{
+  "status": "full_run_not_started",
+  "reason": "CUDA is unavailable; installed PyTorch is CPU-only and the configured full-run hardware gate correctly refused nested fine-tuning.",
+  "completed": [
+    "hardware_and_package_audit",
+    "pinned_snapshot_download",
+    "token_length_analysis",
+    "offline_smoke_test"
+  ],
+  "not_completed": [
+    "inner_learning_rate_and_epoch_selection",
+    "outer_refits",
+    "outer_validation",
+    "champion_comparison"
+  ],
+  "transformer_validation_results_available": false
+}

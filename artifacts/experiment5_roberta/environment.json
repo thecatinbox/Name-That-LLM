@@ -1,0 +1,34 @@
+{
+  "captured_utc": "2026-10-24T21:22:21.701074+00:00",
+  "hardware": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.14",
+    "torch": "2.7.1+cpu",
+    "cuda_available": false,
+    "cuda_device_count": 0,
+    "cpu_threads": 16
+  },
+  "disk_free_bytes": 345477931008,
+  "packages": {
+    "torch": "2.7.1+cpu",
+    "transformers": "4.52.4",
+    "tokenizers": "0.21.4",
+    "safetensors": "0.8.0",
+    "huggingface-hub": "0.36.2",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scikit-learn": "1.9.1",
+    "pyarrow": "26.0.0"
+  },
+  "model_source": "https://huggingface.co/FacebookAI/roberta-base",
+  "model_revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+  "model_license": "MIT",
+  "local_asset_hashes": {
+    "config.json": "ef0185e2aae6e06c5f105a285006952c340e20c7dbf43c86ec82601b13fc45e9",
+    "tokenizer.json": "847bbeab6174d66a88898f729d52fa8d355fafe1bea101cf960dd404581df70e",
+    "model.safetensors": "5bde1d28afb363d0103324efeb5afc8b2b397fe5e04beabb9b1ef355255ade81"
+  },
+  "config_sha256": "1d37844de168c65cf3ceb90e938261ce4225bf5d0b948ab539282fafa8cd0590",
+  "outer_assignments_sha256": "956f456d05559328ae0dbccab25f5c817eb6c6a8a74f522b857ff228da267a47",
+  "inner_assignments_sha256": "d80a200d9323eadeb71c48c0f93238b99eae12e45258cb97aca7b32fe20cd84d"
+}
