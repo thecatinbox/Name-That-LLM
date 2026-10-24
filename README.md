@@ -250,6 +250,32 @@ report for the complete grid, per-class losses and uncertainty limitations.
 Pass a one-dimensional sequence of text strings. IDs and prompt groups remain
 metadata; the transformer rejects multi-column input tables.
 
+## Optional prompt-grouped feature ablation
+
+Run the character-only, word-only, combined TF-IDF, style-only and combined
+TF-IDF/style variants on the existing immutable prompt-grouped folds:
+
+```powershell
+.\.venv\Scripts\python.exe -m src.feature_ablation
+```
+
+The fixed-fold phase uses the existing classifier setting to isolate feature
+differences and checks that the TF-IDF and retained combined-model predictions
+reproduce their saved outputs exactly. It then takes the two strongest ablation
+candidates into three repeated, nested prompt-grouped runs. Each outer training
+split selects the candidate and classifier C using inner grouped folds; the
+outer prompts are held out for scoring. The existing character 3–5-gram
+analyzer is already part of the baseline, so the ablation isolates its signal
+rather than adding another character-vectorizer configuration.
+
+Fold-level predictions, inner selections, pooled balanced accuracy, paired
+prompt uncertainty intervals and per-class recalls are saved under
+`artifacts/feature_ablation/` and `reports/feature_ablation/`. Repeated folds
+reuse the available prompts and the top-two shortlist comes from the initial
+ablation, so the repeated results are a robustness check—not an independent
+final test. The selected model and baseline artifacts remain unchanged; no
+Kaggle submission is made.
+
 ## Offline Kaggle notebook
 
 Upload [kaggle/name_that_llm.ipynb](kaggle/name_that_llm.ipynb); follow the short

@@ -1,0 +1,25 @@
+{
+  "baseline_artifacts": "artifacts/baseline",
+  "style_artifacts": "artifacts/style_experiments",
+  "fold_assignments": "artifacts/folds/groupkfold_3.csv",
+  "output_dir": "artifacts/feature_ablation",
+  "report_dir": "reports/feature_ablation",
+  "inner_folds": 2,
+  "outer_folds": 3,
+  "repeated_random_states": [42, 1729, 31415],
+  "classifier_C_values": [0.5, 1.0, 2.0],
+  "style_weight": 1.0,
+  "bootstrap": {
+    "resamples": 10000,
+    "random_state": 4204,
+    "confidence": 0.95
+  },
+  "candidates": [
+    {"name": "char_tfidf", "blocks": ["char"]},
+    {"name": "word_tfidf", "blocks": ["word"]},
+    {"name": "char_word_tfidf", "blocks": ["char", "word"]},
+    {"name": "style_only", "blocks": ["style"]},
+    {"name": "char_word_style", "blocks": ["char", "word", "style"]}
+  ],
+  "reproduction_candidates": ["char_word_tfidf", "char_word_style"]
+}
