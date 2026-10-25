@@ -1,0 +1,18 @@
+{
+  "archive": "artifacts/experiment5_roberta_gpu_package.tar",
+  "archive_bytes": 504320000,
+  "archive_sha256": "de773d6bc5838045fd71d690194b6d8b7d42cab9f25ab7648ab4e9c9429a8bf8",
+  "manifest": "artifacts/experiment5_roberta/gpu_package_manifest.json",
+  "manifest_sha256": "055f1d920ca1c40e76998937f8118298b7f71f3c653f175402484e03d1793963",
+  "files": 35,
+  "extraction_verification": "passed",
+  "verification_checks": {
+    "exact_file_hashes": true,
+    "labels": 18,
+    "outer_rows": 8097,
+    "inner_rows": 16194,
+    "outer_prompt_grouped": true,
+    "inner_prompt_grouped": true
+  },
+  "created_date": "2026-10-25"
+}

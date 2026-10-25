@@ -1,5 +1,6 @@
 # Private competition data and original downloads
 *.zip
+*.tar
 /name-that-llm/
 /data/raw/
 /data/processed/

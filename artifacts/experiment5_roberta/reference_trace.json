@@ -1,0 +1,28 @@
+{
+  "reference": "fixed_champion",
+  "prediction_artifact": "artifacts/experiment5_evaluation/fixed_champion/repeated_oof_predictions.parquet",
+  "prediction_sha256": "4866b775ac099da8dba842d6a19c69aa1274b98c66ce17ef5d086ae8aca59e0b",
+  "fold_artifact": "artifacts/experiment5_evaluation/outer_fold_assignments.parquet",
+  "fold_sha256": "956f456d05559328ae0dbccab25f5c817eb6c6a8a74f522b857ff228da267a47",
+  "rows": 8097,
+  "training_rows_per_repeat": 2699,
+  "repeats": 3,
+  "outer_folds_per_repeat": 3,
+  "join_to_fold_assignments": {
+    "both": 8097,
+    "predictions_only": 0,
+    "assignments_only": 0
+  },
+  "recomputed_repeat_metrics": [
+    {"repeat": 0, "balanced_accuracy": 0.3333681332339051, "ordinary_accuracy": 0.33345683586513525},
+    {"repeat": 1, "balanced_accuracy": 0.33596321153368136, "ordinary_accuracy": 0.3360503890329752},
+    {"repeat": 2, "balanced_accuracy": 0.3415237385036043, "ordinary_accuracy": 0.34160800296406074}
+  ],
+  "mean_balanced_accuracy": 0.33695169442373024,
+  "mean_ordinary_accuracy": 0.3370384092873904,
+  "development_comparison": {
+    "score": 0.3537484464330102,
+    "artifact": "artifacts/style_experiments/tfidf_style_no_length_w1/metrics.json",
+    "explanation": "Same selected pipeline on the original single three-fold development split used during style selection; not an independent estimate and not the reference protocol for the transformer comparison."
+  }
+}
