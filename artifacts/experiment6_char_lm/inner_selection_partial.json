@@ -1,0 +1,3971 @@
+[
+  {
+    "repeat": 0,
+    "outer_fold": 0,
+    "choices": [
+      {
+        "maximum_context": 3,
+        "fold_balanced_accuracy": [
+          0.22571428571428573,
+          0.1977777777777778
+        ],
+        "mean_inner_balanced_accuracy": 0.21174603174603177
+      },
+      {
+        "maximum_context": 5,
+        "fold_balanced_accuracy": [
+          0.20571428571428574,
+          0.2055555555555556
+        ],
+        "mean_inner_balanced_accuracy": 0.20563492063492067
+      }
+    ],
+    "selected_maximum_context": 3,
+    "inner_details": [
+      {
+        "inner_fold": 0,
+        "seconds": 50.534721500007436,
+        "fit_rows": 900,
+        "score_rows": 899,
+        "training_character_vocabulary": 105,
+        "unseen_validation_characters": 11,
+        "model_stats": [
+          {
+            "label": "claude-fable-5",
+            "training_passages": 50,
+            "events_by_order": [
+              812,
+              4247,
+              11622,
+              19653,
+              25717
+            ]
+          },
+          {
+            "label": "claude-opus-4-6",
+            "training_passages": 50,
+            "events_by_order": [
+              803,
+              4173,
+              11616,
+              20056,
+              26629
+            ]
+          },
+          {
+            "label": "claude-opus-4-8",
+            "training_passages": 50,
+            "events_by_order": [
+              768,
+              4159,
+              11825,
+              20758,
+              27812
+            ]
+          },
+          {
+            "label": "claude-opus-5",
+            "training_passages": 50,
+            "events_by_order": [
+              845,
+              4239,
+              11526,
+              19659,
+              25861
+            ]
+          },
+          {
+            "label": "claude-sonnet-5",
+            "training_passages": 50,
+            "events_by_order": [
+              815,
+              4408,
+              12702,
+              22517,
+              30298
+            ]
+          },
+          {
+            "label": "gemini-3.1-pro-preview",
+            "training_passages": 50,
+            "events_by_order": [
+              669,
+              3852,
+              11132,
+              19219,
+              25555
+            ]
+          },
+          {
+            "label": "gemini-3.6-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              670,
+              3731,
+              10542,
+              17973,
+              23643
+            ]
+          },
+          {
+            "label": "gemini-3.7-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              705,
+              3921,
+              11301,
+              19653,
+              26296
+            ]
+          },
+          {
+            "label": "gemini-3.8-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              676,
+              3814,
+              10961,
+              18808,
+              24804
+            ]
+          },
+          {
+            "label": "glm-5.3",
+            "training_passages": 50,
+            "events_by_order": [
+              851,
+              4424,
+              12052,
+              20579,
+              27072
+            ]
+          },
+          {
+            "label": "glm-5.3-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              780,
+              4149,
+              11323,
+              19211,
+              25102
+            ]
+          },
+          {
+            "label": "gpt-5.5",
+            "training_passages": 50,
+            "events_by_order": [
+              778,
+              3901,
+              10662,
+              18016,
+              23429
+            ]
+          },
+          {
+            "label": "gpt-5.6-luna",
+            "training_passages": 50,
+            "events_by_order": [
+              801,
+              4040,
+              10987,
+              18739,
+              24708
+            ]
+          },
+          {
+            "label": "gpt-5.6-sol",
+            "training_passages": 50,
+            "events_by_order": [
+              796,
+              4062,
+              11035,
+              18876,
+              24778
+            ]
+          },
+          {
+            "label": "gpt-5.6-terra",
+            "training_passages": 50,
+            "events_by_order": [
+              831,
+              4130,
+              11231,
+              19335,
+              25431
+            ]
+          },
+          {
+            "label": "gpt-6-astra",
+            "training_passages": 50,
+            "events_by_order": [
+              745,
+              3826,
+              10614,
+              18496,
+              24687
+            ]
+          },
+          {
+            "label": "kimi-k3",
+            "training_passages": 50,
+            "events_by_order": [
+              853,
+              4303,
+              11687,
+              19700,
+              25627
+            ]
+          },
+          {
+            "label": "qwen3.8-max",
+            "training_passages": 50,
+            "events_by_order": [
+              719,
+              3818,
+              10625,
+              18217,
+              23931
+            ]
+          }
+        ]
+      },
+      {
+        "inner_fold": 1,
+        "seconds": 53.87649009999586,
+        "fit_rows": 899,
+        "score_rows": 900,
+        "training_character_vocabulary": 97,
+        "unseen_validation_characters": 19,
+        "model_stats": [
+          {
+            "label": "claude-fable-5",
+            "training_passages": 49,
+            "events_by_order": [
+              813,
+              4184,
+              11336,
+              19134,
+              24899
+            ]
+          },
+          {
+            "label": "claude-opus-4-6",
+            "training_passages": 50,
+            "events_by_order": [
+              775,
+              4142,
+              11457,
+              19486,
+              25534
+            ]
+          },
+          {
+            "label": "claude-opus-4-8",
+            "training_passages": 50,
+            "events_by_order": [
+              782,
+              4142,
+              11668,
+              20087,
+              26606
+            ]
+          },
+          {
+            "label": "claude-opus-5",
+            "training_passages": 50,
+            "events_by_order": [
+              791,
+              4225,
+              11569,
+              19459,
+              25383
+            ]
+          },
+          {
+            "label": "claude-sonnet-5",
+            "training_passages": 50,
+            "events_by_order": [
+              785,
+              4182,
+              11678,
+              20018,
+              26093
+            ]
+          },
+          {
+            "label": "gemini-3.1-pro-preview",
+            "training_passages": 50,
+            "events_by_order": [
+              670,
+              3857,
+              11122,
+              19144,
+              25310
+            ]
+          },
+          {
+            "label": "gemini-3.6-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              693,
+              3903,
+              11192,
+              19349,
+              25724
+            ]
+          },
+          {
+            "label": "gemini-3.7-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              715,
+              4033,
+              11671,
+              20062,
+              26561
+            ]
+          },
+          {
+            "label": "gemini-3.8-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              663,
+              3692,
+              10337,
+              17035,
+              21795
+            ]
+          },
+          {
+            "label": "glm-5.3",
+            "training_passages": 50,
+            "events_by_order": [
+              815,
+              4206,
+              11282,
+              18780,
+              24332
+            ]
+          },
+          {
+            "label": "glm-5.3-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              841,
+              4408,
+              12233,
+              21249,
+              28042
+            ]
+          },
+          {
+            "label": "gpt-5.5",
+            "training_passages": 50,
+            "events_by_order": [
+              774,
+              4114,
+              11530,
+              19935,
+              26167
+            ]
+          },
+          {
+            "label": "gpt-5.6-luna",
+            "training_passages": 50,
+            "events_by_order": [
+              791,
+              4042,
+              10928,
+              18757,
+              24676
+            ]
+          },
+          {
+            "label": "gpt-5.6-sol",
+            "training_passages": 50,
+            "events_by_order": [
+              754,
+              4010,
+              11200,
+              19480,
+              25723
+            ]
+          },
+          {
+            "label": "gpt-5.6-terra",
+            "training_passages": 50,
+            "events_by_order": [
+              769,
+              4089,
+              11411,
+              20074,
+              26620
+            ]
+          },
+          {
+            "label": "gpt-6-astra",
+            "training_passages": 50,
+            "events_by_order": [
+              743,
+              3895,
+              11101,
+              19747,
+              26542
+            ]
+          },
+          {
+            "label": "kimi-k3",
+            "training_passages": 50,
+            "events_by_order": [
+              812,
+              4215,
+              11878,
+              20436,
+              26726
+            ]
+          },
+          {
+            "label": "qwen3.8-max",
+            "training_passages": 50,
+            "events_by_order": [
+              728,
+              3886,
+              11061,
+              18881,
+              24655
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "repeat": 0,
+    "outer_fold": 1,
+    "choices": [
+      {
+        "maximum_context": 3,
+        "fold_balanced_accuracy": [
+          0.2422222222222222,
+          0.22013605442176873
+        ],
+        "mean_inner_balanced_accuracy": 0.23117913832199546
+      },
+      {
+        "maximum_context": 5,
+        "fold_balanced_accuracy": [
+          0.2222222222222222,
+          0.19904761904761908
+        ],
+        "mean_inner_balanced_accuracy": 0.21063492063492065
+      }
+    ],
+    "selected_maximum_context": 3,
+    "inner_details": [
+      {
+        "inner_fold": 0,
+        "seconds": 52.16239869996207,
+        "fit_rows": 899,
+        "score_rows": 900,
+        "training_character_vocabulary": 100,
+        "unseen_validation_characters": 8,
+        "model_stats": [
+          {
+            "label": "claude-fable-5",
+            "training_passages": 49,
+            "events_by_order": [
+              770,
+              4052,
+              10818,
+              17885,
+              22966
+            ]
+          },
+          {
+            "label": "claude-opus-4-6",
+            "training_passages": 50,
+            "events_by_order": [
+              806,
+              4199,
+              11617,
+              19840,
+              26243
+            ]
+          },
+          {
+            "label": "claude-opus-4-8",
+            "training_passages": 50,
+            "events_by_order": [
+              766,
+              4113,
+              11592,
+              20324,
+              27281
+            ]
+          },
+          {
+            "label": "claude-opus-5",
+            "training_passages": 50,
+            "events_by_order": [
+              804,
+              4210,
+              11634,
+              19968,
+              26355
+            ]
+          },
+          {
+            "label": "claude-sonnet-5",
+            "training_passages": 50,
+            "events_by_order": [
+              770,
+              4170,
+              11638,
+              20206,
+              26842
+            ]
+          },
+          {
+            "label": "gemini-3.1-pro-preview",
+            "training_passages": 50,
+            "events_by_order": [
+              676,
+              3821,
+              10846,
+              18606,
+              24590
+            ]
+          },
+          {
+            "label": "gemini-3.6-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              715,
+              3943,
+              11304,
+              19511,
+              25794
+            ]
+          },
+          {
+            "label": "gemini-3.7-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              704,
+              3918,
+              11276,
+              19316,
+              25426
+            ]
+          },
+          {
+            "label": "gemini-3.8-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              674,
+              3803,
+              10767,
+              17967,
+              23118
+            ]
+          },
+          {
+            "label": "glm-5.3",
+            "training_passages": 50,
+            "events_by_order": [
+              776,
+              4132,
+              11105,
+              18558,
+              24119
+            ]
+          },
+          {
+            "label": "glm-5.3-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              824,
+              4277,
+              11929,
+              20744,
+              27622
+            ]
+          },
+          {
+            "label": "gpt-5.5",
+            "training_passages": 50,
+            "events_by_order": [
+              778,
+              4072,
+              11451,
+              19832,
+              26212
+            ]
+          },
+          {
+            "label": "gpt-5.6-luna",
+            "training_passages": 50,
+            "events_by_order": [
+              806,
+              4067,
+              11137,
+              19333,
+              25914
+            ]
+          },
+          {
+            "label": "gpt-5.6-sol",
+            "training_passages": 50,
+            "events_by_order": [
+              757,
+              4062,
+              11417,
+              20230,
+              27143
+            ]
+          },
+          {
+            "label": "gpt-5.6-terra",
+            "training_passages": 50,
+            "events_by_order": [
+              748,
+              4029,
+              11298,
+              19816,
+              26501
+            ]
+          },
+          {
+            "label": "gpt-6-astra",
+            "training_passages": 50,
+            "events_by_order": [
+              734,
+              3727,
+              10187,
+              17471,
+              23055
+            ]
+          },
+          {
+            "label": "kimi-k3",
+            "training_passages": 50,
+            "events_by_order": [
+              776,
+              4005,
+              11003,
+              18464,
+              23863
+            ]
+          },
+          {
+            "label": "qwen3.8-max",
+            "training_passages": 50,
+            "events_by_order": [
+              719,
+              3865,
+              10817,
+              18556,
+              24440
+            ]
+          }
+        ]
+      },
+      {
+        "inner_fold": 1,
+        "seconds": 51.79672159999609,
+        "fit_rows": 900,
+        "score_rows": 899,
+        "training_character_vocabulary": 95,
+        "unseen_validation_characters": 13,
+        "model_stats": [
+          {
+            "label": "claude-fable-5",
+            "training_passages": 50,
+            "events_by_order": [
+              811,
+              4248,
+              11624,
+              19670,
+              25734
+            ]
+          },
+          {
+            "label": "claude-opus-4-6",
+            "training_passages": 50,
+            "events_by_order": [
+              789,
+              4116,
+              11153,
+              18749,
+              24430
+            ]
+          },
+          {
+            "label": "claude-opus-4-8",
+            "training_passages": 50,
+            "events_by_order": [
+              791,
+              4188,
+              11687,
+              20386,
+              27143
+            ]
+          },
+          {
+            "label": "claude-opus-5",
+            "training_passages": 50,
+            "events_by_order": [
+              833,
+              4388,
+              11972,
+              20415,
+              26846
+            ]
+          },
+          {
+            "label": "claude-sonnet-5",
+            "training_passages": 50,
+            "events_by_order": [
+              816,
+              4252,
+              11797,
+              20192,
+              26482
+            ]
+          },
+          {
+            "label": "gemini-3.1-pro-preview",
+            "training_passages": 50,
+            "events_by_order": [
+              717,
+              4021,
+              11504,
+              19761,
+              26246
+            ]
+          },
+          {
+            "label": "gemini-3.6-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              705,
+              3831,
+              10647,
+              17958,
+              23543
+            ]
+          },
+          {
+            "label": "gemini-3.7-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              716,
+              4068,
+              11944,
+              20799,
+              27873
+            ]
+          },
+          {
+            "label": "gemini-3.8-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              696,
+              3978,
+              11527,
+              19719,
+              25907
+            ]
+          },
+          {
+            "label": "glm-5.3",
+            "training_passages": 50,
+            "events_by_order": [
+              838,
+              4297,
+              11396,
+              18944,
+              24496
+            ]
+          },
+          {
+            "label": "glm-5.3-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              806,
+              4380,
+              11962,
+              20330,
+              26610
+            ]
+          },
+          {
+            "label": "gpt-5.5",
+            "training_passages": 50,
+            "events_by_order": [
+              755,
+              3926,
+              10735,
+              18114,
+              23400
+            ]
+          },
+          {
+            "label": "gpt-5.6-luna",
+            "training_passages": 50,
+            "events_by_order": [
+              764,
+              4124,
+              11490,
+              20011,
+              26597
+            ]
+          },
+          {
+            "label": "gpt-5.6-sol",
+            "training_passages": 50,
+            "events_by_order": [
+              792,
+              4112,
+              11496,
+              20021,
+              26551
+            ]
+          },
+          {
+            "label": "gpt-5.6-terra",
+            "training_passages": 50,
+            "events_by_order": [
+              740,
+              3921,
+              10958,
+              18842,
+              24663
+            ]
+          },
+          {
+            "label": "gpt-6-astra",
+            "training_passages": 50,
+            "events_by_order": [
+              756,
+              3860,
+              10633,
+              18295,
+              24009
+            ]
+          },
+          {
+            "label": "kimi-k3",
+            "training_passages": 50,
+            "events_by_order": [
+              802,
+              4094,
+              11066,
+              18150,
+              23033
+            ]
+          },
+          {
+            "label": "qwen3.8-max",
+            "training_passages": 50,
+            "events_by_order": [
+              714,
+              3937,
+              11070,
+              18984,
+              24918
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "repeat": 0,
+    "outer_fold": 2,
+    "choices": [
+      {
+        "maximum_context": 3,
+        "fold_balanced_accuracy": [
+          0.24000000000000002,
+          0.21444444444444444
+        ],
+        "mean_inner_balanced_accuracy": 0.22722222222222221
+      },
+      {
+        "maximum_context": 5,
+        "fold_balanced_accuracy": [
+          0.21888888888888894,
+          0.21000000000000002
+        ],
+        "mean_inner_balanced_accuracy": 0.2144444444444445
+      }
+    ],
+    "selected_maximum_context": 3,
+    "inner_details": [
+      {
+        "inner_fold": 0,
+        "seconds": 54.1170940999873,
+        "fit_rows": 900,
+        "score_rows": 900,
+        "training_character_vocabulary": 97,
+        "unseen_validation_characters": 8,
+        "model_stats": [
+          {
+            "label": "claude-fable-5",
+            "training_passages": 50,
+            "events_by_order": [
+              793,
+              4175,
+              11542,
+              19590,
+              25656
+            ]
+          },
+          {
+            "label": "claude-opus-4-6",
+            "training_passages": 50,
+            "events_by_order": [
+              798,
+              4122,
+              11147,
+              18800,
+              24498
+            ]
+          },
+          {
+            "label": "claude-opus-4-8",
+            "training_passages": 50,
+            "events_by_order": [
+              800,
+              4229,
+              11884,
+              20744,
+              27656
+            ]
+          },
+          {
+            "label": "claude-opus-5",
+            "training_passages": 50,
+            "events_by_order": [
+              883,
+              4423,
+              11959,
+              20399,
+              26878
+            ]
+          },
+          {
+            "label": "claude-sonnet-5",
+            "training_passages": 50,
+            "events_by_order": [
+              825,
+              4363,
+              12264,
+              21397,
+              28316
+            ]
+          },
+          {
+            "label": "gemini-3.1-pro-preview",
+            "training_passages": 50,
+            "events_by_order": [
+              722,
+              3992,
+              11129,
+              18877,
+              24797
+            ]
+          },
+          {
+            "label": "gemini-3.6-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              737,
+              4015,
+              11570,
+              20163,
+              26843
+            ]
+          },
+          {
+            "label": "gemini-3.7-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              720,
+              4109,
+              11918,
+              20769,
+              27570
+            ]
+          },
+          {
+            "label": "gemini-3.8-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              713,
+              3871,
+              10689,
+              17724,
+              22753
+            ]
+          },
+          {
+            "label": "glm-5.3",
+            "training_passages": 50,
+            "events_by_order": [
+              806,
+              4120,
+              10969,
+              18370,
+              23900
+            ]
+          },
+          {
+            "label": "glm-5.3-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              815,
+              4242,
+              11482,
+              19412,
+              25263
+            ]
+          },
+          {
+            "label": "gpt-5.5",
+            "training_passages": 50,
+            "events_by_order": [
+              780,
+              4057,
+              11124,
+              19017,
+              24785
+            ]
+          },
+          {
+            "label": "gpt-5.6-luna",
+            "training_passages": 50,
+            "events_by_order": [
+              822,
+              4156,
+              11443,
+              19749,
+              26129
+            ]
+          },
+          {
+            "label": "gpt-5.6-sol",
+            "training_passages": 50,
+            "events_by_order": [
+              803,
+              4203,
+              11824,
+              20762,
+              27721
+            ]
+          },
+          {
+            "label": "gpt-5.6-terra",
+            "training_passages": 50,
+            "events_by_order": [
+              810,
+              4183,
+              11504,
+              19859,
+              26098
+            ]
+          },
+          {
+            "label": "gpt-6-astra",
+            "training_passages": 50,
+            "events_by_order": [
+              759,
+              3977,
+              11095,
+              19426,
+              25951
+            ]
+          },
+          {
+            "label": "kimi-k3",
+            "training_passages": 50,
+            "events_by_order": [
+              808,
+              4033,
+              10838,
+              17910,
+              22853
+            ]
+          },
+          {
+            "label": "qwen3.8-max",
+            "training_passages": 50,
+            "events_by_order": [
+              697,
+              3753,
+              10264,
+              17385,
+              22604
+            ]
+          }
+        ]
+      },
+      {
+        "inner_fold": 1,
+        "seconds": 50.79779849998886,
+        "fit_rows": 900,
+        "score_rows": 900,
+        "training_character_vocabulary": 93,
+        "unseen_validation_characters": 12,
+        "model_stats": [
+          {
+            "label": "claude-fable-5",
+            "training_passages": 50,
+            "events_by_order": [
+              810,
+              4288,
+              11886,
+              20332,
+              26563
+            ]
+          },
+          {
+            "label": "claude-opus-4-6",
+            "training_passages": 50,
+            "events_by_order": [
+              775,
+              4232,
+              11972,
+              20741,
+              27661
+            ]
+          },
+          {
+            "label": "claude-opus-4-8",
+            "training_passages": 50,
+            "events_by_order": [
+              753,
+              4109,
+              11562,
+              20062,
+              26575
+            ]
+          },
+          {
+            "label": "claude-opus-5",
+            "training_passages": 50,
+            "events_by_order": [
+              782,
+              4216,
+              11589,
+              19875,
+              26045
+            ]
+          },
+          {
+            "label": "claude-sonnet-5",
+            "training_passages": 50,
+            "events_by_order": [
+              766,
+              4220,
+              11935,
+              20761,
+              27468
+            ]
+          },
+          {
+            "label": "gemini-3.1-pro-preview",
+            "training_passages": 50,
+            "events_by_order": [
+              667,
+              3863,
+              11104,
+              19177,
+              25343
+            ]
+          },
+          {
+            "label": "gemini-3.6-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              692,
+              3819,
+              10806,
+              18333,
+              23945
+            ]
+          },
+          {
+            "label": "gemini-3.7-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              678,
+              3880,
+              11157,
+              19152,
+              25353
+            ]
+          },
+          {
+            "label": "gemini-3.8-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              654,
+              3815,
+              11162,
+              19201,
+              25183
+            ]
+          },
+          {
+            "label": "glm-5.3",
+            "training_passages": 50,
+            "events_by_order": [
+              801,
+              4257,
+              11628,
+              19744,
+              25837
+            ]
+          },
+          {
+            "label": "glm-5.3-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              815,
+              4436,
+              12440,
+              21719,
+              28799
+            ]
+          },
+          {
+            "label": "gpt-5.5",
+            "training_passages": 50,
+            "events_by_order": [
+              719,
+              3923,
+              10930,
+              18669,
+              24275
+            ]
+          },
+          {
+            "label": "gpt-5.6-luna",
+            "training_passages": 50,
+            "events_by_order": [
+              773,
+              4065,
+              11207,
+              19439,
+              25809
+            ]
+          },
+          {
+            "label": "gpt-5.6-sol",
+            "training_passages": 50,
+            "events_by_order": [
+              752,
+              4086,
+              11615,
+              20429,
+              27214
+            ]
+          },
+          {
+            "label": "gpt-5.6-terra",
+            "training_passages": 50,
+            "events_by_order": [
+              738,
+              3963,
+              10973,
+              18726,
+              24445
+            ]
+          },
+          {
+            "label": "gpt-6-astra",
+            "training_passages": 50,
+            "events_by_order": [
+              747,
+              3955,
+              11298,
+              20198,
+              27198
+            ]
+          },
+          {
+            "label": "kimi-k3",
+            "training_passages": 50,
+            "events_by_order": [
+              797,
+              4229,
+              11882,
+              20428,
+              26796
+            ]
+          },
+          {
+            "label": "qwen3.8-max",
+            "training_passages": 50,
+            "events_by_order": [
+              710,
+              3946,
+              11323,
+              19783,
+              26256
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "repeat": 1,
+    "outer_fold": 0,
+    "choices": [
+      {
+        "maximum_context": 3,
+        "fold_balanced_accuracy": [
+          0.2222222222222222,
+          0.1955555555555556
+        ],
+        "mean_inner_balanced_accuracy": 0.2088888888888889
+      },
+      {
+        "maximum_context": 5,
+        "fold_balanced_accuracy": [
+          0.22,
+          0.2011111111111111
+        ],
+        "mean_inner_balanced_accuracy": 0.21055555555555555
+      }
+    ],
+    "selected_maximum_context": 5,
+    "inner_details": [
+      {
+        "inner_fold": 0,
+        "seconds": 51.442250000021886,
+        "fit_rows": 900,
+        "score_rows": 900,
+        "training_character_vocabulary": 96,
+        "unseen_validation_characters": 17,
+        "model_stats": [
+          {
+            "label": "claude-fable-5",
+            "training_passages": 50,
+            "events_by_order": [
+              808,
+              4298,
+              11869,
+              20120,
+              26279
+            ]
+          },
+          {
+            "label": "claude-opus-4-6",
+            "training_passages": 50,
+            "events_by_order": [
+              773,
+              4213,
+              11878,
+              20471,
+              27072
+            ]
+          },
+          {
+            "label": "claude-opus-4-8",
+            "training_passages": 50,
+            "events_by_order": [
+              735,
+              4075,
+              11529,
+              19926,
+              26253
+            ]
+          },
+          {
+            "label": "claude-opus-5",
+            "training_passages": 50,
+            "events_by_order": [
+              842,
+              4420,
+              12396,
+              21401,
+              28283
+            ]
+          },
+          {
+            "label": "claude-sonnet-5",
+            "training_passages": 50,
+            "events_by_order": [
+              783,
+              4296,
+              12340,
+              21597,
+              28676
+            ]
+          },
+          {
+            "label": "gemini-3.1-pro-preview",
+            "training_passages": 50,
+            "events_by_order": [
+              709,
+              3982,
+              11402,
+              19646,
+              26026
+            ]
+          },
+          {
+            "label": "gemini-3.6-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              705,
+              3923,
+              11151,
+              19152,
+              25248
+            ]
+          },
+          {
+            "label": "gemini-3.7-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              694,
+              4019,
+              11840,
+              20566,
+              27303
+            ]
+          },
+          {
+            "label": "gemini-3.8-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              680,
+              3898,
+              11139,
+              19002,
+              24846
+            ]
+          },
+          {
+            "label": "glm-5.3",
+            "training_passages": 50,
+            "events_by_order": [
+              792,
+              4212,
+              11544,
+              19656,
+              25641
+            ]
+          },
+          {
+            "label": "glm-5.3-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              784,
+              4224,
+              11639,
+              19846,
+              25845
+            ]
+          },
+          {
+            "label": "gpt-5.5",
+            "training_passages": 50,
+            "events_by_order": [
+              762,
+              4052,
+              11508,
+              19887,
+              26119
+            ]
+          },
+          {
+            "label": "gpt-5.6-luna",
+            "training_passages": 50,
+            "events_by_order": [
+              782,
+              4066,
+              11221,
+              19180,
+              25208
+            ]
+          },
+          {
+            "label": "gpt-5.6-sol",
+            "training_passages": 50,
+            "events_by_order": [
+              766,
+              4082,
+              11503,
+              20030,
+              26474
+            ]
+          },
+          {
+            "label": "gpt-5.6-terra",
+            "training_passages": 50,
+            "events_by_order": [
+              782,
+              4122,
+              11679,
+              20562,
+              27330
+            ]
+          },
+          {
+            "label": "gpt-6-astra",
+            "training_passages": 50,
+            "events_by_order": [
+              747,
+              3932,
+              11114,
+              19496,
+              25940
+            ]
+          },
+          {
+            "label": "kimi-k3",
+            "training_passages": 50,
+            "events_by_order": [
+              808,
+              4203,
+              11574,
+              19419,
+              25027
+            ]
+          },
+          {
+            "label": "qwen3.8-max",
+            "training_passages": 50,
+            "events_by_order": [
+              718,
+              3895,
+              10915,
+              18456,
+              23935
+            ]
+          }
+        ]
+      },
+      {
+        "inner_fold": 1,
+        "seconds": 53.29832559998613,
+        "fit_rows": 900,
+        "score_rows": 900,
+        "training_character_vocabulary": 104,
+        "unseen_validation_characters": 9,
+        "model_stats": [
+          {
+            "label": "claude-fable-5",
+            "training_passages": 50,
+            "events_by_order": [
+              831,
+              4344,
+              11746,
+              19905,
+              26036
+            ]
+          },
+          {
+            "label": "claude-opus-4-6",
+            "training_passages": 50,
+            "events_by_order": [
+              838,
+              4266,
+              11738,
+              20284,
+              27100
+            ]
+          },
+          {
+            "label": "claude-opus-4-8",
+            "training_passages": 50,
+            "events_by_order": [
+              813,
+              4271,
+              11973,
+              21164,
+              28479
+            ]
+          },
+          {
+            "label": "claude-opus-5",
+            "training_passages": 50,
+            "events_by_order": [
+              844,
+              4198,
+              11236,
+              18872,
+              24632
+            ]
+          },
+          {
+            "label": "claude-sonnet-5",
+            "training_passages": 50,
+            "events_by_order": [
+              837,
+              4387,
+              12165,
+              21069,
+              27824
+            ]
+          },
+          {
+            "label": "gemini-3.1-pro-preview",
+            "training_passages": 50,
+            "events_by_order": [
+              672,
+              3834,
+              10894,
+              18603,
+              24587
+            ]
+          },
+          {
+            "label": "gemini-3.6-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              680,
+              3782,
+              10519,
+              17782,
+              23161
+            ]
+          },
+          {
+            "label": "gemini-3.7-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              734,
+              4052,
+              11661,
+              20200,
+              26874
+            ]
+          },
+          {
+            "label": "gemini-3.8-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              686,
+              3921,
+              11173,
+              18991,
+              24888
+            ]
+          },
+          {
+            "label": "glm-5.3",
+            "training_passages": 50,
+            "events_by_order": [
+              834,
+              4264,
+              11236,
+              18660,
+              24061
+            ]
+          },
+          {
+            "label": "glm-5.3-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              813,
+              4255,
+              11570,
+              19623,
+              25693
+            ]
+          },
+          {
+            "label": "gpt-5.5",
+            "training_passages": 50,
+            "events_by_order": [
+              780,
+              4000,
+              11053,
+              18867,
+              24659
+            ]
+          },
+          {
+            "label": "gpt-5.6-luna",
+            "training_passages": 50,
+            "events_by_order": [
+              815,
+              4055,
+              11022,
+              19009,
+              25252
+            ]
+          },
+          {
+            "label": "gpt-5.6-sol",
+            "training_passages": 50,
+            "events_by_order": [
+              800,
+              4199,
+              11645,
+              20367,
+              27108
+            ]
+          },
+          {
+            "label": "gpt-5.6-terra",
+            "training_passages": 50,
+            "events_by_order": [
+              797,
+              4087,
+              11058,
+              18983,
+              24840
+            ]
+          },
+          {
+            "label": "gpt-6-astra",
+            "training_passages": 50,
+            "events_by_order": [
+              775,
+              3966,
+              10959,
+              19290,
+              25894
+            ]
+          },
+          {
+            "label": "kimi-k3",
+            "training_passages": 50,
+            "events_by_order": [
+              832,
+              4194,
+              11450,
+              19449,
+              25248
+            ]
+          },
+          {
+            "label": "qwen3.8-max",
+            "training_passages": 50,
+            "events_by_order": [
+              702,
+              3758,
+              10353,
+              17623,
+              23013
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "repeat": 1,
+    "outer_fold": 1,
+    "choices": [
+      {
+        "maximum_context": 3,
+        "fold_balanced_accuracy": [
+          0.24340136054421768,
+          0.1822222222222222
+        ],
+        "mean_inner_balanced_accuracy": 0.21281179138321993
+      },
+      {
+        "maximum_context": 5,
+        "fold_balanced_accuracy": [
+          0.23453514739229023,
+          0.1988888888888889
+        ],
+        "mean_inner_balanced_accuracy": 0.21671201814058955
+      }
+    ],
+    "selected_maximum_context": 5,
+    "inner_details": [
+      {
+        "inner_fold": 0,
+        "seconds": 50.13448999996763,
+        "fit_rows": 900,
+        "score_rows": 899,
+        "training_character_vocabulary": 100,
+        "unseen_validation_characters": 4,
+        "model_stats": [
+          {
+            "label": "claude-fable-5",
+            "training_passages": 50,
+            "events_by_order": [
+              770,
+              4030,
+              10877,
+              18262,
+              23728
+            ]
+          },
+          {
+            "label": "claude-opus-4-6",
+            "training_passages": 50,
+            "events_by_order": [
+              789,
+              4126,
+              11375,
+              19364,
+              25367
+            ]
+          },
+          {
+            "label": "claude-opus-4-8",
+            "training_passages": 50,
+            "events_by_order": [
+              793,
+              4199,
+              11798,
+              20652,
+              27663
+            ]
+          },
+          {
+            "label": "claude-opus-5",
+            "training_passages": 50,
+            "events_by_order": [
+              809,
+              4255,
+              11806,
+              20370,
+              26957
+            ]
+          },
+          {
+            "label": "claude-sonnet-5",
+            "training_passages": 50,
+            "events_by_order": [
+              788,
+              4263,
+              12063,
+              21231,
+              28260
+            ]
+          },
+          {
+            "label": "gemini-3.1-pro-preview",
+            "training_passages": 50,
+            "events_by_order": [
+              677,
+              3891,
+              11328,
+              19639,
+              26109
+            ]
+          },
+          {
+            "label": "gemini-3.6-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              693,
+              3811,
+              10899,
+              18669,
+              24533
+            ]
+          },
+          {
+            "label": "gemini-3.7-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              718,
+              3980,
+              11510,
+              19915,
+              26516
+            ]
+          },
+          {
+            "label": "gemini-3.8-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              696,
+              3874,
+              10918,
+              18379,
+              23865
+            ]
+          },
+          {
+            "label": "glm-5.3",
+            "training_passages": 50,
+            "events_by_order": [
+              829,
+              4285,
+              11584,
+              19523,
+              25486
+            ]
+          },
+          {
+            "label": "glm-5.3-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              832,
+              4343,
+              11986,
+              20816,
+              27596
+            ]
+          },
+          {
+            "label": "gpt-5.5",
+            "training_passages": 50,
+            "events_by_order": [
+              771,
+              3962,
+              10722,
+              17994,
+              23162
+            ]
+          },
+          {
+            "label": "gpt-5.6-luna",
+            "training_passages": 50,
+            "events_by_order": [
+              808,
+              4093,
+              11101,
+              19080,
+              25182
+            ]
+          },
+          {
+            "label": "gpt-5.6-sol",
+            "training_passages": 50,
+            "events_by_order": [
+              773,
+              4118,
+              11691,
+              20722,
+              27852
+            ]
+          },
+          {
+            "label": "gpt-5.6-terra",
+            "training_passages": 50,
+            "events_by_order": [
+              771,
+              3982,
+              10911,
+              18614,
+              24386
+            ]
+          },
+          {
+            "label": "gpt-6-astra",
+            "training_passages": 50,
+            "events_by_order": [
+              741,
+              3832,
+              10711,
+              19091,
+              25690
+            ]
+          },
+          {
+            "label": "kimi-k3",
+            "training_passages": 50,
+            "events_by_order": [
+              815,
+              4266,
+              12053,
+              20803,
+              27469
+            ]
+          },
+          {
+            "label": "qwen3.8-max",
+            "training_passages": 50,
+            "events_by_order": [
+              714,
+              3865,
+              10866,
+              18722,
+              24631
+            ]
+          }
+        ]
+      },
+      {
+        "inner_fold": 1,
+        "seconds": 57.03005659999326,
+        "fit_rows": 899,
+        "score_rows": 900,
+        "training_character_vocabulary": 92,
+        "unseen_validation_characters": 12,
+        "model_stats": [
+          {
+            "label": "claude-fable-5",
+            "training_passages": 49,
+            "events_by_order": [
+              782,
+              4150,
+              11361,
+              19345,
+              25252
+            ]
+          },
+          {
+            "label": "claude-opus-4-6",
+            "training_passages": 50,
+            "events_by_order": [
+              769,
+              4178,
+              11814,
+              20440,
+              27149
+            ]
+          },
+          {
+            "label": "claude-opus-4-8",
+            "training_passages": 50,
+            "events_by_order": [
+              755,
+              4087,
+              11537,
+              20147,
+              26814
+            ]
+          },
+          {
+            "label": "claude-opus-5",
+            "training_passages": 50,
+            "events_by_order": [
+              809,
+              4254,
+              11524,
+              19663,
+              25863
+            ]
+          },
+          {
+            "label": "claude-sonnet-5",
+            "training_passages": 50,
+            "events_by_order": [
+              769,
+              4164,
+              11523,
+              19747,
+              25858
+            ]
+          },
+          {
+            "label": "gemini-3.1-pro-preview",
+            "training_passages": 50,
+            "events_by_order": [
+              675,
+              3863,
+              11007,
+              18869,
+              24891
+            ]
+          },
+          {
+            "label": "gemini-3.6-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              686,
+              3867,
+              10986,
+              18963,
+              25080
+            ]
+          },
+          {
+            "label": "gemini-3.7-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              697,
+              3929,
+              11435,
+              19925,
+              26505
+            ]
+          },
+          {
+            "label": "gemini-3.8-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              668,
+              3716,
+              10640,
+              17891,
+              23213
+            ]
+          },
+          {
+            "label": "glm-5.3",
+            "training_passages": 50,
+            "events_by_order": [
+              772,
+              4081,
+              10883,
+              18156,
+              23464
+            ]
+          },
+          {
+            "label": "glm-5.3-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              811,
+              4340,
+              12032,
+              20901,
+              27746
+            ]
+          },
+          {
+            "label": "gpt-5.5",
+            "training_passages": 50,
+            "events_by_order": [
+              728,
+              4010,
+              11274,
+              19449,
+              25561
+            ]
+          },
+          {
+            "label": "gpt-5.6-luna",
+            "training_passages": 50,
+            "events_by_order": [
+              733,
+              3924,
+              10862,
+              18875,
+              25071
+            ]
+          },
+          {
+            "label": "gpt-5.6-sol",
+            "training_passages": 50,
+            "events_by_order": [
+              739,
+              3920,
+              10847,
+              18711,
+              24597
+            ]
+          },
+          {
+            "label": "gpt-5.6-terra",
+            "training_passages": 50,
+            "events_by_order": [
+              734,
+              3895,
+              10726,
+              18433,
+              24136
+            ]
+          },
+          {
+            "label": "gpt-6-astra",
+            "training_passages": 50,
+            "events_by_order": [
+              718,
+              3731,
+              9990,
+              16815,
+              21991
+            ]
+          },
+          {
+            "label": "kimi-k3",
+            "training_passages": 50,
+            "events_by_order": [
+              779,
+              4023,
+              10789,
+              17836,
+              22853
+            ]
+          },
+          {
+            "label": "qwen3.8-max",
+            "training_passages": 50,
+            "events_by_order": [
+              695,
+              3828,
+              10898,
+              18969,
+              25155
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "repeat": 1,
+    "outer_fold": 2,
+    "choices": [
+      {
+        "maximum_context": 3,
+        "fold_balanced_accuracy": [
+          0.2111791383219955,
+          0.23000000000000004
+        ],
+        "mean_inner_balanced_accuracy": 0.22058956916099776
+      },
+      {
+        "maximum_context": 5,
+        "fold_balanced_accuracy": [
+          0.20009070294784584,
+          0.19666666666666666
+        ],
+        "mean_inner_balanced_accuracy": 0.19837868480725623
+      }
+    ],
+    "selected_maximum_context": 3,
+    "inner_details": [
+      {
+        "inner_fold": 0,
+        "seconds": 51.10141359997215,
+        "fit_rows": 900,
+        "score_rows": 899,
+        "training_character_vocabulary": 98,
+        "unseen_validation_characters": 14,
+        "model_stats": [
+          {
+            "label": "claude-fable-5",
+            "training_passages": 50,
+            "events_by_order": [
+              808,
+              4177,
+              11382,
+              19231,
+              25013
+            ]
+          },
+          {
+            "label": "claude-opus-4-6",
+            "training_passages": 50,
+            "events_by_order": [
+              786,
+              4102,
+              11294,
+              19268,
+              25366
+            ]
+          },
+          {
+            "label": "claude-opus-4-8",
+            "training_passages": 50,
+            "events_by_order": [
+              781,
+              4142,
+              11842,
+              21053,
+              28304
+            ]
+          },
+          {
+            "label": "claude-opus-5",
+            "training_passages": 50,
+            "events_by_order": [
+              817,
+              4277,
+              11858,
+              20513,
+              27273
+            ]
+          },
+          {
+            "label": "claude-sonnet-5",
+            "training_passages": 50,
+            "events_by_order": [
+              796,
+              4300,
+              12340,
+              21760,
+              29092
+            ]
+          },
+          {
+            "label": "gemini-3.1-pro-preview",
+            "training_passages": 50,
+            "events_by_order": [
+              684,
+              3941,
+              11426,
+              19665,
+              26120
+            ]
+          },
+          {
+            "label": "gemini-3.6-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              699,
+              3883,
+              11280,
+              19593,
+              26078
+            ]
+          },
+          {
+            "label": "gemini-3.7-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              690,
+              3899,
+              11218,
+              19380,
+              25658
+            ]
+          },
+          {
+            "label": "gemini-3.8-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              678,
+              3766,
+              10643,
+              17875,
+              23102
+            ]
+          },
+          {
+            "label": "glm-5.3",
+            "training_passages": 50,
+            "events_by_order": [
+              801,
+              4270,
+              11565,
+              19645,
+              25783
+            ]
+          },
+          {
+            "label": "glm-5.3-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              832,
+              4341,
+              11840,
+              20344,
+              26816
+            ]
+          },
+          {
+            "label": "gpt-5.5",
+            "training_passages": 50,
+            "events_by_order": [
+              735,
+              3806,
+              10282,
+              17301,
+              22364
+            ]
+          },
+          {
+            "label": "gpt-5.6-luna",
+            "training_passages": 50,
+            "events_by_order": [
+              776,
+              4016,
+              10863,
+              18550,
+              24435
+            ]
+          },
+          {
+            "label": "gpt-5.6-sol",
+            "training_passages": 50,
+            "events_by_order": [
+              792,
+              4071,
+              11550,
+              20509,
+              27597
+            ]
+          },
+          {
+            "label": "gpt-5.6-terra",
+            "training_passages": 50,
+            "events_by_order": [
+              766,
+              4056,
+              11501,
+              20348,
+              27091
+            ]
+          },
+          {
+            "label": "gpt-6-astra",
+            "training_passages": 50,
+            "events_by_order": [
+              734,
+              3861,
+              10879,
+              19215,
+              25809
+            ]
+          },
+          {
+            "label": "kimi-k3",
+            "training_passages": 50,
+            "events_by_order": [
+              811,
+              4042,
+              10966,
+              18366,
+              23683
+            ]
+          },
+          {
+            "label": "qwen3.8-max",
+            "training_passages": 50,
+            "events_by_order": [
+              694,
+              3761,
+              10689,
+              18459,
+              24337
+            ]
+          }
+        ]
+      },
+      {
+        "inner_fold": 1,
+        "seconds": 52.50008450000314,
+        "fit_rows": 899,
+        "score_rows": 900,
+        "training_character_vocabulary": 105,
+        "unseen_validation_characters": 7,
+        "model_stats": [
+          {
+            "label": "claude-fable-5",
+            "training_passages": 49,
+            "events_by_order": [
+              801,
+              4202,
+              11473,
+              19291,
+              25064
+            ]
+          },
+          {
+            "label": "claude-opus-4-6",
+            "training_passages": 50,
+            "events_by_order": [
+              776,
+              4038,
+              10815,
+              17824,
+              22992
+            ]
+          },
+          {
+            "label": "claude-opus-4-8",
+            "training_passages": 50,
+            "events_by_order": [
+              774,
+              4104,
+              11277,
+              19207,
+              25268
+            ]
+          },
+          {
+            "label": "claude-opus-5",
+            "training_passages": 50,
+            "events_by_order": [
+              807,
+              4182,
+              11243,
+              18723,
+              24148
+            ]
+          },
+          {
+            "label": "claude-sonnet-5",
+            "training_passages": 50,
+            "events_by_order": [
+              810,
+              4279,
+              11744,
+              19953,
+              26045
+            ]
+          },
+          {
+            "label": "gemini-3.1-pro-preview",
+            "training_passages": 50,
+            "events_by_order": [
+              683,
+              3865,
+              10791,
+              18197,
+              23871
+            ]
+          },
+          {
+            "label": "gemini-3.6-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              727,
+              3965,
+              11120,
+              19049,
+              25158
+            ]
+          },
+          {
+            "label": "gemini-3.7-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              693,
+              4011,
+              11557,
+              19811,
+              26146
+            ]
+          },
+          {
+            "label": "gemini-3.8-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              680,
+              3856,
+              10932,
+              18260,
+              23536
+            ]
+          },
+          {
+            "label": "glm-5.3",
+            "training_passages": 50,
+            "events_by_order": [
+              845,
+              4361,
+              11757,
+              19648,
+              25490
+            ]
+          },
+          {
+            "label": "glm-5.3-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              825,
+              4394,
+              12137,
+              20842,
+              27422
+            ]
+          },
+          {
+            "label": "gpt-5.5",
+            "training_passages": 50,
+            "events_by_order": [
+              802,
+              4174,
+              11688,
+              20223,
+              26547
+            ]
+          },
+          {
+            "label": "gpt-5.6-luna",
+            "training_passages": 50,
+            "events_by_order": [
+              828,
+              4306,
+              12025,
+              21064,
+              28315
+            ]
+          },
+          {
+            "label": "gpt-5.6-sol",
+            "training_passages": 50,
+            "events_by_order": [
+              771,
+              4086,
+              11169,
+              19085,
+              25165
+            ]
+          },
+          {
+            "label": "gpt-5.6-terra",
+            "training_passages": 50,
+            "events_by_order": [
+              783,
+              4119,
+              11341,
+              19489,
+              25669
+            ]
+          },
+          {
+            "label": "gpt-6-astra",
+            "training_passages": 50,
+            "events_by_order": [
+              745,
+              3925,
+              10971,
+              19152,
+              25473
+            ]
+          },
+          {
+            "label": "kimi-k3",
+            "training_passages": 50,
+            "events_by_order": [
+              799,
+              4209,
+              11463,
+              19069,
+              24437
+            ]
+          },
+          {
+            "label": "qwen3.8-max",
+            "training_passages": 50,
+            "events_by_order": [
+              727,
+              3988,
+              11253,
+              19382,
+              25522
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "repeat": 2,
+    "outer_fold": 0,
+    "choices": [
+      {
+        "maximum_context": 3,
+        "fold_balanced_accuracy": [
+          0.20560090702947847,
+          0.18888888888888888
+        ],
+        "mean_inner_balanced_accuracy": 0.19724489795918368
+      },
+      {
+        "maximum_context": 5,
+        "fold_balanced_accuracy": [
+          0.20566893424036278,
+          0.19222222222222227
+        ],
+        "mean_inner_balanced_accuracy": 0.19894557823129252
+      }
+    ],
+    "selected_maximum_context": 5,
+    "inner_details": [
+      {
+        "inner_fold": 0,
+        "seconds": 53.04577690002043,
+        "fit_rows": 900,
+        "score_rows": 899,
+        "training_character_vocabulary": 107,
+        "unseen_validation_characters": 3,
+        "model_stats": [
+          {
+            "label": "claude-fable-5",
+            "training_passages": 50,
+            "events_by_order": [
+              822,
+              4277,
+              11686,
+              19714,
+              25733
+            ]
+          },
+          {
+            "label": "claude-opus-4-6",
+            "training_passages": 50,
+            "events_by_order": [
+              836,
+              4302,
+              11873,
+              20394,
+              27102
+            ]
+          },
+          {
+            "label": "claude-opus-4-8",
+            "training_passages": 50,
+            "events_by_order": [
+              813,
+              4274,
+              11907,
+              20704,
+              27641
+            ]
+          },
+          {
+            "label": "claude-opus-5",
+            "training_passages": 50,
+            "events_by_order": [
+              866,
+              4320,
+              11488,
+              19338,
+              25158
+            ]
+          },
+          {
+            "label": "claude-sonnet-5",
+            "training_passages": 50,
+            "events_by_order": [
+              827,
+              4360,
+              12300,
+              21301,
+              28142
+            ]
+          },
+          {
+            "label": "gemini-3.1-pro-preview",
+            "training_passages": 50,
+            "events_by_order": [
+              701,
+              3964,
+              11372,
+              19651,
+              26138
+            ]
+          },
+          {
+            "label": "gemini-3.6-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              673,
+              3796,
+              10511,
+              17643,
+              22943
+            ]
+          },
+          {
+            "label": "gemini-3.7-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              731,
+              4113,
+              11953,
+              20638,
+              27429
+            ]
+          },
+          {
+            "label": "gemini-3.8-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              708,
+              4006,
+              11285,
+              19185,
+              25117
+            ]
+          },
+          {
+            "label": "glm-5.3",
+            "training_passages": 50,
+            "events_by_order": [
+              830,
+              4188,
+              11063,
+              18298,
+              23604
+            ]
+          },
+          {
+            "label": "glm-5.3-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              829,
+              4315,
+              11794,
+              20105,
+              26393
+            ]
+          },
+          {
+            "label": "gpt-5.5",
+            "training_passages": 50,
+            "events_by_order": [
+              791,
+              4094,
+              11385,
+              19383,
+              25304
+            ]
+          },
+          {
+            "label": "gpt-5.6-luna",
+            "training_passages": 50,
+            "events_by_order": [
+              857,
+              4255,
+              11655,
+              20185,
+              26973
+            ]
+          },
+          {
+            "label": "gpt-5.6-sol",
+            "training_passages": 50,
+            "events_by_order": [
+              834,
+              4297,
+              11904,
+              20902,
+              27916
+            ]
+          },
+          {
+            "label": "gpt-5.6-terra",
+            "training_passages": 50,
+            "events_by_order": [
+              839,
+              4296,
+              11892,
+              20772,
+              27765
+            ]
+          },
+          {
+            "label": "gpt-6-astra",
+            "training_passages": 50,
+            "events_by_order": [
+              766,
+              3950,
+              10982,
+              19220,
+              25690
+            ]
+          },
+          {
+            "label": "kimi-k3",
+            "training_passages": 50,
+            "events_by_order": [
+              841,
+              4287,
+              11732,
+              19755,
+              25717
+            ]
+          },
+          {
+            "label": "qwen3.8-max",
+            "training_passages": 50,
+            "events_by_order": [
+              715,
+              3885,
+              10625,
+              17996,
+              23400
+            ]
+          }
+        ]
+      },
+      {
+        "inner_fold": 1,
+        "seconds": 52.126887599995825,
+        "fit_rows": 899,
+        "score_rows": 900,
+        "training_character_vocabulary": 86,
+        "unseen_validation_characters": 24,
+        "model_stats": [
+          {
+            "label": "claude-fable-5",
+            "training_passages": 49,
+            "events_by_order": [
+              792,
+              4137,
+              11262,
+              18913,
+              24349
+            ]
+          },
+          {
+            "label": "claude-opus-4-6",
+            "training_passages": 50,
+            "events_by_order": [
+              783,
+              4091,
+              11261,
+              18999,
+              24866
+            ]
+          },
+          {
+            "label": "claude-opus-4-8",
+            "training_passages": 50,
+            "events_by_order": [
+              787,
+              4210,
+              12061,
+              21549,
+              29107
+            ]
+          },
+          {
+            "label": "claude-opus-5",
+            "training_passages": 50,
+            "events_by_order": [
+              794,
+              4145,
+              11537,
+              19529,
+              25510
+            ]
+          },
+          {
+            "label": "claude-sonnet-5",
+            "training_passages": 50,
+            "events_by_order": [
+              799,
+              4227,
+              11743,
+              20139,
+              26384
+            ]
+          },
+          {
+            "label": "gemini-3.1-pro-preview",
+            "training_passages": 50,
+            "events_by_order": [
+              683,
+              3887,
+              11202,
+              19393,
+              25574
+            ]
+          },
+          {
+            "label": "gemini-3.6-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              723,
+              3989,
+              11463,
+              19765,
+              26016
+            ]
+          },
+          {
+            "label": "gemini-3.7-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              689,
+              3907,
+              11342,
+              19494,
+              25772
+            ]
+          },
+          {
+            "label": "gemini-3.8-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              656,
+              3782,
+              11063,
+              18793,
+              24392
+            ]
+          },
+          {
+            "label": "glm-5.3",
+            "training_passages": 50,
+            "events_by_order": [
+              834,
+              4406,
+              12019,
+              20529,
+              26947
+            ]
+          },
+          {
+            "label": "glm-5.3-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              850,
+              4433,
+              12547,
+              22104,
+              29433
+            ]
+          },
+          {
+            "label": "gpt-5.5",
+            "training_passages": 50,
+            "events_by_order": [
+              768,
+              4085,
+              11357,
+              19492,
+              25466
+            ]
+          },
+          {
+            "label": "gpt-5.6-luna",
+            "training_passages": 50,
+            "events_by_order": [
+              762,
+              3982,
+              11014,
+              18882,
+              24763
+            ]
+          },
+          {
+            "label": "gpt-5.6-sol",
+            "training_passages": 50,
+            "events_by_order": [
+              759,
+              4014,
+              11202,
+              19409,
+              25634
+            ]
+          },
+          {
+            "label": "gpt-5.6-terra",
+            "training_passages": 50,
+            "events_by_order": [
+              741,
+              3946,
+              10894,
+              18649,
+              24382
+            ]
+          },
+          {
+            "label": "gpt-6-astra",
+            "training_passages": 50,
+            "events_by_order": [
+              726,
+              3849,
+              10706,
+              18538,
+              24365
+            ]
+          },
+          {
+            "label": "kimi-k3",
+            "training_passages": 50,
+            "events_by_order": [
+              813,
+              4185,
+              11629,
+              19616,
+              25365
+            ]
+          },
+          {
+            "label": "qwen3.8-max",
+            "training_passages": 50,
+            "events_by_order": [
+              741,
+              3967,
+              11182,
+              19228,
+              25218
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "repeat": 2,
+    "outer_fold": 1,
+    "choices": [
+      {
+        "maximum_context": 3,
+        "fold_balanced_accuracy": [
+          0.21020408163265308,
+          0.19666666666666666
+        ],
+        "mean_inner_balanced_accuracy": 0.20343537414965987
+      },
+      {
+        "maximum_context": 5,
+        "fold_balanced_accuracy": [
+          0.1845804988662132,
+          0.20777777777777776
+        ],
+        "mean_inner_balanced_accuracy": 0.19617913832199546
+      }
+    ],
+    "selected_maximum_context": 3,
+    "inner_details": [
+      {
+        "inner_fold": 0,
+        "seconds": 53.500918700010516,
+        "fit_rows": 900,
+        "score_rows": 899,
+        "training_character_vocabulary": 109,
+        "unseen_validation_characters": 6,
+        "model_stats": [
+          {
+            "label": "claude-fable-5",
+            "training_passages": 50,
+            "events_by_order": [
+              799,
+              4273,
+              11574,
+              19466,
+              25370
+            ]
+          },
+          {
+            "label": "claude-opus-4-6",
+            "training_passages": 50,
+            "events_by_order": [
+              800,
+              4228,
+              11549,
+              19480,
+              25393
+            ]
+          },
+          {
+            "label": "claude-opus-4-8",
+            "training_passages": 50,
+            "events_by_order": [
+              800,
+              4322,
+              12346,
+              21717,
+              29042
+            ]
+          },
+          {
+            "label": "claude-opus-5",
+            "training_passages": 50,
+            "events_by_order": [
+              821,
+              4301,
+              11622,
+              19693,
+              25715
+            ]
+          },
+          {
+            "label": "claude-sonnet-5",
+            "training_passages": 50,
+            "events_by_order": [
+              838,
+              4466,
+              12608,
+              21878,
+              28949
+            ]
+          },
+          {
+            "label": "gemini-3.1-pro-preview",
+            "training_passages": 50,
+            "events_by_order": [
+              702,
+              3991,
+              11241,
+              19151,
+              25188
+            ]
+          },
+          {
+            "label": "gemini-3.6-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              693,
+              3830,
+              10742,
+              18237,
+              24022
+            ]
+          },
+          {
+            "label": "gemini-3.7-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              727,
+              4111,
+              11967,
+              20789,
+              27644
+            ]
+          },
+          {
+            "label": "gemini-3.8-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              678,
+              3823,
+              10667,
+              17747,
+              22842
+            ]
+          },
+          {
+            "label": "glm-5.3",
+            "training_passages": 50,
+            "events_by_order": [
+              863,
+              4382,
+              11798,
+              19885,
+              25913
+            ]
+          },
+          {
+            "label": "glm-5.3-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              822,
+              4275,
+              11626,
+              19572,
+              25338
+            ]
+          },
+          {
+            "label": "gpt-5.5",
+            "training_passages": 50,
+            "events_by_order": [
+              773,
+              3981,
+              10783,
+              17942,
+              23029
+            ]
+          },
+          {
+            "label": "gpt-5.6-luna",
+            "training_passages": 50,
+            "events_by_order": [
+              835,
+              4177,
+              11281,
+              19287,
+              25309
+            ]
+          },
+          {
+            "label": "gpt-5.6-sol",
+            "training_passages": 50,
+            "events_by_order": [
+              783,
+              4053,
+              11114,
+              19070,
+              25072
+            ]
+          },
+          {
+            "label": "gpt-5.6-terra",
+            "training_passages": 50,
+            "events_by_order": [
+              832,
+              4275,
+              11920,
+              20570,
+              26962
+            ]
+          },
+          {
+            "label": "gpt-6-astra",
+            "training_passages": 50,
+            "events_by_order": [
+              769,
+              3933,
+              10912,
+              19086,
+              25290
+            ]
+          },
+          {
+            "label": "kimi-k3",
+            "training_passages": 50,
+            "events_by_order": [
+              851,
+              4396,
+              12081,
+              20470,
+              26558
+            ]
+          },
+          {
+            "label": "qwen3.8-max",
+            "training_passages": 50,
+            "events_by_order": [
+              722,
+              3894,
+              10886,
+              18686,
+              24377
+            ]
+          }
+        ]
+      },
+      {
+        "inner_fold": 1,
+        "seconds": 51.0990596000338,
+        "fit_rows": 899,
+        "score_rows": 900,
+        "training_character_vocabulary": 97,
+        "unseen_validation_characters": 18,
+        "model_stats": [
+          {
+            "label": "claude-fable-5",
+            "training_passages": 49,
+            "events_by_order": [
+              788,
+              4128,
+              11416,
+              19524,
+              25663
+            ]
+          },
+          {
+            "label": "claude-opus-4-6",
+            "training_passages": 50,
+            "events_by_order": [
+              787,
+              4096,
+              11464,
+              19749,
+              26273
+            ]
+          },
+          {
+            "label": "claude-opus-4-8",
+            "training_passages": 50,
+            "events_by_order": [
+              700,
+              3784,
+              10623,
+              18275,
+              24199
+            ]
+          },
+          {
+            "label": "claude-opus-5",
+            "training_passages": 50,
+            "events_by_order": [
+              843,
+              4358,
+              12163,
+              21060,
+              28028
+            ]
+          },
+          {
+            "label": "claude-sonnet-5",
+            "training_passages": 50,
+            "events_by_order": [
+              759,
+              4111,
+              11613,
+              20124,
+              26756
+            ]
+          },
+          {
+            "label": "gemini-3.1-pro-preview",
+            "training_passages": 50,
+            "events_by_order": [
+              675,
+              3773,
+              10663,
+              18227,
+              24094
+            ]
+          },
+          {
+            "label": "gemini-3.6-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              695,
+              3861,
+              11000,
+              18960,
+              25088
+            ]
+          },
+          {
+            "label": "gemini-3.7-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              689,
+              3983,
+              11732,
+              20741,
+              27986
+            ]
+          },
+          {
+            "label": "gemini-3.8-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              675,
+              3823,
+              10930,
+              18531,
+              24215
+            ]
+          },
+          {
+            "label": "glm-5.3",
+            "training_passages": 50,
+            "events_by_order": [
+              742,
+              3992,
+              10780,
+              18150,
+              23614
+            ]
+          },
+          {
+            "label": "glm-5.3-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              781,
+              4168,
+              11579,
+              19766,
+              25947
+            ]
+          },
+          {
+            "label": "gpt-5.5",
+            "training_passages": 50,
+            "events_by_order": [
+              738,
+              3841,
+              10760,
+              18535,
+              24275
+            ]
+          },
+          {
+            "label": "gpt-5.6-luna",
+            "training_passages": 50,
+            "events_by_order": [
+              760,
+              3927,
+              10808,
+              18527,
+              24592
+            ]
+          },
+          {
+            "label": "gpt-5.6-sol",
+            "training_passages": 50,
+            "events_by_order": [
+              758,
+              4000,
+              11257,
+              19648,
+              26234
+            ]
+          },
+          {
+            "label": "gpt-5.6-terra",
+            "training_passages": 50,
+            "events_by_order": [
+              726,
+              3859,
+              10780,
+              18665,
+              24677
+            ]
+          },
+          {
+            "label": "gpt-6-astra",
+            "training_passages": 50,
+            "events_by_order": [
+              730,
+              3840,
+              10839,
+              19173,
+              25906
+            ]
+          },
+          {
+            "label": "kimi-k3",
+            "training_passages": 50,
+            "events_by_order": [
+              766,
+              3950,
+              10663,
+              17822,
+              22926
+            ]
+          },
+          {
+            "label": "qwen3.8-max",
+            "training_passages": 50,
+            "events_by_order": [
+              697,
+              3807,
+              10860,
+              19022,
+              25359
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "repeat": 2,
+    "outer_fold": 2,
+    "choices": [
+      {
+        "maximum_context": 3,
+        "fold_balanced_accuracy": [
+          0.21555555555555558,
+          0.22111111111111115
+        ],
+        "mean_inner_balanced_accuracy": 0.21833333333333338
+      },
+      {
+        "maximum_context": 5,
+        "fold_balanced_accuracy": [
+          0.2088888888888889,
+          0.20777777777777778
+        ],
+        "mean_inner_balanced_accuracy": 0.20833333333333334
+      }
+    ],
+    "selected_maximum_context": 3,
+    "inner_details": [
+      {
+        "inner_fold": 0,
+        "seconds": 52.48109299998032,
+        "fit_rows": 900,
+        "score_rows": 900,
+        "training_character_vocabulary": 94,
+        "unseen_validation_characters": 12,
+        "model_stats": [
+          {
+            "label": "claude-fable-5",
+            "training_passages": 50,
+            "events_by_order": [
+              813,
+              4331,
+              12011,
+              20492,
+              26820
+            ]
+          },
+          {
+            "label": "claude-opus-4-6",
+            "training_passages": 50,
+            "events_by_order": [
+              785,
+              4173,
+              11667,
+              20036,
+              26589
+            ]
+          },
+          {
+            "label": "claude-opus-4-8",
+            "training_passages": 50,
+            "events_by_order": [
+              792,
+              4152,
+              11457,
+              19894,
+              26568
+            ]
+          },
+          {
+            "label": "claude-opus-5",
+            "training_passages": 50,
+            "events_by_order": [
+              784,
+              4166,
+              11354,
+              19252,
+              25195
+            ]
+          },
+          {
+            "label": "claude-sonnet-5",
+            "training_passages": 50,
+            "events_by_order": [
+              810,
+              4352,
+              12173,
+              21124,
+              28042
+            ]
+          },
+          {
+            "label": "gemini-3.1-pro-preview",
+            "training_passages": 50,
+            "events_by_order": [
+              682,
+              3938,
+              11358,
+              19681,
+              26083
+            ]
+          },
+          {
+            "label": "gemini-3.6-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              710,
+              3872,
+              10908,
+              18716,
+              24780
+            ]
+          },
+          {
+            "label": "gemini-3.7-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              701,
+              3903,
+              11000,
+              18800,
+              24811
+            ]
+          },
+          {
+            "label": "gemini-3.8-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              666,
+              3669,
+              10055,
+              16459,
+              20977
+            ]
+          },
+          {
+            "label": "glm-5.3",
+            "training_passages": 50,
+            "events_by_order": [
+              801,
+              4144,
+              11001,
+              18246,
+              23515
+            ]
+          },
+          {
+            "label": "glm-5.3-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              790,
+              4215,
+              11795,
+              20609,
+              27393
+            ]
+          },
+          {
+            "label": "gpt-5.5",
+            "training_passages": 50,
+            "events_by_order": [
+              751,
+              4016,
+              11234,
+              19505,
+              25791
+            ]
+          },
+          {
+            "label": "gpt-5.6-luna",
+            "training_passages": 50,
+            "events_by_order": [
+              794,
+              4106,
+              11330,
+              19702,
+              26271
+            ]
+          },
+          {
+            "label": "gpt-5.6-sol",
+            "training_passages": 50,
+            "events_by_order": [
+              780,
+              4105,
+              11633,
+              20553,
+              27555
+            ]
+          },
+          {
+            "label": "gpt-5.6-terra",
+            "training_passages": 50,
+            "events_by_order": [
+              753,
+              3972,
+              10949,
+              18751,
+              24591
+            ]
+          },
+          {
+            "label": "gpt-6-astra",
+            "training_passages": 50,
+            "events_by_order": [
+              738,
+              3890,
+              10940,
+              19263,
+              25819
+            ]
+          },
+          {
+            "label": "kimi-k3",
+            "training_passages": 50,
+            "events_by_order": [
+              783,
+              3921,
+              10493,
+              17291,
+              22052
+            ]
+          },
+          {
+            "label": "qwen3.8-max",
+            "training_passages": 50,
+            "events_by_order": [
+              670,
+              3660,
+              10167,
+              17109,
+              22257
+            ]
+          }
+        ]
+      },
+      {
+        "inner_fold": 1,
+        "seconds": 63.388749600038864,
+        "fit_rows": 900,
+        "score_rows": 900,
+        "training_character_vocabulary": 96,
+        "unseen_validation_characters": 10,
+        "model_stats": [
+          {
+            "label": "claude-fable-5",
+            "training_passages": 50,
+            "events_by_order": [
+              761,
+              4036,
+              10989,
+              18438,
+              23944
+            ]
+          },
+          {
+            "label": "claude-opus-4-6",
+            "training_passages": 50,
+            "events_by_order": [
+              746,
+              4078,
+              11265,
+              19038,
+              24859
+            ]
+          },
+          {
+            "label": "claude-opus-4-8",
+            "training_passages": 50,
+            "events_by_order": [
+              759,
+              4147,
+              11627,
+              20033,
+              26481
+            ]
+          },
+          {
+            "label": "claude-opus-5",
+            "training_passages": 50,
+            "events_by_order": [
+              827,
+              4368,
+              12121,
+              20933,
+              27824
+            ]
+          },
+          {
+            "label": "claude-sonnet-5",
+            "training_passages": 50,
+            "events_by_order": [
+              747,
+              4162,
+              11791,
+              20577,
+              27247
+            ]
+          },
+          {
+            "label": "gemini-3.1-pro-preview",
+            "training_passages": 50,
+            "events_by_order": [
+              645,
+              3792,
+              10947,
+              18761,
+              24871
+            ]
+          },
+          {
+            "label": "gemini-3.6-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              690,
+              3969,
+              11486,
+              19963,
+              26479
+            ]
+          },
+          {
+            "label": "gemini-3.7-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              688,
+              3874,
+              11271,
+              19375,
+              25597
+            ]
+          },
+          {
+            "label": "gemini-3.8-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              685,
+              3893,
+              11474,
+              19855,
+              26195
+            ]
+          },
+          {
+            "label": "glm-5.3",
+            "training_passages": 50,
+            "events_by_order": [
+              780,
+              4275,
+              11748,
+              20050,
+              26287
+            ]
+          },
+          {
+            "label": "glm-5.3-flash",
+            "training_passages": 50,
+            "events_by_order": [
+              825,
+              4404,
+              12010,
+              20569,
+              27019
+            ]
+          },
+          {
+            "label": "gpt-5.5",
+            "training_passages": 50,
+            "events_by_order": [
+              740,
+              3914,
+              10962,
+              18708,
+              24395
+            ]
+          },
+          {
+            "label": "gpt-5.6-luna",
+            "training_passages": 50,
+            "events_by_order": [
+              740,
+              4016,
+              11098,
+              19215,
+              25572
+            ]
+          },
+          {
+            "label": "gpt-5.6-sol",
+            "training_passages": 50,
+            "events_by_order": [
+              743,
+              4060,
+              11293,
+              19766,
+              26358
+            ]
+          },
+          {
+            "label": "gpt-5.6-terra",
+            "training_passages": 50,
+            "events_by_order": [
+              708,
+              3913,
+              11132,
+              19375,
+              25590
+            ]
+          },
+          {
+            "label": "gpt-6-astra",
+            "training_passages": 50,
+            "events_by_order": [
+              711,
+              3753,
+              10470,
+              18166,
+              24074
+            ]
+          },
+          {
+            "label": "kimi-k3",
+            "training_passages": 50,
+            "events_by_order": [
+              769,
+              4164,
+              11694,
+              19995,
+              26140
+            ]
+          },
+          {
+            "label": "qwen3.8-max",
+            "training_passages": 50,
+            "events_by_order": [
+              700,
+              3926,
+              11252,
+              19625,
+              25956
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

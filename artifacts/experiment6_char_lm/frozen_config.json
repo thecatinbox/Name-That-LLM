@@ -1,0 +1,46 @@
+{
+  "name": "experiment6_class_specific_character_language_models",
+  "protocol_version": 1,
+  "data_path": "data/raw/train.csv",
+  "evaluation_artifacts": "artifacts/experiment5_evaluation",
+  "champion_artifacts": "artifacts/experiment5_evaluation/fixed_champion",
+  "output_dir": "artifacts/experiment6_char_lm",
+  "report_path": "reports/experiment6_char_lm/report.md",
+  "predictive_inputs": [
+    "text"
+  ],
+  "identifier": "id",
+  "group": "prompt_id",
+  "target": "model",
+  "estimator": {
+    "name": "interpolated_witten_bell_backoff",
+    "maximum_context_lengths": [
+      3,
+      5
+    ],
+    "unigram_additive_alpha": 0.5,
+    "boundary_prefix_length": 5,
+    "include_end_marker_in_mean": true,
+    "unseen_character": "explicit_UNK",
+    "class_prior": "none"
+  },
+  "selection": {
+    "metric": "balanced_accuracy",
+    "inner_folds": [
+      0,
+      1
+    ],
+    "tie_breaker": "shorter_context"
+  },
+  "benchmark": {
+    "repeat": 0,
+    "outer_fold": 0,
+    "validation_rows": 100
+  },
+  "bootstrap": {
+    "resamples": 10000,
+    "confidence": 0.95,
+    "random_state": 202608
+  },
+  "automatic_champion_replacement": false
+}

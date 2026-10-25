@@ -1,0 +1,26 @@
+{
+  "completed_utc": "2026-10-25T07:14:38.818719+00:00",
+  "config_sha256": "1d17228bd4697acc6035b18624ff79aadc068c094d61385feab939ecf2de11ee",
+  "config_canonical_sha256": "2214f49292b8ea54beeaabf8dc86c7b695fda0bcfe17a2d5276ea28b26410fe4",
+  "train_sha256": "40a22ce8d88c5f46feb4637a099db815bef5f713ffe53e89dbe1b7b21de77707",
+  "outer_assignments_sha256": "956f456d05559328ae0dbccab25f5c817eb6c6a8a74f522b857ff228da267a47",
+  "inner_assignments_sha256": "d80a200d9323eadeb71c48c0f93238b99eae12e45258cb97aca7b32fe20cd84d",
+  "source_sha256": {
+    "src/char_language_model.py": "2c17ec751ba2607a0215e6c12cee9fbc770b9f015a529d23b126d5e7473583e5",
+    "src/char_lm_experiment.py": "3a62f1575d98be515e1c095793a9ff7e1079c80fdd3efddac5fb2678914798c3"
+  },
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scikit-learn": "1.9.1",
+    "pyarrow": "26.0.0"
+  },
+  "checks": {
+    "only_text_predictive": true,
+    "finite_scores": true,
+    "exact_class_alignment": true,
+    "complete_outer_coverage": true,
+    "automatic_champion_replacement": false
+  }
+}
