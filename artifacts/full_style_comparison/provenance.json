@@ -1,0 +1,8 @@
+{
+  "config_sha256": "365a9611409be6ddea9a35bece02adf0cea0543a1363f76a59c4cd23afc537f4",
+  "candidate_metrics_sha256": "c497f740b512afcc2204cc2426d5026fbff5b4bf4c70692f9f4d0c484db0077b",
+  "champion_metrics_sha256": "df917ac3c9a2979c9e88de6b9e913c94e21325e827e08a7f66e5193439612730",
+  "folds_sha256": "42d14ed17c88e57a76d67420d4f799844b4d0d298355a704f53578a73df61b04",
+  "candidate_predictions_sha256": "65a9b8e72f3ec33fa4b40435a6a8f2fdc417a18e14a209806dc3c6cd91476351",
+  "champion_predictions_sha256": "3ac552cf8a012041febba3ed416e821c0d1678f7fec4d57c25a8304ac82e5f20"
+}

@@ -1,0 +1,27 @@
+{
+  "training_rows": 2699,
+  "test_rows": 3,
+  "submission_rows": 3,
+  "columns": [
+    "id",
+    "model"
+  ],
+  "ids_unique": true,
+  "ids_are_strings": true,
+  "ids_match_input_exactly_in_order": true,
+  "null_values": 0,
+  "all_predictions_allowed": true,
+  "parquet_read_back_passed": true,
+  "fit_seconds": 13.736433100013528,
+  "prediction_and_write_seconds": 0.08305399998789653,
+  "total_seconds": 13.866598399996292,
+  "batch_size": 256,
+  "package_versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "pyarrow": "26.0.0",
+    "threadpoolctl": "3.7.0"
+  }
+}

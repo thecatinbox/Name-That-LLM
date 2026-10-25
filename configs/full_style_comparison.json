@@ -1,0 +1,16 @@
+{
+  "name": "full_style_vs_current_champion",
+  "candidate_variant": "tfidf_style_full_w1",
+  "champion_variant": "tfidf_style_no_length_w1",
+  "style_weight": 1.0,
+  "candidate_include_raw_lengths": true,
+  "champion_include_raw_lengths": false,
+  "fold_assignments": "artifacts/folds/groupkfold_3.csv",
+  "style_artifacts": "artifacts/style_experiments",
+  "output_dir": "artifacts/full_style_comparison",
+  "report_path": "reports/full_style_comparison/report.md",
+  "bootstrap_resamples": 10000,
+  "bootstrap_confidence": 0.95,
+  "bootstrap_seed": 202609,
+  "automatic_champion_replacement": false
+}

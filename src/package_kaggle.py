@@ -20,19 +20,35 @@ def markdown_cell(source: str, identifier: str) -> dict:
     return {"cell_type": "markdown", "id": identifier, "metadata": {}, "source": source.strip() + "\n"}
 
 
-def build_notebook() -> Path:
+def build_notebook(*, full_style: bool = False) -> Path:
     selection_path = PROJECT_ROOT / "artifacts" / "style_experiments" / "selected_model.json"
     decision = json.loads(selection_path.read_text(encoding="utf-8"))
     status = json.loads((selection_path.parent / "run_status.json").read_text(encoding="utf-8"))
     if status["status"] != "completed" or decision["selected_variant"] != status["selected_variant"]:
         raise ValueError("Package only a completed, matching selection.")
     if not decision["retain_style"] or decision["selected_pipeline_options"]["include_raw_lengths"]:
-        raise ValueError("This notebook packages the retained, length-ablated classical pipeline.")
+        raise ValueError("The retained notebook source configuration changed.")
     if not any(item["variant"] == decision["selected_variant"] and item["eligible"] for item in decision["candidates"]):
         raise ValueError("Selected model did not pass retention.")
     baseline = decision["base_model_config"]
     model_config = {key: baseline[key] for key in ("class_labels", "features", "classifier", "random_state", "threads")}
-    options = decision["selected_pipeline_options"]
+    validation_source = selection_path
+    if full_style:
+        validation_source = selection_path.parent / "tfidf_style_full_w1" / "metrics.json"
+        validation = json.loads(validation_source.read_text(encoding="utf-8"))
+        options = validation["variant"]
+        expected = {"name": "tfidf_style_full_w1", "tfidf": True, "style": True,
+                    "include_raw_lengths": True, "style_weight": 1.0}
+        if validation["status"] != "completed" or options != expected or validation["class_labels"] != model_config["class_labels"]:
+            raise ValueError("The saved full-style validation artifact is incomplete or incompatible.")
+        selected_variant = options["name"]
+        feature_description = "33 writing-style features including raw count and sentence-length features"
+        style_note = "The full block includes absolute counts, approximate sentence-length summaries, and inverse layout-count ratios. Sentence segmentation is approximate; no linguistic model is downloaded."
+    else:
+        options = decision["selected_pipeline_options"]
+        selected_variant = decision["selected_variant"]
+        feature_description = "23 length-ablated writing-style features"
+        style_note = "The selected block excludes absolute counts, sentence-length summaries and inverse layout-count ratios. Sentence segmentation is approximate; no linguistic model is downloaded."
     style_options = {"include_tfidf": options["tfidf"], "include_raw_lengths": options["include_raw_lengths"], "style_weight": options["style_weight"]}
 
     # Freeze the already-tested transformer verbatim. Exclude its project-dependent
@@ -215,10 +231,10 @@ print("No Kaggle submission or hidden-test evaluation was performed by this note
 
     notebook = {
         "cells": [
-            markdown_cell("""# Name That LLM — offline classical submission
+            markdown_cell(f"""# Name That LLM — offline classical submission
 
-Selected retained pipeline: character + word TF-IDF, 23 length-ablated writing-style
-features with training-fitted MaxAbsScaler, and LinearSVC(C=1), style weight 1.0.
+Packaged pipeline: character + word TF-IDF, {feature_description},
+training-fitted MaxAbsScaler, and LinearSVC(C=1), style weight 1.0.
 This notebook contains all custom code and all 18 exact labels. It requires only
 Kaggle's preinstalled NumPy, pandas, SciPy, scikit-learn, PyArrow and threadpoolctl.
 There are no downloads, package installers, external models or workspace imports.
@@ -232,11 +248,9 @@ assumption and does not read sample-submission labels. IDs and prompt_id are nev
 predictive inputs. No Kaggle score or hidden-test performance is claimed.
 """, "overview"),
             code_cell(settings, "settings-and-imports", ["configuration"]),
-            markdown_cell("""## Frozen writing-style transformer
+            markdown_cell(f"""## Frozen writing-style transformer
 
-This is the validated project's transformer embedded directly. The selected block
-excludes absolute counts, sentence-length summaries and inverse layout-count ratios.
-Sentence segmentation is approximate; no linguistic model is downloaded.
+This is the validated project's transformer embedded directly. {style_note}
 """, "style-notes"),
             code_cell(transformer_source, "embedded-style", ["definitions"]),
             code_cell(factory_source, "embedded-model", ["definitions"]),
@@ -273,11 +287,12 @@ Batching bounds the test transformation's memory use, including for approximatel
         compile(cell["source"], "<kaggle-notebook>", "exec")
     package_dir = PROJECT_ROOT / "kaggle"
     package_dir.mkdir(exist_ok=True)
-    path = package_dir / "name_that_llm.ipynb"
+    path = package_dir / ("name_that_llm_full_style.ipynb" if full_style else "name_that_llm.ipynb")
     path.write_text(json.dumps(notebook, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     manifest = {
-        "selected_variant": decision["selected_variant"], "style_options": style_options,
-        "notebook_sha256": sha256(path), "selection_sha256": sha256(selection_path),
+        "selected_variant": selected_variant, "style_options": style_options,
+        "notebook_sha256": sha256(path), "validation_source": validation_source.relative_to(PROJECT_ROOT).as_posix(),
+        "validation_source_sha256": sha256(validation_source),
         "source_sha256": {name: sha256(PROJECT_ROOT / name) for name in (
             "src/style_features.py", "src/baseline.py", "src/package_kaggle.py"
         )},
@@ -285,7 +300,16 @@ Batching bounds the test transformation's memory use, including for approximatel
         "default_data_dir": "/kaggle/input/competitions/name-that-llm/",
         "default_submission_path": "/kaggle/working/submission.parquet",
     }
-    (package_dir / "package_manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+    if full_style:
+        comparison_path = PROJECT_ROOT / "artifacts" / "full_style_comparison" / "comparison.json"
+        comparison = json.loads(comparison_path.read_text(encoding="utf-8"))
+        manifest["comparison_artifact"] = comparison_path.relative_to(PROJECT_ROOT).as_posix()
+        manifest["comparison_artifact_sha256"] = sha256(comparison_path)
+        manifest["development_balanced_accuracy"] = comparison["candidate_balanced_accuracy"]
+        manifest["current_champion_development_balanced_accuracy"] = comparison["champion_balanced_accuracy"]
+        manifest["automatic_champion_replacement"] = False
+    manifest_path = package_dir / ("package_manifest_full_style.json" if full_style else "package_manifest.json")
+    manifest_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
     print(f"Built {path}")
     return path
 

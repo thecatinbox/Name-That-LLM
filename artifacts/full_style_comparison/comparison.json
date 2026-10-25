@@ -1,0 +1,53 @@
+{
+  "candidate": "tfidf_style_full_w1",
+  "champion": "tfidf_style_no_length_w1",
+  "candidate_balanced_accuracy": 0.3711558538404176,
+  "champion_balanced_accuracy": 0.3537484464330102,
+  "balanced_accuracy_difference_pp": 1.7407407407407427,
+  "candidate_ordinary_accuracy": 0.3712486105965172,
+  "champion_ordinary_accuracy": 0.35383475361244904,
+  "ordinary_accuracy_difference_pp": 1.7413856984068166,
+  "fold_metrics": [
+    {
+      "fold": 0,
+      "candidate_balanced_accuracy": 0.39444444444444443,
+      "champion_balanced_accuracy": 0.3777777777777778,
+      "difference_pp": 1.6666666666666607
+    },
+    {
+      "fold": 1,
+      "candidate_balanced_accuracy": 0.3533333333333334,
+      "champion_balanced_accuracy": 0.33444444444444443,
+      "difference_pp": 1.8888888888888955
+    },
+    {
+      "fold": 2,
+      "candidate_balanced_accuracy": 0.36566893424036284,
+      "champion_balanced_accuracy": 0.3490022675736962,
+      "difference_pp": 1.6666666666666663
+    }
+  ],
+  "paired_prompt_bootstrap": {
+    "mean_gain_pp": 1.7425515768248974,
+    "paired_prompt_ci_pp": [
+      0.6296296296296297,
+      2.8143143143143146
+    ],
+    "resampling_unit": "prompt_id within saved fold",
+    "comparisons": 1,
+    "interpretation": "Development-fold comparison conditional on fitted models; not an independent estimate."
+  },
+  "complementary_error_counts": {
+    "corrects_champion": 131,
+    "breaks_champion": 84
+  },
+  "checks": {
+    "same_rows": true,
+    "same_folds": true,
+    "exact_class_alignment": true,
+    "finite_scores": true,
+    "score_argmax_matches_prediction": true,
+    "candidate_not_excluded_for_lengths": true,
+    "automatic_replacement": false
+  }
+}

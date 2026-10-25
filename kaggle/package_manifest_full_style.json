@@ -1,0 +1,25 @@
+{
+  "selected_variant": "tfidf_style_full_w1",
+  "style_options": {
+    "include_tfidf": true,
+    "include_raw_lengths": true,
+    "style_weight": 1.0
+  },
+  "notebook_sha256": "a75aeaae0308fa19af0954efc5f8c47ed297cfd2ffdbcd12b287ec21141afb63",
+  "validation_source": "artifacts/style_experiments/tfidf_style_full_w1/metrics.json",
+  "validation_source_sha256": "c497f740b512afcc2204cc2426d5026fbff5b4bf4c70692f9f4d0c484db0077b",
+  "source_sha256": {
+    "src/style_features.py": "c7b851f3e310680e610b46412c02d80b62e0c7b12bff3e67ee46e513569ce5c0",
+    "src/baseline.py": "de0173589cdefa75e781cc086d258929f01dfbd607b2c117e2c6266cbc61f899",
+    "src/package_kaggle.py": "35e1d1d6c8971916a877b1746f2bec17dba98b88cc983fa1a66a02bdf90568c1"
+  },
+  "runtime_project_imports": false,
+  "runtime_installation_or_downloads": false,
+  "default_data_dir": "/kaggle/input/competitions/name-that-llm/",
+  "default_submission_path": "/kaggle/working/submission.parquet",
+  "comparison_artifact": "artifacts/full_style_comparison/comparison.json",
+  "comparison_artifact_sha256": "1b77715b8812469063716f7ed9d186dd2280a53dc0d3d589b0ae69b5347a5f99",
+  "development_balanced_accuracy": 0.3711558538404176,
+  "current_champion_development_balanced_accuracy": 0.3537484464330102,
+  "automatic_champion_replacement": false
+}
