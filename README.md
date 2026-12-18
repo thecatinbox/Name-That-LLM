@@ -276,6 +276,24 @@ ablation, so the repeated results are a robustness check—not an independent
 final test. The selected model and baseline artifacts remain unchanged; no
 Kaggle submission is made.
 
+## Branch guide
+
+This repository keeps experiments isolated on branches so results and artifacts are easy to compare. The README on every branch includes the same map; **"this branch"** below describes the additional work on that branch.
+
+| Branch | What is different |
+| --- | --- |
+| [`main`](https://github.com/thecatinbox/Name-That-LLM/tree/main) | Baseline audit, TF-IDF/SVM validation, error analysis, writing-style comparison, and Kaggle notebook. |
+| [`experiment1`](https://github.com/thecatinbox/Name-That-LLM/tree/experiment1) | Bounded character n-gram and enhanced-style feature experiment. |
+| [`experiment2`](https://github.com/thecatinbox/Name-That-LLM/tree/experiment2) | LinearSVC/style-weight tuning grid for the retained style model. |
+| [`experiment3`](https://github.com/thecatinbox/Name-That-LLM/tree/experiment3) | Experiment2 tuning plus nested prompt-grouped SetFit/embedding comparison. |
+| [`experiment4`](https://github.com/thecatinbox/Name-That-LLM/tree/experiment4) | Prompt-grouped feature ablations and repeated nested robustness checks. |
+| [`experiment5`](https://github.com/thecatinbox/Name-That-LLM/tree/experiment5) | Repeated nested evaluation, word-feature comparisons, pinned RoBERTa, and resumable GPU packaging. |
+| [`experiment6`](https://github.com/thecatinbox/Name-That-LLM/tree/experiment6) | Repeated nested evaluation and class-specific character-language-model experiments. |
+
+### What this README/branch does differently
+
+**`experiment4`:** Runs fixed-fold feature ablations and repeated nested prompt-grouped checks for character, word, style, and combined blocks.
+
 ## Offline Kaggle notebook
 
 Upload [kaggle/name_that_llm.ipynb](kaggle/name_that_llm.ipynb); follow the short
@@ -304,5 +322,4 @@ Paths inside the JSON configuration resolve against the project root. Input role
 are enforced in code. The notebook reads the CLI outputs; open it in Kaggle or an
 existing Jupyter environment. A notebook server is not required for the audit CLI.
 No neural-network dependencies are included.
-#   N a m e - T h a t - L L M  
- 
+#
